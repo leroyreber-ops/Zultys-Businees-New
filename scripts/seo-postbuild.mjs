@@ -132,7 +132,8 @@ async function main() {
 
   const ordered = (sitemapUrls.length ? sitemapUrls : [...pages.keys()])
     .filter((u) => pages.has(u));
-  for (const u of pages.keys()) if (!ordered.includes(u)) ordered.push(u);
+  // Only sitemap (indexable) URLs are listed — noindexed pages (e.g. weak
+  // templated city pages excluded from the sitemap) stay out of llms.txt.
 
   const isEs = (u) => /\/es(\/|$)/.test(new URL(u).pathname);
   const enUrls = ordered.filter((u) => !isEs(u));
@@ -142,7 +143,7 @@ async function main() {
   const llms = [];
   llms.push(`# ${siteName}`);
   llms.push('');
-  llms.push(`> Official website: https://${domain}/ — Full bilingual service available in English (en-US) and Spanish (es-MX, /es/).`);
+  llms.push(`> Official website: https://${domain}/ — English-language website and service (en-US).`);
   llms.push('');
   llms.push('## English pages');
   for (const u of enUrls) {
