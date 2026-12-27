@@ -136,7 +136,7 @@ function generatePrerenderBody(route: string, title: string, description: string
       </table>
       <p>DFW Business Communications is the premier certified Zultys partner and telecom provider serving enterprises, mid-market businesses, and rapidly scaling organizations across Dallas, Fort Worth, Arlington, Plano, Frisco, Irving, and the surrounding North Texas metroplex. We specialize in designing, deploying, and maintaining resilient all-in-one unified communications (UCaaS), hybrid IP-PBX systems, SIP trunking, and cloud-hosted telecommunications architectures tailored specifically for demanding business environments.</p>
       <p>Modern organizations need communications systems that combine high-fidelity HD voice, enterprise call routing, integrated video conferencing, contact center reporting, and robust mobility through Zultys Advanced Communicator (ZAC) and MXmobile smartphone applications. Whether you operate a single corporate headquarters or manage a decentralized workforce across multiple commercial facilities, our local certified engineers guarantee zero-downtime number porting, seamless carrier coordination, custom dial plan programming, and on-site staff training.</p>
-      <p>Unlike national VoIP aggregators who route support calls to remote overseas call centers, DFW Business Communications delivers local, on-site technician dispatch within hours. Every installation is backed by comprehensive network readiness testing, QoS voice packet prioritization, carrier failover redundancy, and our 99.99% uptime guarantee.</p>
+      <p>Unlike national VoIP aggregators who route support calls to remote overseas call centers, DFW Business Communications delivers local, on-site technician dispatch within hours. Every installation is backed by comprehensive network readiness testing, QoS voice packet prioritization, carrier failover redundancy, and redundant, high-availability system design.</p>
     `;
     relatedLinks = [
       { label: 'Zultys Cloud Services', href: '/zultys-cloud-services' },
@@ -450,19 +450,37 @@ function injectSEOMetadataAndBody(html: string, urlPath: string): string {
   const canonicalUrl = `${siteUrl}${canonicalPath === '/' ? '' : canonicalPath}`;
 
   // 3. Determine if this page should be noindexed
+  // Templated city landing pages (/<city>-tx-zultys-*) are thin, city-name-swap
+  // pages. Per the Agency standard, only the strongest DFW market cities stay
+  // indexable; the rest are noindexed (pages still work for visitors/ads) and
+  // excluded from the sitemap (see src/utils/sitemapGenerator.ts).
+  const STRONG_CITY_KEYS = [
+    'fort-worth', 'dallas', 'arlington', 'plano', 'irving', 'frisco',
+    'mckinney', 'denton', 'garland', 'richardson', 'carrollton', 'lewisville',
+    'grand-prairie', 'mesquite', 'allen', 'mansfield', 'burleson', 'grapevine',
+    'southlake', 'keller',
+  ];
+  const templatedCityMatch = normPath.match(/^\/([a-z-]+)-tx-zultys-(phone-systems|voip|dealer)$/);
+  const isWeakTemplatedCityPage = !!templatedCityMatch && !STRONG_CITY_KEYS.includes(templatedCityMatch[1]);
+
   const isNoIndex = 
     normPath === '/seo-dashboard' || 
     normPath === '/admin/search-console' || 
     normPath === '/citation-health' || 
     normPath === '/admin/citations' ||
     normPath === '/seo-admin' ||
-    normPath.startsWith('/admin/');
+    normPath.startsWith('/admin/') ||
+    isWeakTemplatedCityPage;
 
-  const robotsDirective = isNoIndex 
+  const robotsDirective = isWeakTemplatedCityPage
+    ? "noindex, follow"
+    : isNoIndex 
     ? "noindex, nofollow, noarchive" 
     : "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1";
 
-  const googlebotDirective = isNoIndex 
+  const googlebotDirective = isWeakTemplatedCityPage
+    ? "noindex, follow"
+    : isNoIndex 
     ? "noindex, nofollow" 
     : "index, follow";
 
