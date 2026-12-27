@@ -29,11 +29,11 @@ export function ZIP47G() {
 
   useEffect(() => {
     // Page Title
-    document.title = 'Zultys ZIP 47G | Professional Color IP Phone Fort Worth & Dallas';
+    document.title = 'Zultys ZIP 47G Gigabit IP Phone | DFW Zultys Dealer';
     
     // Meta Description
     const metaDescription = document.querySelector('meta[name="description"]');
-    const description = 'The Zultys ZIP 47G is a premium Gigabit IP phone featuring a large 4.3-inch color display. Best-in-class performance for DFW executives, managers, and power users.';
+    const description = 'Zultys ZIP 47G professional Gigabit IP phone with 4.3-inch color display and 27 programmable keys, supplied and supported across Dallas-Fort Worth.';
     if (metaDescription) {
       metaDescription.setAttribute('content', description);
     } else {

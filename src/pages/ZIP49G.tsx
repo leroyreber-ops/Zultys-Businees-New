@@ -32,11 +32,11 @@ export function ZIP49G() {
 
   useEffect(() => {
     // Page Title
-    document.title = 'Zultys ZIP 49G | Executive Video IP Phone Fort Worth & Dallas';
+    document.title = 'Zultys ZIP 49G Smart Media Phone | DFW Zultys Dealer';
     
     // Meta Description
     const metaDescription = document.querySelector('meta[name="description"]');
-    const description = 'The Zultys ZIP 49G is the ultimate executive video IP phone. Android-based with a large 7-inch touch screen, HD video, WiFi, and Bluetooth for DFW executives. Get expert local support in Fort Worth and Dallas.';
+    const description = 'Zultys ZIP 49G smart media phone: 7-inch touch screen, Android, Bluetooth and Wi-Fi, with local DFW supply, setup and support. Call 817-231-2962.';
     if (metaDescription) {
       metaDescription.setAttribute('content', description);
     } else {
