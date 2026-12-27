@@ -784,6 +784,49 @@ Disallow: /seo-dashboard
 Disallow: /citation-health
 Disallow: /seo-admin
 
+# ---------------------------------------------------
+# AI Search Crawlers (Agency Standard: explicitly allowed, never blocked)
+# ChatGPT, Perplexity, Claude, Google AI, Apple Intelligence / Siri
+# ---------------------------------------------------
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: meta-externalagent
+Allow: /
+
+User-agent: Amazonbot
+Allow: /
+
+User-agent: DuckAssistBot
+Allow: /
+
 # Sitemap link to facilitate rapid URL discovery and indexation
 Sitemap: ${cleanSiteUrl}/sitemap.xml
 `;
