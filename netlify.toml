@@ -1,7 +1,7 @@
 [[edge_functions]]
   path = "/*"
   function = "spa-404"
-  excludedPath = ["/assets/*", "/api/*", "/.netlify/*", "/robots.txt", "/sitemap.xml", "/sitemap.html", "/favicon*"]
+  excludedPath = ["/assets/*", "/api/*", "/.netlify/*", "/robots.txt", "/sitemap.xml", "/llms.txt", "/llms-full.txt", "/sitemap.html", "/favicon*"]
 
 [[redirects]]
   from = "/sitemap.html"
@@ -13,7 +13,52 @@
   to = "/sitemap.xml"
   status = 200
 
+# SEO postbuild files — pass through to the real dist files (before SPA fallback)
+[[redirects]]
+  from = "/llms.txt"
+  to = "/llms.txt"
+  status = 200
+[[redirects]]
+  from = "/llms-full.txt"
+  to = "/llms-full.txt"
+  status = 200
+[[redirects]]
+  from = "/sitemap.xml"
+  to = "/sitemap.xml"
+  status = 200
+[[redirects]]
+  from = "/*.txt"
+  to = "/:splat.txt"
+  status = 200
+
 [[redirects]]
   from = "/*"
   to = "/index.html"
   status = 200
+
+
+# --- SEO postbuild pipeline: file serving (added 2026-12-27) ---
+# llms.txt / llms-full.txt / sitemap.xml / IndexNow key are real files in dist/;
+# serve them directly, never through the SPA fallback.
+[[headers]]
+  for = "/llms.txt"
+  [headers.values]
+    Content-Type = "text/plain; charset=utf-8"
+    X-Robots-Tag = "all"
+    Cache-Control = "public, max-age=3600"
+[[headers]]
+  for = "/llms-full.txt"
+  [headers.values]
+    Content-Type = "text/plain; charset=utf-8"
+    X-Robots-Tag = "all"
+    Cache-Control = "public, max-age=3600"
+[[headers]]
+  for = "/sitemap.xml"
+  [headers.values]
+    Content-Type = "application/xml; charset=utf-8"
+    Cache-Control = "public, max-age=3600"
+[[headers]]
+  for = "/robots.txt"
+  [headers.values]
+    Content-Type = "text/plain; charset=utf-8"
+    Cache-Control = "public, max-age=3600"
