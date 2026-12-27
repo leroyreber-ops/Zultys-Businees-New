@@ -277,7 +277,7 @@ export function ZIP47G() {
                     In today's digital age, the security of your business communications is paramount. The ZIP 47G supports industry-standard security protocols, including TLS and SRTP, to ensure that your voice traffic and signaling are encrypted and protected from unauthorized access. This is particularly important for DFW companies in sensitive industries such as healthcare, legal, and finance, where maintaining confidentiality is a legal and ethical requirement.
                   </p>
                   <p>
-                    Reliability is another core strength of the Zultys brand. The ZIP 47G is built with high-quality components and is designed for years of heavy business use. When combined with the redundant architecture of the Zultys MX platform, you can be confident that your communication system will be there when you need it most, providing the 99.999% uptime that modern businesses demand.
+                    Reliability is another core strength of the Zultys brand. The ZIP 47G is built with high-quality components and is designed for years of heavy business use. When combined with the redundant architecture of the Zultys MX platform, you can be confident that your communication system will be there when you need it most, providing the reliability that modern businesses demand.
                   </p>
                 </div>
                 <div>
