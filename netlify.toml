@@ -1,64 +1,593 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
 [[edge_functions]]
   path = "/*"
   function = "spa-404"
   excludedPath = ["/assets/*", "/api/*", "/.netlify/*", "/robots.txt", "/sitemap.xml", "/llms.txt", "/llms-full.txt", "/sitemap.html", "/favicon*"]
-
 [[redirects]]
   from = "/sitemap.html"
   to = "/sitemap.html"
   status = 200
 
-[[redirects]]
-  from = "/sitemap.xml"
-  to = "/sitemap.xml"
-  status = 200
-
-# SEO postbuild files — pass through to the real dist files (before SPA fallback)
-[[redirects]]
-  from = "/llms.txt"
-  to = "/llms.txt"
-  status = 200
-[[redirects]]
-  from = "/llms-full.txt"
-  to = "/llms-full.txt"
-  status = 200
-[[redirects]]
-  from = "/sitemap.xml"
-  to = "/sitemap.xml"
-  status = 200
-[[redirects]]
-  from = "/*.txt"
-  to = "/:splat.txt"
-  status = 200
-
-[[redirects]]
-  from = "/*"
-  to = "/index.html"
-  status = 200
-
-
-# --- SEO postbuild pipeline: file serving (added 2026-12-27) ---
-# llms.txt / llms-full.txt / sitemap.xml / IndexNow key are real files in dist/;
-# serve them directly, never through the SPA fallback.
+# === Production netlify.toml standard (2026-12-27): AI/SEO file headers ===
 [[headers]]
   for = "/llms.txt"
   [headers.values]
     Content-Type = "text/plain; charset=utf-8"
     X-Robots-Tag = "all"
     Cache-Control = "public, max-age=3600"
+
 [[headers]]
   for = "/llms-full.txt"
   [headers.values]
     Content-Type = "text/plain; charset=utf-8"
     X-Robots-Tag = "all"
     Cache-Control = "public, max-age=3600"
+
 [[headers]]
   for = "/sitemap.xml"
   [headers.values]
     Content-Type = "application/xml; charset=utf-8"
     Cache-Control = "public, max-age=3600"
+
 [[headers]]
   for = "/robots.txt"
   [headers.values]
     Content-Type = "text/plain; charset=utf-8"
     Cache-Control = "public, max-age=3600"
+
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "SAMEORIGIN"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+
+# === Pass-through static SEO/AI files (SPA fallback must never hijack these) ===
+[[redirects]]
+  from = "/llms.txt"
+  to = "/llms.txt"
+  status = 200
+
+[[redirects]]
+  from = "/llms-full.txt"
+  to = "/llms-full.txt"
+  status = 200
+
+[[redirects]]
+  from = "/sitemap.xml"
+  to = "/sitemap.xml"
+  status = 200
+
+[[redirects]]
+  from = "/robots.txt"
+  to = "/robots.txt"
+  status = 200
+
+[[redirects]]
+  from = "/*.txt"
+  to = "/:splat.txt"
+  status = 200
+
+# === Legacy redirects merged from public/_redirects (file removed; netlify.toml is the single source of truth) ===
+[[redirects]]
+  from = "/sitemap.xsl"
+  to = "/sitemap.xsl"
+  status = 200
+
+[[redirects]]
+  from = "/zultys-business-phone-systems-dallas-fort-worth"
+  to = "/dallas-zultys-phones"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/business-voip-phone-system-dallas-fort-worth"
+  to = "/zultys-cloud-services"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/cloud-pbx-hosted-pbx-dallas-fort-worth"
+  to = "/zultys-cloud-services"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/unified-communications-ucaas-dallas-fort-worth"
+  to = "/solutions"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/hybrid-on-premise-voip-pbx-dallas-fort-worth"
+  to = "/fort-worth-zultys-hybrid"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/contact-center-solutions-dallas-fort-worth"
+  to = "/fort-worth-zultys-contact-center"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/microsoft-teams-phone-system-integration-dallas-fort-worth"
+  to = "/zultys-vs-microsoft-teams"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/zultys-phone-system-installation-support-dallas-fort-worth"
+  to = "/fort-worth-zultys-installation"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/zultys-phone-system-pricing-dallas-fort-worth"
+  to = "/zultys-pricing"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/business-internet-networking-dallas-fort-worth"
+  to = "/blog/how-to-optimize-your-office-network-for-voip-performance"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/service-areas/dallas-fort-worth"
+  to = "/dallas-zultys-phones"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/request-a-quote"
+  to = "/contact"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/dallas"
+  to = "/dallas-zultys-phones"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/fort-worth"
+  to = "/fort-worth-zultys-systems"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/mesquite"
+  to = "/mesquite-zultys-phone-systems"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/garland"
+  to = "/garland-business-voip"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/mckinney"
+  to = "/mckinney-zultys-dealer"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/denton"
+  to = "/denton-business-phone-systems"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/lewisville"
+  to = "/lewisville-voip-solutions"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/allen"
+  to = "/allen-tx-zultys-voip"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/mansfield"
+  to = "/mansfield-tx-zultys-phone-systems"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/rowlett"
+  to = "/rowlett-tx-zultys-dealer"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/cedar-hill"
+  to = "/cedar-hill-tx-zultys-voip"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/desoto"
+  to = "/desoto-tx-zultys-phone-systems"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/coppell"
+  to = "/coppell-tx-zultys-phone-systems"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/duncanville"
+  to = "/duncanville-tx-zultys-voip"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/lancaster"
+  to = "/lancaster-tx-zultys-dealer"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/the-colony"
+  to = "/the-colony-tx-zultys-voip"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/little-elm"
+  to = "/little-elm-tx-zultys-phone-systems"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/wylie"
+  to = "/wylie-tx-zultys-phone-systems"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/rockwall"
+  to = "/rockwall-tx-zultys-phone-systems"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/forney"
+  to = "/forney-tx-zultys-phone-systems"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/midlothian"
+  to = "/midlothian-tx-zultys-phone-systems"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/waxahachie"
+  to = "/waxahachie-tx-zultys-phone-systems"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/cleburne"
+  to = "/cleburne-tx-zultys-phone-systems"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/weatherford"
+  to = "/weatherford-tx-zultys-phone-systems"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/burleson"
+  to = "/burleson-tx-zultys-phone-systems"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/arlington"
+  to = "/arlington-ip-pbx"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/plano"
+  to = "/plano-zultys-dealer"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/irving"
+  to = "/irving-business-phone-systems"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/frisco"
+  to = "/frisco-voip-solutions"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/zultys-vs-competition"
+  to = "/zultys-vs-competitors"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/sitemap"
+  to = "/sitemap.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/contact-us"
+  to = "/contact"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/allen-tx-zultys-phone-systems"
+  to = "/allen-tx-zultys-voip"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/arlington-tx-zultys-phone-systems"
+  to = "/arlington-ip-pbx"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/balch-springs-tx-zultys-phone-systems"
+  to = "/balch-springs-tx-zultys-voip"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/bedford-tx-zultys-phone-systems"
+  to = "/bedford-zultys-solutions"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/benbrook-tx-zultys-phone-systems"
+  to = "/benbrook-phone-systems"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/carrollton-tx-zultys-phone-systems"
+  to = "/carrollton-zultys"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/cedar-hill-tx-zultys-phone-systems"
+  to = "/cedar-hill-tx-zultys-voip"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/colleyville-tx-zultys-phone-systems"
+  to = "/colleyville-voip"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/dallas-tx-zultys-phone-systems"
+  to = "/dallas-zultys-phones"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/dallas-zultys-phones-tx-zultys-phone-systems"
+  to = "/dallas-zultys-phones"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/denton-tx-zultys-phone-systems"
+  to = "/denton-business-phone-systems"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/duncanville-tx-zultys-phone-systems"
+  to = "/duncanville-tx-zultys-voip"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/euless-tx-zultys-phone-systems"
+  to = "/euless-business-phones"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/flower-mound-tx-zultys-phone-systems"
+  to = "/flower-mound-business-phones"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/fort-worth-tx-zultys-phone-systems"
+  to = "/fort-worth-zultys-systems"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/frisco-tx-zultys-phone-systems"
+  to = "/frisco-voip-solutions"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/garland-tx-zultys-phone-systems"
+  to = "/garland-business-voip"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/grand-prairie-tx-zultys-phone-systems"
+  to = "/grand-prairie-zultys"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/grapevine-tx-zultys-phone-systems"
+  to = "/grapevine-business-voip"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/haltom-city-tx-zultys-phone-systems"
+  to = "/haltom-city-zultys"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/hurst-tx-zultys-phone-systems"
+  to = "/hurst-ip-pbx"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/irving-tx-zultys-phone-systems"
+  to = "/irving-business-phone-systems"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/keller-tx-zultys-phone-systems"
+  to = "/keller-zultys-dealer"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/lancaster-tx-zultys-phone-systems"
+  to = "/lancaster-tx-zultys-dealer"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/lewisville-tx-zultys-phone-systems"
+  to = "/lewisville-voip-solutions"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/mckinney-tx-zultys-phone-systems"
+  to = "/mckinney-zultys-dealer"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/mesquite-tx-zultys-phone-systems"
+  to = "/mesquite-zultys-phone-systems"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/murphy-tx-zultys-phone-systems"
+  to = "/murphy-tx-zultys-voip"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/north-richland-hills-tx-zultys-phone-systems"
+  to = "/north-richland-hills-zultys"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/plano-tx-zultys-phone-systems"
+  to = "/plano-zultys-dealer"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/richardson-tx-zultys-phone-systems"
+  to = "/richardson-phone-systems"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/river-oaks-tx-zultys-phone-systems"
+  to = "/river-oaks-zultys"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/rowlett-tx-zultys-phone-systems"
+  to = "/rowlett-tx-zultys-dealer"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/sachse-tx-zultys-phone-systems"
+  to = "/sachse-tx-zultys-dealer"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/saginaw-tx-zultys-phone-systems"
+  to = "/saginaw-business-communications"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/southlake-tx-zultys-phone-systems"
+  to = "/southlake-ip-phones"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/the-colony-tx-zultys-phone-systems"
+  to = "/the-colony-tx-zultys-voip"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/watauga-tx-zultys-phone-systems"
+  to = "/watauga-voip-solutions"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/westworth-village-tx-zultys-phone-systems"
+  to = "/westworth-village-zultys"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/white-settlement-tx-zultys-phone-systems"
+  to = "/white-settlement-business-phones"
+  status = 301
+  force = true
+
+# SPA fallback ONLY for unmatched client routes (prerendered route files are served first)
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
