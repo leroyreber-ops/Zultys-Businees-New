@@ -521,7 +521,7 @@ export function generateEliteRawMetadata(path: string): { title: string; descrip
   if (normalized === '/cloud-services' || normalized === '/zultys-cloud-services') {
     return {
       title: 'Zultys Hosted Cloud Phone System & PBX | Dallas-Fort Worth VoIP',
-      description: 'Enterprise-grade Zultys cloud-hosted phone systems for Dallas-Fort Worth businesses. Enjoy 99.99% uptime, unified mobility, HD voice, and full local support without on-premise PBX maintenance.',
+      description: 'Enterprise-grade Zultys cloud-hosted phone systems for Dallas-Fort Worth businesses. Enjoy high-availability design, unified mobility, HD voice, and full local support without on-premise PBX maintenance.',
       keywords: 'Zultys cloud PBX, hosted business VoIP Dallas, cloud phone system Fort Worth, UCaaS Texas'
     };
   }
