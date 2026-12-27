@@ -29,11 +29,11 @@ export function ZIP47G() {
 
   useEffect(() => {
     // Page Title
-    document.title = 'Zultys ZIP 47G | Professional Color IP Phone Fort Worth & Dallas';
+    document.title = 'Zultys ZIP 47G Gigabit IP Phone | DFW Zultys Dealer';
     
     // Meta Description
     const metaDescription = document.querySelector('meta[name="description"]');
-    const description = 'The Zultys ZIP 47G is a premium Gigabit IP phone featuring a large 4.3-inch color display. Best-in-class performance for DFW executives, managers, and power users.';
+    const description = 'Zultys ZIP 47G professional Gigabit IP phone with 4.3-inch color display and 27 programmable keys, supplied and supported across Dallas-Fort Worth.';
     if (metaDescription) {
       metaDescription.setAttribute('content', description);
     } else {
@@ -277,7 +277,7 @@ export function ZIP47G() {
                     In today's digital age, the security of your business communications is paramount. The ZIP 47G supports industry-standard security protocols, including TLS and SRTP, to ensure that your voice traffic and signaling are encrypted and protected from unauthorized access. This is particularly important for DFW companies in sensitive industries such as healthcare, legal, and finance, where maintaining confidentiality is a legal and ethical requirement.
                   </p>
                   <p>
-                    Reliability is another core strength of the Zultys brand. The ZIP 47G is built with high-quality components and is designed for years of heavy business use. When combined with the redundant architecture of the Zultys MX platform, you can be confident that your communication system will be there when you need it most, providing the 99.999% uptime that modern businesses demand.
+                    Reliability is another core strength of the Zultys brand. The ZIP 47G is built with high-quality components and is designed for years of heavy business use. When combined with the redundant architecture of the Zultys MX platform, you can be confident that your communication system will be there when you need it most, providing the reliability that modern businesses demand.
                   </p>
                 </div>
                 <div>

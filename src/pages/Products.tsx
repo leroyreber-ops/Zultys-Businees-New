@@ -43,7 +43,9 @@ import {
   ZULTYS_MXIE,
   ZULTYS_MXMEETING,
   ZULTYS_MX_MOBILE_ZAC,
+  ZULTYS_IP_PHONES_BG,
   ZULTYS_GATEWAYS,
+  ZULTYS_CLOUD_SERVICES,
   ZULTYS_Z21I,
   ZULTYS_Z22G,
   ZULTYS_Z23G,
@@ -55,11 +57,11 @@ export function Products() {
 
   useEffect(() => {
     // Page Title
-    document.title = 'Zultys Products Fort Worth | Zultys MX250 MX30 MX-SE Dallas';
+    document.title = 'Zultys IP Phones & MX Systems | DFW Zultys Dealer';
     
     // Meta Description
     const metaDescription = document.querySelector('meta[name="description"]');
-    const description = 'Explore Zultys MX series in Fort Worth. Authorized dealer for Zultys MX250, MX30, MX-SE, IP phones, and software. Best pricing in Dallas-Fort Worth.';
+    const description = 'Explore real Zultys products in Fort Worth: MX250, MX-SE and MXvirtual systems, ZIP 49GA, 47GE and 45G IP phones, ZAC and MXmobile. Call 817-231-2962.';
     if (metaDescription) {
       metaDescription.setAttribute('content', description);
     } else {
@@ -89,7 +91,7 @@ export function Products() {
 
     // Open Graph Tags
     const ogTags = [
-      { property: 'og:title', content: 'Zultys Products Fort Worth | Zultys MX250 MX30 MX-SE Dallas' },
+      { property: 'og:title', content: 'Zultys IP Phones & MX Systems | DFW Zultys Dealer' },
       { property: 'og:description', content: 'Explore the complete Zultys MX product line in Fort Worth. Authorized dealer for Zultys MX250, MX30, MX-SE, IP phones, and unified communications software.' },
       { property: 'og:url', content: 'https://dallasfortworthzultys.com/products' },
       { property: 'og:type', content: 'website' },
@@ -163,10 +165,10 @@ export function Products() {
           link: '/fort-worth-zultys-mx-series',
         },
         {
-          name: 'Zultys MX30',
-          description: 'High-performance communication server for mid-sized businesses with 50-150 employees. Robust features in a compact 1U chassis.',
-          features: ['Up to 150 users', 'Compact 1U design', 'Full feature set', 'Energy efficient'],
-          image: ZULTYS_MX250,
+          name: 'Zultys MXvirtual',
+          description: 'The full Zultys MX IP-PBX as a virtual appliance that runs on your own hardware, giving your business local control and survivability during internet outages.',
+          features: ['Virtual IP-PBX appliance', 'Deploys on your hardware', 'Local survivability', 'Full MX feature set'],
+          image: ZULTYS_CLOUD_SERVICES,
           link: '/fort-worth-zultys-mx-series',
         },
         {
@@ -216,7 +218,7 @@ export function Products() {
         {
           name: 'ZIP 49GA Executive Phone',
           description: 'Premium executive phone with large color touchscreen and integrated video camera for high-level communication.',
-          features: ['8" color touchscreen', 'HD video camera', 'Bluetooth & Wi-Fi', '20 programmable keys'],
+          features: ['7" color touchscreen', 'HD video camera', 'Bluetooth & Wi-Fi', '27 programmable keys'],
           image: ZULTYS_ZIP_49G,
           link: '/fort-worth-zultys-zip-49g-phone',
         },
@@ -238,7 +240,7 @@ export function Products() {
           name: 'ZIP 43G Value Phone',
           description: 'Cost-effective Gigabit IP phone with a backlit display. Perfect for DFW businesses looking for value and performance.',
           features: ['2.8" backlit display', 'HD audio quality', 'Gigabit Ethernet', '3 line keys'],
-          image: ZULTYS_ZIP_45G, // Using 45G as placeholder
+          image: ZULTYS_IP_PHONES_BG,
           link: '/fort-worth-zultys-zip-43g-phone',
         },
         {
@@ -436,7 +438,7 @@ export function Products() {
           productName="MX Series"
           zultysAdvantages={[
             'Single-chassis all-in-one solution (no separate servers for voicemail, conferencing, etc.)',
-            'Industry-leading 99.99% uptime with redundant hardware options',
+            'Redundant hardware options for high availability',
             'Seamless scalability from 5 to 10,000 users across locations',
             'Native mobile apps that work exactly like your desk phone',
             'Open-standard SIP support for maximum hardware flexibility',
@@ -452,7 +454,7 @@ export function Products() {
           features={[
             { feature: 'All-in-One Architecture', zultys: true, competitor: false, zultysDetail: 'Single server for all apps', competitorDetail: 'Multiple servers required' },
             { feature: 'Mobile Integration', zultys: 'Superior', competitor: 'Basic', zultysDetail: 'Full feature parity', competitorDetail: 'Limited functionality' },
-            { feature: 'Uptime Guarantee', zultys: '99.99%', competitor: '99.9%', zultysDetail: 'Enterprise SLA', competitorDetail: 'Standard SLA' },
+            { feature: 'Reliability Design', zultys: 'Redundant hardware options', competitor: 'Varies by vendor', zultysDetail: 'High-availability architecture', competitorDetail: 'Standard architecture' },
             { feature: 'Scalability', zultys: true, competitor: true, zultysDetail: 'Up to 10k users', competitorDetail: 'Often requires rip-and-replace' },
             { feature: 'Local Support', zultys: true, competitor: false, zultysDetail: 'Fort Worth based', competitorDetail: 'National call center' },
           ]}
@@ -476,28 +478,28 @@ export function Products() {
               <div className="relative rounded-2xl overflow-hidden shadow-xl aspect-[16/9]">
                 <ImageWithFallback
                   src={OFFICE_COMMUNICATION}
-                  alt="Modern Office Communication Setup"
+                  alt="Zultys ZAC and MXmobile unified communications apps"
                   className="w-full h-full object-cover"
                   loading="lazy"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent flex items-end p-8">
                   <div className="text-white">
-                    <h3 className="text-2xl font-bold mb-2 text-white">Modern Office Integration</h3>
-                    <p className="text-white">Zultys hardware fits perfectly into any modern workspace.</p>
+                    <h3 className="text-2xl font-bold mb-2 text-white">Zultys ZAC Desktop App</h3>
+                    <p className="text-white">Manage calls, chat, presence and voicemail from one desktop window.</p>
                   </div>
                 </div>
               </div>
               <div className="relative rounded-2xl overflow-hidden shadow-xl aspect-[16/9]">
                 <ImageWithFallback
                   src={PEOPLE_ON_CALLS}
-                  alt="Business Team Collaborating with Zultys"
+                  alt="Zultys MXmobile smartphone app for business calls"
                   className="w-full h-full object-cover"
                   loading="lazy"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent flex items-end p-8">
                   <div className="text-white">
-                    <h3 className="text-2xl font-bold mb-2 text-white">Team Collaboration</h3>
-                    <p className="text-white">Empower your team with crystal-clear communication tools.</p>
+                    <h3 className="text-2xl font-bold mb-2 text-white">MXmobile App</h3>
+                    <p className="text-white">Your office extension, voicemail and chat on your smartphone.</p>
                   </div>
                 </div>
               </div>
@@ -527,7 +529,7 @@ export function Products() {
                 </p>
 
                 <p className="leading-relaxed mb-8">
-                  The flagship <strong>Zultys MX250 Fort Worth</strong> solution is designed for enterprises requiring maximum performance and scalability. Supporting up to 500 users per chassis and featuring redundant power supplies and hot-swappable drives, the MX250 delivers the 99.99% uptime that mission-critical business environments demand. For mid-sized organizations, the <strong>Zultys MX30 Dallas</strong> provides robust features in a compact 1U design, while the <strong>Zultys MX-SE DFW</strong> offers an affordable entry point for small businesses without sacrificing enterprise-grade capabilities.
+                  The flagship <strong>Zultys MX250 Fort Worth</strong> solution is designed for enterprises requiring maximum performance and scalability. Supporting up to 500 users per chassis and featuring redundant power supplies and hot-swappable drives, the MX250 delivers the reliability that mission-critical business environments demand. For mid-sized organizations, the <strong>Zultys MX30 Dallas</strong> provides robust features in a compact 1U design, while the <strong>Zultys MX-SE DFW</strong> offers an affordable entry point for small businesses without sacrificing enterprise-grade capabilities.
                 </p>
 
                 {/* Collapsible Content */}

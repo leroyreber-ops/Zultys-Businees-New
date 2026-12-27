@@ -122,9 +122,21 @@ function generatePrerenderBody(route: string, title: string, description: string
 
   if (isHome) {
     deepContent = `
+      <h2>How much does a Zultys business phone system cost in Dallas-Fort Worth?</h2>
+      <p><strong>DFW Business Communications designs Zultys cloud, on-premise, and hybrid phone systems for Dallas-Fort Worth businesses of every size. Cloud seats run on a predictable monthly subscription, on-premise MX systems are a one-time hardware investment, and every quote starts with a free on-site network assessment and number-porting plan — call (817) 231-2962.</strong></p>
+      <table>
+        <thead><tr><th>Decision</th><th>Zultys Cloud</th><th>On-Premise MX / MXvirtual</th><th>Hybrid</th></tr></thead>
+        <tbody>
+          <tr><td>Where the system runs</td><td>Hosted data centers</td><td>Appliance or virtual server in your office</td><td>On-site system with cloud backup</td></tr>
+          <tr><td>Upfront cost</td><td>Lowest — phones and setup</td><td>Higher — hardware purchase</td><td>Hardware plus failover service</td></tr>
+          <tr><td>Maintenance</td><td>Included, automatic updates</td><td>Your team or our local engineers</td><td>Shared</td></tr>
+          <tr><td>Internet outage</td><td>Calls reroute to mobile apps</td><td>Local calls, intercom and paging keep working</td><td>Automatic failover keeps calls flowing</td></tr>
+          <tr><td>Best for</td><td>Remote teams and fast growth</td><td>Control, ownership and survivability</td><td>Mission-critical multi-site offices</td></tr>
+        </tbody>
+      </table>
       <p>DFW Business Communications is the premier certified Zultys partner and telecom provider serving enterprises, mid-market businesses, and rapidly scaling organizations across Dallas, Fort Worth, Arlington, Plano, Frisco, Irving, and the surrounding North Texas metroplex. We specialize in designing, deploying, and maintaining resilient all-in-one unified communications (UCaaS), hybrid IP-PBX systems, SIP trunking, and cloud-hosted telecommunications architectures tailored specifically for demanding business environments.</p>
       <p>Modern organizations need communications systems that combine high-fidelity HD voice, enterprise call routing, integrated video conferencing, contact center reporting, and robust mobility through Zultys Advanced Communicator (ZAC) and MXmobile smartphone applications. Whether you operate a single corporate headquarters or manage a decentralized workforce across multiple commercial facilities, our local certified engineers guarantee zero-downtime number porting, seamless carrier coordination, custom dial plan programming, and on-site staff training.</p>
-      <p>Unlike national VoIP aggregators who route support calls to remote overseas call centers, DFW Business Communications delivers local, on-site technician dispatch within hours. Every installation is backed by comprehensive network readiness testing, QoS voice packet prioritization, carrier failover redundancy, and our 99.99% uptime guarantee.</p>
+      <p>Unlike national VoIP aggregators who route support calls to remote overseas call centers, DFW Business Communications delivers local, on-site technician dispatch within hours. Every installation is backed by comprehensive network readiness testing, QoS voice packet prioritization, carrier failover redundancy, and redundant, high-availability system design.</p>
     `;
     relatedLinks = [
       { label: 'Zultys Cloud Services', href: '/zultys-cloud-services' },
@@ -438,23 +450,41 @@ function injectSEOMetadataAndBody(html: string, urlPath: string): string {
   const canonicalUrl = `${siteUrl}${canonicalPath === '/' ? '' : canonicalPath}`;
 
   // 3. Determine if this page should be noindexed
+  // Templated city landing pages (/<city>-tx-zultys-*) are thin, city-name-swap
+  // pages. Per the Agency standard, only the strongest DFW market cities stay
+  // indexable; the rest are noindexed (pages still work for visitors/ads) and
+  // excluded from the sitemap (see src/utils/sitemapGenerator.ts).
+  const STRONG_CITY_KEYS = [
+    'fort-worth', 'dallas', 'arlington', 'plano', 'irving', 'frisco',
+    'mckinney', 'denton', 'garland', 'richardson', 'carrollton', 'lewisville',
+    'grand-prairie', 'mesquite', 'allen', 'mansfield', 'burleson', 'grapevine',
+    'southlake', 'keller',
+  ];
+  const templatedCityMatch = normPath.match(/^\/([a-z-]+)-tx-zultys-(phone-systems|voip|dealer)$/);
+  const isWeakTemplatedCityPage = !!templatedCityMatch && !STRONG_CITY_KEYS.includes(templatedCityMatch[1]);
+
   const isNoIndex = 
     normPath === '/seo-dashboard' || 
     normPath === '/admin/search-console' || 
     normPath === '/citation-health' || 
     normPath === '/admin/citations' ||
     normPath === '/seo-admin' ||
-    normPath.startsWith('/admin/');
+    normPath.startsWith('/admin/') ||
+    isWeakTemplatedCityPage;
 
-  const robotsDirective = isNoIndex 
+  const robotsDirective = isWeakTemplatedCityPage
+    ? "noindex, follow"
+    : isNoIndex 
     ? "noindex, nofollow, noarchive" 
     : "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1";
 
-  const googlebotDirective = isNoIndex 
+  const googlebotDirective = isWeakTemplatedCityPage
+    ? "noindex, follow"
+    : isNoIndex 
     ? "noindex, nofollow" 
     : "index, follow";
 
-  const ogImage = `${siteUrl}/og-image.jpg`;
+  const ogImage = 'https://images.dallasfortworthzultys.com/fort-worth-zultys-ip-phones-bg.jpg';
 
   // 4. Generate clean, unified @graph JSON-LD structured schema
   const isHome = normPath === '/' || normPath === '';
@@ -472,10 +502,6 @@ function injectSEOMetadataAndBody(html: string, urlPath: string): string {
     description: 'Authorized Zultys dealer, partner, and VoIP service provider serving Dallas, Fort Worth, and the entire DFW Metroplex.',
     email: 'info@dallasfortworthzultys.com',
     telephone: '+1-817-231-2962',
-    sameAs: [
-      'https://www.facebook.com/zultys',
-      'https://www.linkedin.com/company/zultys-inc-'
-    ],
     contactPoint: {
       '@type': 'ContactPoint',
       telephone: '+1-817-231-2962',
@@ -485,12 +511,30 @@ function injectSEOMetadataAndBody(html: string, urlPath: string): string {
     },
     address: {
       '@type': 'PostalAddress',
-      streetAddress: '201 Main St, Suite 600',
+      streetAddress: '2203 8th Ave',
       addressLocality: 'Fort Worth',
       addressRegion: 'TX',
-      postalCode: '76102',
+      postalCode: '76110',
       addressCountry: 'US'
-    }
+    },
+    openingHoursSpecification: {
+      '@type': 'OpeningHoursSpecification',
+      dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'],
+      opens: '08:00',
+      closes: '17:00'
+    },
+    knowsAbout: [
+      { '@type': 'Thing', name: 'Voice over IP', sameAs: 'https://en.wikipedia.org/wiki/Voice_over_IP' },
+      { '@type': 'Thing', name: 'IP PBX', sameAs: 'https://en.wikipedia.org/wiki/IP_PBX' },
+      { '@type': 'Thing', name: 'Unified communications', sameAs: 'https://en.wikipedia.org/wiki/Unified_communications' },
+      { '@type': 'Thing', name: 'SIP trunking', sameAs: 'https://en.wikipedia.org/wiki/SIP_trunking' }
+    ],
+    areaServed: [
+      { '@type': 'City', name: 'Fort Worth' },
+      { '@type': 'City', name: 'Dallas' },
+      { '@type': 'City', name: 'Arlington' },
+      { '@type': 'AdministrativeArea', name: 'Dallas-Fort Worth Metroplex, TX' }
+    ]
   });
 
   // Node 2: WebSite
@@ -644,18 +688,6 @@ function injectSEOMetadataAndBody(html: string, urlPath: string): string {
       priceRange: '$$',
       parentOrganization: {
         '@id': `${siteUrl}/#organization`
-      },
-      address: {
-        '@type': 'PostalAddress',
-        addressLocality: cityName,
-        addressRegion: 'TX',
-        postalCode: coords.zip,
-        addressCountry: 'US'
-      },
-      geo: {
-        '@type': 'GeoCoordinates',
-        latitude: coords.lat,
-        longitude: coords.lng
       },
       areaServed: {
         '@type': 'City',

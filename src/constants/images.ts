@@ -1,10 +1,12 @@
 // Shared image constants for the application
-export const HERO_BACKGROUND = 'https://picsum.photos/seed/tech/1920/1080';
-export const OFFICE_COMMUNICATION = 'https://picsum.photos/seed/office/1200/800';
-export const SUPPORT_TEAM = 'https://picsum.photos/seed/support/1200/800';
-export const PEOPLE_ON_CALLS = 'https://picsum.photos/seed/business/1200/800';
+export const HERO_BACKGROUND = 'https://images.dallasfortworthzultys.com/fort-worth-zultys-ip-phones-bg.jpg';
+export const OFFICE_COMMUNICATION = 'https://images.dallasfortworthzultys.com/Zultys-ZAC-and-Mobile-Zac.jpg';
+export const SUPPORT_TEAM = 'https://images.dallasfortworthzultys.com/Zultys-ZAC.png';
+export const PEOPLE_ON_CALLS = 'https://images.dallasfortworthzultys.com/zultys-mx-mobile.jpg';
 
-// Zultys Specific Products (EXACT URLs as requested by user)
+// Zultys Specific Products — real manufacturer product photos hosted on the
+// images.dallasfortworthzultys.com subdomain (authorized partner use).
+// Never replace these with generic stock/placeholder photos.
 export const ZULTYS_GATEWAYS = 'https://images.dallasfortworthzultys.com/dallas-fort-worth-zultys-Gateways-FXS-FXO.jpg';
 export const ZULTYS_Z21I = 'https://images.dallasfortworthzultys.com/Dallas-fort-worth-zultys-Z-21i-ip-phone.jpg';
 export const ZULTYS_Z22G = 'https://images.dallasfortworthzultys.com/Dallas-Fort-Worth-Zultys-Z-22G.jpg';
@@ -17,7 +19,7 @@ export const ZULTYS_IP_PHONES_BG = 'https://images.dallasfortworthzultys.com/for
 export const ZULTYS_LOGO = 'https://images.dallasfortworthzultys.com/fort-worth-zultys-logo.jpg';
 export const ZULTYS_CLOUD_SERVICES = 'https://images.dallasfortworthzultys.com/Zultys-Cloud-Services.jpg';
 export const ZULTYS_FORT_WORTH_BG = 'https://images.unsplash.com/photo-1549918864-48ac978761a4?auto=format&fit=crop&w=1200&h=800&q=80';
-export const ZULTYS_MX_MOBILE_ZAC = 'https://images.dallasfortworthzultys.com/zultys-mx-mobile-zac';
+export const ZULTYS_MX_MOBILE_ZAC = 'https://images.dallasfortworthzultys.com/Zultys-ZAC-and-Mobile-Zac.jpg';
 export const ZULTYS_MX_MOBILE = 'https://images.dallasfortworthzultys.com/zultys-mx-mobile.jpg';
 export const ZULTYS_MXSE = 'https://images.dallasfortworthzultys.com/Zultys-MX-SE.jpg';
 export const ZULTYS_MX250 = 'https://images.dallasfortworthzultys.com/zultys-mx250.png';

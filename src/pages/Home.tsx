@@ -58,20 +58,20 @@ export function Home() {
   const { openQuote } = useQuote();
 
   useSEO({
-    title: 'Fort Worth Zultys Dealer | #1 Zultys Partner Dallas-Fort Worth',
-    description: "Fort Worth's #1 authorized Zultys dealer. Expert phone system installation, support & sales in Dallas-Fort Worth. Local DFW support. Call 817-231-2962.",
+    title: 'Zultys Phone Systems Dallas-Fort Worth | DFW Dealer',
+    description: "Authorized Zultys dealer for Dallas-Fort Worth business phone systems \u2014 cloud VoIP, IP-PBX, IP phones, installation and local support. Call 817-231-2962.",
     keywords: 'Fort Worth Zultys, Dallas Zultys dealer, Zultys partner Fort Worth, Zultys phone system Dallas, Zultys MX250 Fort Worth, Zultys dealer DFW, Fort Worth VoIP, Dallas business phone systems, Zultys authorized partner, DFW Zultys installation',
     canonicalUrl: 'https://dallasfortworthzultys.com/',
-    ogTitle: 'Fort Worth Zultys Dealer | #1 Zultys Partner Dallas-Fort Worth',
-    ogDescription: "Fort Worth's #1 Zultys dealer & authorized partner. Expert installation, support & sales. Best pricing on Zultys MX250, MX30, MX-SE. Local DFW support.",
-    twitterTitle: 'Fort Worth Zultys Dealer | #1 Zultys Partner Dallas-Fort Worth',
-    twitterDescription: "Fort Worth's #1 Zultys dealer & authorized partner. Expert installation, support & sales. Best pricing on Zultys MX250, MX30, MX-SE.",
+    ogTitle: 'Zultys Phone Systems Dallas-Fort Worth | DFW Dealer',
+    ogDescription: "Authorized Zultys dealer for Dallas-Fort Worth business phone systems \u2014 cloud VoIP, IP-PBX, IP phones, installation and local support. Call 817-231-2962.",
+    twitterTitle: 'Zultys Phone Systems Dallas-Fort Worth | DFW Dealer',
+    twitterDescription: "Authorized Zultys dealer for Dallas-Fort Worth business phone systems \u2014 cloud VoIP, IP-PBX, IP phones, installation and local support. Call 817-231-2962.",
   });
 
   const benefits = [
     'Reduce telecommunication costs by up to 60%',
     'Scale instantly as your business grows',
-    '99.99% uptime SLA guarantee',
+    'Redundant, high-availability system design',
     '24/7 local Fort Worth support',
     'Mobile apps for iOS and Android',
     'Easy integration with existing tools',
@@ -80,10 +80,10 @@ export function Home() {
   ];
 
   const stats = [
-    { icon: Users, value: '500+', label: 'Fort Worth Businesses Served' },
-    { icon: TrendingUp, value: '99.99%', label: 'System Uptime' },
+    { icon: Users, value: 'Local', label: 'Fort Worth-Based Dealer & Support' },
+    { icon: TrendingUp, value: '24/7', label: 'Emergency Support for Clients' },
     { icon: Award, value: '15+', label: 'Years of Experience' },
-    { icon: Phone, value: '10,000+', label: 'Active Lines Managed' },
+    { icon: Phone, value: 'Zultys', label: 'Authorized Dealer — Sales & Service' },
   ];
 
   return (
@@ -229,7 +229,7 @@ export function Home() {
         <section className="py-12 border-y border-gray-100 bg-gray-50/50">
           <div className="mx-auto max-w-7xl px-6 lg:px-8">
             <p className="text-center text-sm font-bold text-gray-400 uppercase tracking-widest mb-8">
-              Trusted by 500+ North Texas Organizations
+              Trusted by North Texas Organizations
             </p>
             <div className="flex flex-wrap justify-center items-center gap-12 opacity-50 grayscale hover:grayscale-0 transition-all duration-500">
               {/* Placeholder for client logos - using descriptive text for now as per instructions */}
@@ -238,6 +238,35 @@ export function Home() {
               <div className="text-xl font-black text-charcoal">EDUCATION</div>
               <div className="text-xl font-black text-charcoal">RETAIL</div>
               <div className="text-xl font-black text-charcoal">GOVERNMENT</div>
+            </div>
+          </div>
+        </section>
+
+        {/* Quick Answer + Decision Matrix (Apex Protocol: AI citation block + Information Gain table) */}
+        <section className="py-16 bg-white border-b border-gray-100">
+          <div className="mx-auto max-w-7xl px-6 lg:px-8">
+            <h2 className="text-3xl md:text-4xl font-black text-charcoal mb-6">How much does a Zultys business phone system cost in Dallas–Fort Worth?</h2>
+            <p className="text-lg text-gray-700 leading-relaxed max-w-4xl mb-10">
+              <strong>DFW Business Communications designs Zultys cloud, on-premise, and hybrid phone systems for Dallas-Fort Worth businesses of every size. Cloud seats run on a predictable monthly subscription, on-premise MX systems are a one-time hardware investment, and every quote starts with a free on-site network assessment and number-porting plan — call 817-231-2962.</strong>
+            </p>
+            <div className="overflow-x-auto">
+              <table className="w-full text-left border border-gray-200 rounded-xl overflow-hidden">
+                <thead>
+                  <tr className="bg-slate-950 text-white">
+                    <th className="p-4 font-bold">Decision</th>
+                    <th className="p-4 font-bold">Zultys Cloud</th>
+                    <th className="p-4 font-bold">On-Premise MX / MXvirtual</th>
+                    <th className="p-4 font-bold">Hybrid</th>
+                  </tr>
+                </thead>
+                <tbody className="text-gray-700">
+                  <tr className="border-t border-gray-200"><td className="p-4 font-bold">Where the system runs</td><td className="p-4">Hosted data centers</td><td className="p-4">Appliance or virtual server in your office</td><td className="p-4">On-site system with cloud backup</td></tr>
+                  <tr className="border-t border-gray-200 bg-gray-50"><td className="p-4 font-bold">Upfront cost</td><td className="p-4">Lowest — phones and setup</td><td className="p-4">Higher — hardware purchase</td><td className="p-4">Hardware plus failover service</td></tr>
+                  <tr className="border-t border-gray-200"><td className="p-4 font-bold">Maintenance</td><td className="p-4">Included, automatic updates</td><td className="p-4">Your team or our local engineers</td><td className="p-4">Shared</td></tr>
+                  <tr className="border-t border-gray-200 bg-gray-50"><td className="p-4 font-bold">Internet outage</td><td className="p-4">Calls reroute to mobile apps</td><td className="p-4">Local calls, intercom and paging keep working</td><td className="p-4">Automatic failover keeps calls flowing</td></tr>
+                  <tr className="border-t border-gray-200"><td className="p-4 font-bold">Best for</td><td className="p-4">Remote teams and fast growth</td><td className="p-4">Control, ownership and survivability</td><td className="p-4">Mission-critical multi-site offices</td></tr>
+                </tbody>
+              </table>
             </div>
           </div>
         </section>
@@ -315,8 +344,8 @@ export function Home() {
                 {
                   icon: '☁️',
                   title: 'Cloud Hosted PBX / VoIP',
-                  tag: '$19–$35 / Seat',
-                  desc: 'Fully managed cloud phone system with 99.999% SLA, desktop ZAC softphone, mobile apps, and zero server maintenance.',
+                  tag: 'Per-Seat Pricing — Ask for a Quote',
+                  desc: 'Fully managed cloud phone system with redundant, high-availability design, desktop ZAC softphone, mobile apps, and zero server maintenance.',
                   action: 'Explore Cloud'
                 },
                 {

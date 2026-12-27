@@ -35,7 +35,7 @@ export function Contact() {
   });
 
   useEffect(() => {
-    document.title = 'Contact Us | DFW Business Communications | Zultys Fort Worth';
+    document.title = 'Contact DFW Zultys Experts | DFW Business Communications';
     
     const metaDescription = document.querySelector('meta[name="description"]');
     const description = 'Contact DFW Business Communications for Zultys phone systems in Fort Worth. Get a free quote, request support, or schedule a consultation.';
@@ -314,7 +314,7 @@ export function Contact() {
                   <div className="relative rounded-[2rem] overflow-hidden shadow-2xl border border-gray-100 aspect-video">
                     <ImageWithFallback
                       src={SUPPORT_TEAM}
-                      alt="Our Support Team"
+                      alt="Zultys ZAC unified communications desktop application"
                       className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                     />
                     <div className="absolute inset-0 bg-zultys-green/10"></div>
