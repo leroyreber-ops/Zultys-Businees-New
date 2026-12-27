@@ -141,10 +141,25 @@ export function extractRoutesFromApp(): string[] {
       "/seo-admin"
     ]);
 
+    // Templated city landing pages (/<city>-tx-zultys-*) are thin city-name-swap
+    // pages: only the strongest DFW markets stay in the sitemap/index; the rest
+    // are noindexed in the prerender (see scripts/seo-prerender.ts).
+    const STRONG_CITY_KEYS = [
+      "fort-worth", "dallas", "arlington", "plano", "irving", "frisco",
+      "mckinney", "denton", "garland", "richardson", "carrollton", "lewisville",
+      "grand-prairie", "mesquite", "allen", "mansfield", "burleson", "grapevine",
+      "southlake", "keller",
+    ];
+    const isWeakTemplatedCityPage = (norm: string): boolean => {
+      const m = norm.match(/^\/([a-z-]+)-tx-zultys-(phone-systems|voip|dealer)$/);
+      return !!m && !STRONG_CITY_KEYS.includes(m[1]);
+    };
+
     const validCanonicalRoutes = VALID_PATHS.filter((route) => {
       const norm = route.toLowerCase().trim();
       if (!norm || norm === "/index.html") return false;
       if (norm.startsWith("/admin/") || noindexRoutes.has(norm)) return false;
+      if (isWeakTemplatedCityPage(norm)) return false;
       if (canonicalMap[norm] && canonicalMap[norm] !== norm) return false;
       if (norm.endsWith(".html") && norm !== "/sitemap.html") return false;
       return true;
