@@ -71,7 +71,7 @@ export function Home() {
   const benefits = [
     'Reduce telecommunication costs by up to 60%',
     'Scale instantly as your business grows',
-    '99.99% uptime SLA guarantee',
+    'Redundant, high-availability system design',
     '24/7 local Fort Worth support',
     'Mobile apps for iOS and Android',
     'Easy integration with existing tools',
@@ -80,10 +80,10 @@ export function Home() {
   ];
 
   const stats = [
-    { icon: Users, value: '500+', label: 'Fort Worth Businesses Served' },
-    { icon: TrendingUp, value: '99.99%', label: 'System Uptime' },
+    { icon: Users, value: 'Local', label: 'Fort Worth-Based Dealer & Support' },
+    { icon: TrendingUp, value: '24/7', label: 'Emergency Support for Clients' },
     { icon: Award, value: '15+', label: 'Years of Experience' },
-    { icon: Phone, value: '10,000+', label: 'Active Lines Managed' },
+    { icon: Phone, value: 'Zultys', label: 'Authorized Dealer — Sales & Service' },
   ];
 
   return (
@@ -229,7 +229,7 @@ export function Home() {
         <section className="py-12 border-y border-gray-100 bg-gray-50/50">
           <div className="mx-auto max-w-7xl px-6 lg:px-8">
             <p className="text-center text-sm font-bold text-gray-400 uppercase tracking-widest mb-8">
-              Trusted by 500+ North Texas Organizations
+              Trusted by North Texas Organizations
             </p>
             <div className="flex flex-wrap justify-center items-center gap-12 opacity-50 grayscale hover:grayscale-0 transition-all duration-500">
               {/* Placeholder for client logos - using descriptive text for now as per instructions */}
@@ -344,8 +344,8 @@ export function Home() {
                 {
                   icon: '☁️',
                   title: 'Cloud Hosted PBX / VoIP',
-                  tag: '$19–$35 / Seat',
-                  desc: 'Fully managed cloud phone system with 99.999% SLA, desktop ZAC softphone, mobile apps, and zero server maintenance.',
+                  tag: 'Per-Seat Pricing — Ask for a Quote',
+                  desc: 'Fully managed cloud phone system with redundant, high-availability design, desktop ZAC softphone, mobile apps, and zero server maintenance.',
                   action: 'Explore Cloud'
                 },
                 {
