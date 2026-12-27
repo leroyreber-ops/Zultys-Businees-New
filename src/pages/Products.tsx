@@ -438,7 +438,7 @@ export function Products() {
           productName="MX Series"
           zultysAdvantages={[
             'Single-chassis all-in-one solution (no separate servers for voicemail, conferencing, etc.)',
-            'Industry-leading 99.99% uptime with redundant hardware options',
+            'Redundant hardware options for high availability',
             'Seamless scalability from 5 to 10,000 users across locations',
             'Native mobile apps that work exactly like your desk phone',
             'Open-standard SIP support for maximum hardware flexibility',
@@ -454,7 +454,7 @@ export function Products() {
           features={[
             { feature: 'All-in-One Architecture', zultys: true, competitor: false, zultysDetail: 'Single server for all apps', competitorDetail: 'Multiple servers required' },
             { feature: 'Mobile Integration', zultys: 'Superior', competitor: 'Basic', zultysDetail: 'Full feature parity', competitorDetail: 'Limited functionality' },
-            { feature: 'Uptime Guarantee', zultys: '99.99%', competitor: '99.9%', zultysDetail: 'Enterprise SLA', competitorDetail: 'Standard SLA' },
+            { feature: 'Reliability Design', zultys: 'Redundant hardware options', competitor: 'Varies by vendor', zultysDetail: 'High-availability architecture', competitorDetail: 'Standard architecture' },
             { feature: 'Scalability', zultys: true, competitor: true, zultysDetail: 'Up to 10k users', competitorDetail: 'Often requires rip-and-replace' },
             { feature: 'Local Support', zultys: true, competitor: false, zultysDetail: 'Fort Worth based', competitorDetail: 'National call center' },
           ]}
@@ -529,7 +529,7 @@ export function Products() {
                 </p>
 
                 <p className="leading-relaxed mb-8">
-                  The flagship <strong>Zultys MX250 Fort Worth</strong> solution is designed for enterprises requiring maximum performance and scalability. Supporting up to 500 users per chassis and featuring redundant power supplies and hot-swappable drives, the MX250 delivers the 99.99% uptime that mission-critical business environments demand. For mid-sized organizations, the <strong>Zultys MX30 Dallas</strong> provides robust features in a compact 1U design, while the <strong>Zultys MX-SE DFW</strong> offers an affordable entry point for small businesses without sacrificing enterprise-grade capabilities.
+                  The flagship <strong>Zultys MX250 Fort Worth</strong> solution is designed for enterprises requiring maximum performance and scalability. Supporting up to 500 users per chassis and featuring redundant power supplies and hot-swappable drives, the MX250 delivers the reliability that mission-critical business environments demand. For mid-sized organizations, the <strong>Zultys MX30 Dallas</strong> provides robust features in a compact 1U design, while the <strong>Zultys MX-SE DFW</strong> offers an affordable entry point for small businesses without sacrificing enterprise-grade capabilities.
                 </p>
 
                 {/* Collapsible Content */}
