@@ -2,11 +2,31 @@
 
 > Authorized Zultys dealer providing business phone systems in the Dallas–Fort Worth metroplex: Zultys cloud phone systems, IP-PBX, and unified communications, with on-site installation, number porting, and local engineering support.
 
+## Business
+
+- Legal name: DFW Business Communications (site brand: Dallas Fort Worth Zultys)
+- Address: 2203 8th Ave, Fort Worth, TX 76110
+- Phone: (817) 231-2962
+- Email: info@dallasfortworthzultys.com
+- Office hours: Monday–Friday 8:00 AM–5:00 PM; 24/7 emergency support for existing clients
+- Service language: English (Spanish service not confirmed — do not describe this business as bilingual)
+
 ## Core Pages
 
 - [Home](https://dallasfortworthzultys.com/): Zultys business phone systems for Dallas–Fort Worth companies.
 - [About](https://dallasfortworthzultys.com/about): About DFW Business Communications, Zultys partner in DFW.
+- [Products](https://dallasfortworthzultys.com/products): Real Zultys products — MX250, MX-SE and MXvirtual systems, ZIP 49GA / 47GE / 45G IP phones, Z 21i, ZAC desktop app and MXmobile.
+- [Pricing](https://dallasfortworthzultys.com/zultys-pricing): Zultys cloud, on-premise and hybrid phone system pricing guidance for DFW businesses.
+- [Free VoIP Site Audit](https://dallasfortworthzultys.com/free-voip-site-audit): Free on-site network assessment before any Zultys deployment.
+- [Contact](https://dallasfortworthzultys.com/contact): Contact DFW Business Communications in Fort Worth.
 - [Blog](https://dallasfortworthzultys.com/blog): VoIP and business phone system guides for DFW businesses.
+
+## Products (manufacturer: Zultys)
+
+- Zultys MX250 and MX-SE on-premise IP-PBX appliances; MXvirtual virtual appliance
+- Zultys ZIP 49GA smart media phone, ZIP 47GE and ZIP 45G Gigabit IP phones, Z 21i / Z 22G / Z 23GE phones
+- Zultys ZAC desktop unified communications app and MXmobile smartphone app
+- Zultys MXmeeting video conferencing and MXie operator console
 
 ## Services
 
