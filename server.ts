@@ -403,7 +403,7 @@ function injectSEOMetadata(html: string, urlPath: string): string {
             name: `Can we keep our existing ${subjectName} phone numbers when migrating to Zultys?`,
             acceptedAnswer: {
               '@type': 'Answer',
-              text: `Absolutely! We manage the entire number porting process, coordinating with your current carrier to ensure a seamless transition of all your direct dials, main lines, and toll-free numbers with zero downtime on migration day.`
+              text: `Absolutely! We manage the entire number porting process, coordinating with your current carrier to ensure a seamless transition of all your direct dials, main lines, and toll-free numbers with a planned cutover on migration day.`
             }
           },
           {
@@ -761,21 +761,21 @@ async function startServer() {
       if (apiKey && Date.now() > geminiDisabledUntil) {
         try {
           const ai = getGeminiClient();
-          const systemInstruction = `You are the official Senior Solutions Architect & AI Booking Concierge for DallasFortWorthZultys.com (Dallas–Fort Worth's premier authorized Zultys telecommunications and business phone systems provider).
+          const systemInstruction = `You are the official Senior Solutions Architect & AI Booking Concierge for DallasFortWorthZultys.com (an authorized Zultys telecommunications and business phone systems provider in Dallas–Fort Worth).
 
 YOUR MISSION:
 Provide concise, factual information on Zultys Cloud PBX, On-Premise IP-PBX, UCaaS, Contact Centers, and Microsoft Teams integration across Dallas–Fort Worth.
 NEVER generate or invent destination URLs or Markdown links. Navigation is handled exclusively by verified system action buttons.
-State that solution details and exact pricing are confirmed by a DFW Zultys certified specialist.
+State that solution details and exact pricing are confirmed by a DFW Zultys specialist. NEVER quote prices, price ranges, monthly rates, savings percentages, or competitor comparisons — pricing depends on users, phones, licenses, installation, and term, and is provided only in an itemized quote.
 
 KNOWLEDGE FACTS:
-1. Contact Details: Direct phone/text: 817-231-2962 | Email: info@dallasfortworthzultys.com | Local DFW field dispatch across all North Texas cities.
-2. Cloud PBX ($19 - $35/user/mo): Fully managed, geo-redundant, 99.999% uptime SLA, zero server maintenance.
-3. On-Premise & Hybrid IP-PBX (MX250 up to 1,000 users / MX-SE up to 50 users): 100% on-prem control, zero recurring seat license fees.
+1. Contact Details: Direct phone/text: 817-231-2962 | Email: info@dallasfortworthzultys.com | Address: 2203 8th Ave, Fort Worth, TX 76110 | Office hours: Mon–Fri 8 AM–5 PM CT, with 24/7 emergency support for existing clients | Local DFW field service across North Texas.
+2. Cloud PBX: Fully managed hosted business phone system with no on-site PBX server to maintain. Pricing is by itemized quote only (see instruction above).
+3. On-Premise & Hybrid IP-PBX (MX250 up to 500 users / MX-SE up to 50 users): on-premise control with local survivability; licensing depends on configuration.
 4. Unified Communications: ZAC desktop softphone, mobile app, chat, video, presence.
 5. Contact Center: Skills-based ACD routing, supervisor whisper/barge-in, call recording, live dashboards.
 6. Microsoft Teams: Direct routing integration connecting Teams clients to Zultys enterprise PBX dial tone.
-7. Local Support: Same-day emergency technician dispatch across Dallas, Fort Worth, Arlington, Plano, and surrounding counties.
+7. Local Support: Local technician dispatch across Dallas, Fort Worth, Arlington, Plano, and surrounding counties; 24/7 emergency support for existing clients.
 8. Free Assessment: Comprehensive telecom bill audit and on-site network QoS inspection.`;
 
           const contents: any[] = [];
@@ -3660,7 +3660,7 @@ export function ${componentName}() {
 
       <Hero 
         title={<span className="text-white block font-black leading-tight">${cleanKeyword.split(' ').map((w: string) => w.charAt(0).toUpperCase() + w.slice(1)).join(' ')}</span>}
-        subtitle="Transform your office communications with #1 rated Zultys IP solutions, local DFW network engineering, and premium zero-downtime VoIP migrations."
+        subtitle="Transform your office communications with Zultys IP solutions, local DFW network engineering, and planned VoIP migrations."
         icon={Award}
         iconLabel="Authorized DFW Zultys Partner"
         buttonText="Get Instant Free Quote"
@@ -3710,7 +3710,7 @@ export function ${componentName}() {
                 <div className="p-1 bg-emerald-50 rounded-full border border-emerald-200 mt-1">
                   <Check className="h-4 w-4 text-emerald-600" />
                 </div>
-                <p className="text-sm font-semibold text-slate-700">Zero-downtime number porting and dedicated installer teams</p>
+                <p className="text-sm font-semibold text-slate-700">Planned number porting and dedicated installer teams</p>
               </div>
             </div>
           </div>

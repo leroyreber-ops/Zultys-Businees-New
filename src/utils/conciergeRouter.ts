@@ -21,7 +21,7 @@ export interface ConciergeRouteResult {
   disclosure: string;
 }
 
-const SPECIALIST_DISCLOSURE = "Solution details and exact pricing are confirmed by a DFW Zultys certified specialist.";
+const SPECIALIST_DISCLOSURE = "Solution details and exact pricing are confirmed by a DFW Zultys specialist.";
 
 /**
  * Deterministically routes user questions to verified answers and 2–3 allowlisted canonical destination actions.
@@ -108,7 +108,7 @@ export function routeConciergeIntent(query: string, rawAnswer?: string): Concier
     return {
       intent: 'pricing-quote',
       intentLabel: 'Pricing & Cost Estimate',
-      verifiedAnswer: rawAnswer || "Zultys Cloud PBX seats typically range from $19 to $35/user/month based on feature tiers (standard voice vs executive UCaaS and mobile softphones). On-premise MX systems have zero recurring seat licensing fees. We offer transparent quotes and a free on-site telecom bill audit.",
+      verifiedAnswer: rawAnswer || "Pricing depends on the deployment you choose (cloud, on-premise, or hybrid), how many users and phones you need, licenses and features, installation and cabling, and contract term. We provide an itemized quote before you commit — see the pricing page for the factors involved, or request a quote and we will price your actual setup.",
       actions: [
         {
           id: 'pricing',
@@ -213,7 +213,7 @@ export function routeConciergeIntent(query: string, rawAnswer?: string): Concier
     return {
       intent: 'cloud-pbx',
       intentLabel: 'Cloud PBX & Hosted Phone Systems',
-      verifiedAnswer: rawAnswer || "Zultys Cloud Services provide a fully hosted business phone system with 99.999% reliability, zero closet hardware maintenance, mobile softphones (ZAC), and seamless number porting with zero downtime during cutover.",
+      verifiedAnswer: rawAnswer || "Zultys Cloud Services provide a fully hosted business phone system with no on-site PBX hardware to maintain, mobile softphones (ZAC), and planned number porting designed to keep your phones working through cutover.",
       actions: [
         {
           id: 'cloud-pbx',
@@ -283,7 +283,7 @@ export function routeConciergeIntent(query: string, rawAnswer?: string): Concier
     return {
       intent: 'installation-support',
       intentLabel: 'Local DFW Support & Installation',
-      verifiedAnswer: rawAnswer || "We provide certified on-site technicians across Dallas, Fort Worth, Arlington, Plano, and all surrounding North Texas communities. Services include emergency dispatch, system moves, additions, structured Cat6 cabling, and QoS optimization.",
+      verifiedAnswer: rawAnswer || "We provide local on-site technicians across Dallas, Fort Worth, Arlington, Plano, and surrounding North Texas communities. Office hours are Mon–Fri 8 AM–5 PM, with 24/7 emergency support for clients. Services include system moves, additions, structured Cat6 cabling, and QoS optimization. Email: info@dallasfortworthzultys.com.",
       actions: [
         {
           id: 'support-installation',

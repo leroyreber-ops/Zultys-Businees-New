@@ -21,7 +21,7 @@ export const CONCIERGE_DESTINATIONS: Record<string, ConciergeDestination> = {
     label: 'Zultys Cloud PBX & Hosted VoIP',
     category: 'Cloud Phone Systems',
     canonicalUrl: '/zultys-cloud-services',
-    description: 'Fully hosted cloud phone systems with 99.999% uptime, mobile apps, and zero server maintenance.'
+    description: 'Fully hosted cloud phone systems with mobile apps and no on-site server to maintain.'
   },
   'hybrid-pbx': {
     id: 'hybrid-pbx',

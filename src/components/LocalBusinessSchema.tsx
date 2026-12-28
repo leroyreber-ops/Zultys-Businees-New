@@ -192,7 +192,7 @@ export function LocalBusinessSchema({ path }: LocalBusinessSchemaProps) {
           name: `Can we keep our existing ${cityName} phone numbers when migrating to Zultys?`,
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Absolutely! We manage the entire number porting process, coordinating with your current carrier to ensure a seamless transition of all your direct dials, main lines, and toll-free numbers with zero downtime on migration day.',
+            text: 'Absolutely! We manage the entire number porting process, coordinating with your current carrier to ensure a seamless transition of all your direct dials, main lines, and toll-free numbers with a planned cutover on migration day.',
           },
         },
         {

@@ -13,6 +13,7 @@ import { execSync } from 'child_process';
 import fs from 'fs';
 import path from 'path';
 import { VALID_PATHS } from '../src/routes';
+import { extractRoutesFromApp } from '../src/utils/sitemapGenerator';
 import { canonicalMap } from '../src/canonicalMap';
 
 async function runTests() {
@@ -148,7 +149,8 @@ async function runTests() {
 
   const sitemapXml = fs.readFileSync(path.join(distDir, 'sitemap.xml'), 'utf8');
   const locCount = (sitemapXml.match(/<loc>/g) || []).length;
-  assert(locCount === 241, `sitemap.xml contains exactly 241 canonical URLs (found ${locCount})`);
+  const expectedCount = extractRoutesFromApp().length;
+  assert(locCount === expectedCount, `sitemap.xml contains exactly the canonical route registry URLs (expected ${expectedCount}, found ${locCount})`);
   assert(!sitemapXml.includes('<loc>https://dallasfortworthzultys.com/dallas</loc>'), 'sitemap.xml excludes 301 alias /dallas');
   assert(!sitemapXml.includes('<loc>https://dallasfortworthzultys.com/pricing</loc>'), 'sitemap.xml excludes 301 alias /pricing');
 

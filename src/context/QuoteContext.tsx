@@ -11,7 +11,14 @@ const QuoteContext = createContext<QuoteContextType | undefined>(undefined);
 export function QuoteProvider({ children }: { children: ReactNode }) {
   const [isQuoteOpen, setIsQuoteOpen] = useState(false);
 
-  const openQuote = () => setIsQuoteOpen(true);
+  const openQuote = () => {
+    // Close the AI concierge overlay first: it renders after this modal in the
+    // DOM at the same z-index and would otherwise intercept every click.
+    if (typeof window !== 'undefined') {
+      window.dispatchEvent(new CustomEvent('close-ai-booking'));
+    }
+    setIsQuoteOpen(true);
+  };
   const closeQuote = () => setIsQuoteOpen(false);
 
   return (

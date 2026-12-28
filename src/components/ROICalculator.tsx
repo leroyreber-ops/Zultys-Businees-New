@@ -55,10 +55,10 @@ export function ROICalculator({
             <span className="text-xs font-black uppercase tracking-widest">ROI Savings Estimator</span>
           </div>
           <h2 className="text-4xl md:text-5xl font-black text-slate-900 mb-6 tracking-tight">
-            See How Much DFW Business Communications Saves You
+            Estimate Your Phone System Costs
           </h2>
           <p className="text-xl text-slate-600 max-w-3xl mx-auto leading-relaxed">
-            As Fort Worth's premier Zultys partner, we negotiate the best pricing for your business. Calculate your real savings when you work with us—we handle everything from pricing to installation to ongoing support.
+            Compare example hardware and monthly rates side by side to see how phone system costs add up. This estimator uses illustrative example rates only — your actual quote is itemized for your phones, users, installation, and services.
           </p>
         </div>
 
@@ -176,7 +176,7 @@ export function ROICalculator({
               <div className="relative z-10">
                 <div className="flex items-center gap-3 mb-4">
                   <TrendingDown className="h-8 w-8 text-zultys-green" />
-                  <h4 className="text-lg font-black uppercase tracking-wider text-slate-300">Your Total Savings</h4>
+                  <h4 className="text-lg font-black uppercase tracking-wider text-slate-300">Estimated Cost Difference</h4>
                 </div>
                 
                 <div className="flex flex-wrap items-baseline gap-4 mb-4">
@@ -184,24 +184,24 @@ export function ROICalculator({
                     ${Math.abs(savings.totalSavings).toLocaleString()}
                   </span>
                   <span className="text-xs font-black uppercase tracking-widest text-zultys-green bg-zultys-green/10 px-3 py-1.5 rounded-full border border-zultys-green/20 animate-pulse">
-                    Instant Benefit
+                    Illustrative Estimate
                   </span>
                 </div>
 
                 <p className="text-slate-300 text-base font-bold leading-relaxed mb-6">
-                  Over <span className="text-white font-black">{timeframe} {timeframe === 1 ? 'year' : 'years'}</span> with <span className="text-white font-black">{quantity} {productType === 'phone' ? 'phones' : 'systems'}</span> compared to standard direct market rates.
+                  Over <span className="text-white font-black">{timeframe} {timeframe === 1 ? 'year' : 'years'}</span> with <span className="text-white font-black">{quantity} {productType === 'phone' ? 'phones' : 'systems'}</span> compared to the example competitor rates shown in this estimator.
                 </p>
 
                 {savings.savingsPercentage > 0 && (
                   <div className="pt-5 border-t border-white/10 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
                     <div>
                       <p className="text-2xl font-black text-zultys-gold">
-                        {savings.savingsPercentage.toFixed(1)}% Lower TCO
+                        {savings.savingsPercentage.toFixed(1)}% Lower Estimated Cost
                       </p>
-                      <p className="text-xs text-slate-400 font-bold mt-0.5">vs. going direct to competitors</p>
+                      <p className="text-xs text-slate-400 font-bold mt-0.5">vs. the example rates shown</p>
                     </div>
                     <span className="text-[10px] font-mono font-black uppercase tracking-widest text-zultys-gold bg-zultys-gold/10 px-3 py-1.5 rounded-md border border-zultys-gold/20">
-                      Best Value DFW Guaranteed
+                      Example Rates Only — Not an Offer
                     </span>
                   </div>
                 )}
@@ -218,10 +218,10 @@ export function ROICalculator({
                 </h4>
                 <div className="space-y-4">
                   {[
-                    { title: "Partner Volume Pricing", desc: "We negotiate bulk rates you can't get on your own" },
+                    { title: "Itemized Local Quotes", desc: "Pricing based on your actual phones, users, and services" },
                     { title: "Fort Worth Local Support", desc: "We're here when you need us—not a distant call center" },
                     { title: "Expert Installation", desc: "Professional deployment included in your package" },
-                    { title: "Lifetime Tech Support", desc: "We stand behind everything we sell" }
+                    { title: "Ongoing Local Support", desc: "Local help for the systems we install and service" }
                   ].map((item, idx) => (
                     <div key={idx} className="flex items-start gap-2.5">
                       <CheckCircle className="h-4.5 w-4.5 text-zultys-green flex-shrink-0 mt-0.5" />
@@ -268,12 +268,16 @@ export function ROICalculator({
                 </div>
 
                 <div className="text-[10px] font-bold text-zultys-gold mt-4 bg-zultys-gold/10 p-2.5 rounded-lg border border-zultys-gold/10 text-center leading-snug">
-                  Saving you ${(savings.competitorTotalCost - savings.zultysTotalCost).toLocaleString()} total!
+                  Estimated difference: ${(savings.competitorTotalCost - savings.zultysTotalCost).toLocaleString()} over the period shown, using the example rates above.
                 </div>
               </Card>
             </div>
           </div>
         </div>
+
+        <p className="text-xs text-slate-500 max-w-4xl mx-auto text-center mt-10 leading-relaxed">
+          Illustrative estimate only: the example rates in this calculator ($250 vs. $380 per phone and $35 vs. $55 per phone per month) are assumptions for comparison, not offers, quotes, or verified competitor prices. Actual pricing depends on phone model, number of users, licenses and features, contract term, installation and cabling, and services selected. Taxes, fees, and network equipment are not included. Contact DFW Business Communications for an itemized quote for your office.
+        </p>
 
         {/* Dynamic Consultation Callout */}
         <div className="text-center mt-12 bg-slate-950 border border-white/5 rounded-[2.5rem] p-8 md:p-12 text-white relative overflow-hidden shadow-2xl">
@@ -283,10 +287,10 @@ export function ROICalculator({
           
           <div className="relative z-10 max-w-3xl mx-auto">
             <h3 className="text-2xl md:text-3xl font-black mb-4 tracking-tight">
-              Let Us Negotiate Your Best Deal
+              Get an Itemized Quote for Your Office
             </h3>
             <p className="text-lg text-slate-300 mb-8 leading-relaxed font-medium">
-              As Fort Worth's authorized Zultys partner with 15+ years of experience, we leverage our relationships to get you pricing and support that competitors simply can't match. Call Leroy today!
+              As Fort Worth's authorized Zultys partner, we prepare an itemized quote based on your actual phones, users, licenses, installation, and services — no example-rate guesswork. Call (817) 231-2962 today!
             </p>
             <div className="flex flex-col sm:flex-row justify-center gap-4">
               <Button 

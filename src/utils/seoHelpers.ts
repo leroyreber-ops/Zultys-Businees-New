@@ -388,8 +388,8 @@ export function generateEliteRawMetadata(path: string): { title: string; descrip
   // 1. Home / Root Page
   if (normalized === '' || normalized === '/' || normalized === '/index.html') {
     return {
-      title: 'Zultys Phone Systems Dallas-Fort Worth | Cloud VoIP & IP-PBX Dealer',
-      description: 'Maximize business productivity with Zultys cloud phone systems, IP-PBX, and unified communications in Dallas-Fort Worth. Authorized dealer providing on-site installation, zero-downtime porting, and 24/7 local engineering support.',
+      title: 'Business Phone Systems Dallas–Fort Worth | Zultys Solutions',
+      description: 'Business phone systems and cloud VoIP for Dallas–Fort Worth — installation, number porting, training, and local Zultys support. Call 817-231-2962.',
       keywords: 'Zultys phone systems DFW, cloud phone system Dallas, VoIP solutions Fort Worth, Zultys DFW dealer, DFW business communications, business VoIP Texas'
     };
   }
@@ -514,7 +514,7 @@ export function generateEliteRawMetadata(path: string): { title: string; descrip
   if (normalized === '/pricing' || normalized === '/zultys-pricing') {
     return {
       title: 'Zultys VoIP & Cloud Phone System Pricing | DFW Business Telecom',
-      description: 'Explore highly flexible pricing for Zultys Cloud licenses, custom hybrid deployments, and dedicated on-premise IP-PBX servers. Get your free, rapid cost audit today with zero hidden fees.',
+      description: 'See what affects Zultys phone system pricing — phones, users, licenses, installation, and services — and request an itemized quote. Call 817-231-2962.',
       keywords: 'Zultys pricing, business phone system cost, VoIP subscription rates Dallas, cloud PBX price Fort Worth'
     };
   }
@@ -623,11 +623,11 @@ export function generateEliteRawMetadata(path: string): { title: string; descrip
     normalized.includes('security')
   ) {
     let topic = 'Business Communications';
-    if (normalized.includes('support')) topic = 'Local Certified 24/7 Zultys Support & Maintenance';
+    if (normalized.includes('support')) topic = 'Zultys Support & Maintenance';
     else if (normalized.includes('on-premise')) topic = 'On-Premise Zultys IP-PBX Servers & Hardware Appliances';
     else if (normalized.includes('hybrid')) topic = 'Flexible Hybrid Zultys Phone Systems';
     else if (normalized.includes('contact-center')) topic = 'Enterprise Omnichannel Zultys Contact Center Call Routing';
-    else if (normalized.includes('installation')) topic = 'Certified Professional On-Site VoIP Installation & Cabling';
+    else if (normalized.includes('installation')) topic = 'Professional On-Site VoIP Installation & Cabling';
     else if (normalized.includes('training')) topic = 'Custom Hands-on Staff & Administrator Zultys Training';
     else if (normalized.includes('migration')) topic = 'Seamless Legacy System to Zultys Migration Guide';
     else if (normalized.includes('crm')) topic = 'Salesforce, Hubspot & Custom CRM Zultys Telephony Integration';
@@ -636,7 +636,7 @@ export function generateEliteRawMetadata(path: string): { title: string; descrip
 
     return {
       title: `${topic} | Dallas-Fort Worth`,
-      description: `Get professional, certified Zultys ${topic.toLowerCase()} services in DFW. We deliver expert local design, implementation, and immediate local troubleshooting with certified on-site technicians.`,
+      description: `${topic} for Dallas-Fort Worth businesses from DFW Business Communications — local design, installation, training, and support. Call 817-231-2962.`,
       keywords: `${topic}, Zultys services Dallas, VoIP support Fort Worth, business communications help Texas, unified communications setup`
     };
   }
@@ -659,7 +659,7 @@ function enhanceTitleWithFocusKeywords(title: string, path: string): string {
 
   // If path is root, return a highly optimized home page title under 60 characters
   if (lp === '/' || lp === '/index.html' || lp === '') {
-    return 'Zultys Partner Dallas-Fort Worth | Business Phone Systems';
+    return 'Business Phone Systems Dallas–Fort Worth | Zultys Solutions';
   }
 
   let cleanTitle = title
@@ -706,7 +706,7 @@ function enhanceTitleWithFocusKeywords(title: string, path: string): string {
   }
   // 5. Fort Worth specific paths
   else if (lp.includes('fort-worth') && !lp.includes('dallas')) {
-    enhanced = `Zultys Phone Systems Fort Worth | Local Support`;
+    enhanced = cleanTitle.length >= 15 ? cleanTitle : `Zultys Phone Systems Fort Worth | Business VoIP`;
   }
   // 5. Solution/vertical paths
   else if (

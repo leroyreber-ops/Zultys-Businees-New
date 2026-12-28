@@ -152,7 +152,7 @@ export function CompetitorComparison({
             Don't Buy Direct—Partner With Fort Worth's Zultys Experts
           </h3>
           <p className="text-xl text-purple-100 mb-6 max-w-3xl mx-auto">
-            DFW Business Communications gets you better Zultys pricing than going direct, plus expert installation, training, and lifetime Fort Worth support. We negotiate on your behalf to ensure maximum value and minimal headaches.
+            DFW Business Communications provides itemized local Zultys pricing, plus expert installation, training, and ongoing Fort Worth support — one local team for your system from quote to ongoing service.
           </p>
           <div className="flex flex-wrap justify-center gap-4">
             <div className="bg-white/20 backdrop-blur-sm px-6 py-3 rounded-lg">
@@ -164,7 +164,7 @@ export function CompetitorComparison({
               <div className="text-sm text-purple-100">Local installation</div>
             </div>
             <div className="bg-white/20 backdrop-blur-sm px-6 py-3 rounded-lg">
-              <div className="text-2xl font-bold">✓ Lifetime Support</div>
+              <div className="text-2xl font-bold">✓ Ongoing Local Support</div>
               <div className="text-sm text-purple-100">We're always here</div>
             </div>
           </div>

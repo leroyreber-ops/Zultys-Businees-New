@@ -36,8 +36,10 @@ export function QuotePopup({ isOpen, onClose }: QuotePopupProps) {
       return;
     }
 
+    // Delivery happens ONLY here, on the final step's explicit submit.
+    // Steps 1-3 advance locally and never contact the server.
     setIsSubmitting(true);
-    
+
     try {
       const response = await fetch('/api/send-email', {
         method: 'POST',
@@ -57,9 +59,14 @@ export function QuotePopup({ isOpen, onClose }: QuotePopupProps) {
         })
       });
 
-      const data = await response.json();
+      let data: any = null;
+      try {
+        data = await response.json();
+      } catch {
+        data = null;
+      }
 
-      if (data.success) {
+      if (response.ok && data && data.success) {
         toast.success('Quote Request Sent!', {
           description: data.message || "We'll prepare your custom Zultys quote and contact you shortly."
         });
@@ -80,7 +87,7 @@ export function QuotePopup({ isOpen, onClose }: QuotePopupProps) {
         }, 2000);
       } else {
         toast.error('Submission Could Not Be Completed', {
-          description: data.error || data.message || 'Please call us at 817-231-2962 for an immediate quote.'
+          description: (data && (data.error || data.message)) || 'Please call us at 817-231-2962 for an immediate quote.'
         });
       }
     } catch (error) {
@@ -97,7 +104,7 @@ export function QuotePopup({ isOpen, onClose }: QuotePopupProps) {
   const progress = (step / 4) * 100;
 
   return (
-    <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-950/60 backdrop-blur-md">
+    <div className="fixed inset-0 z-[80] flex items-center justify-center p-4 bg-slate-950/60 backdrop-blur-md">
       <motion.div 
         initial={{ opacity: 0, scale: 0.95, y: 20 }}
         animate={{ opacity: 1, scale: 1, y: 0 }}

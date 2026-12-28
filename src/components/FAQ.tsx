@@ -9,7 +9,7 @@ const faqs = [
   },
   {
     question: "Can I keep my existing phone numbers?",
-    answer: "Yes, absolutely. We handle the entire porting process for you, ensuring a seamless transition of your local and toll-free numbers from your current provider to your new Zultys system with zero downtime."
+    answer: "Yes, absolutely. We handle the entire porting process for you, with a planned cutover designed to keep your phones working while your local and toll-free numbers move from your current provider to your new Zultys system."
   },
   {
     question: "Do you provide on-site installation in Fort Worth and Dallas?",

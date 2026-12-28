@@ -44,7 +44,7 @@ export function AIBookingSchema() {
                 "itemOffered": {
                   "@type": "Service",
                   "name": "Zultys Cloud Hosted PBX & VoIP",
-                  "description": "Fully managed enterprise cloud telephone system with 99.999% uptime SLA, desktop ZAC softphone, and mobile app."
+                  "description": "Fully managed enterprise cloud telephone system with desktop ZAC softphone and mobile app."
                 }
               },
               {
@@ -52,7 +52,7 @@ export function AIBookingSchema() {
                 "itemOffered": {
                   "@type": "Service",
                   "name": "Zultys On-Premise IP-PBX (MX250 & MX-SE)",
-                  "description": "Dedicated on-site IP telecommunications server supporting up to 1,000 users with zero recurring seat fees."
+                  "description": "Dedicated on-site IP telecommunications server supporting up to 500 users."
                 }
               },
               {
@@ -91,7 +91,7 @@ export function AIBookingSchema() {
               "name": "How much does a Zultys business phone system cost in Dallas–Fort Worth?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Zultys Cloud Hosted PBX systems range from $19 to $35 per user per month depending on features (such as softphones, video conferencing, and mobile ZAC). On-premise MX systems (MX250 and MX-SE) are purchased as capital hardware starting around $2,500 to $6,500+ with zero recurring seat licensing fees, delivering major 5-year total cost of ownership savings."
+                "text": "Pricing depends on deployment style (cloud hosted vs. on-premise appliance), user count, phones, licenses and features, installation, and contract term. DFW Business Communications provides an itemized quote for your actual setup before you commit."
               }
             },
             {
@@ -99,7 +99,7 @@ export function AIBookingSchema() {
               "name": "Can we keep our existing business phone numbers when switching to Zultys?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Yes, 100%. All existing local phone numbers, toll-free lines, direct inward dials (DIDs), and fax lines are seamlessly ported with zero downtime during system cutover."
+                "text": "Yes. All existing local phone numbers, toll-free lines, direct inward dials (DIDs), and fax lines are ported with a planned cutover designed to keep your phones working during the transition."
               }
             },
             {

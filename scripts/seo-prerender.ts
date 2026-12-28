@@ -74,7 +74,7 @@ function generatePrerenderBody(route: string, title: string, description: string
   // 1. Determine exact H1
   let h1 = title.split('|')[0].trim();
   if (isHome) {
-    h1 = "Zultys Business Phone Systems in Dallas–Fort Worth";
+    h1 = "Business Phone Systems for Dallas–Fort Worth Businesses";
   } else if (norm.includes('pricing')) {
     h1 = "Zultys VoIP & Cloud Phone System Pricing";
   } else if (norm.includes('cloud')) {
@@ -134,8 +134,8 @@ function generatePrerenderBody(route: string, title: string, description: string
           <tr><td>Best for</td><td>Remote teams and fast growth</td><td>Control, ownership and survivability</td><td>Mission-critical multi-site offices</td></tr>
         </tbody>
       </table>
-      <p>DFW Business Communications is the premier certified Zultys partner and telecom provider serving enterprises, mid-market businesses, and rapidly scaling organizations across Dallas, Fort Worth, Arlington, Plano, Frisco, Irving, and the surrounding North Texas metroplex. We specialize in designing, deploying, and maintaining resilient all-in-one unified communications (UCaaS), hybrid IP-PBX systems, SIP trunking, and cloud-hosted telecommunications architectures tailored specifically for demanding business environments.</p>
-      <p>Modern organizations need communications systems that combine high-fidelity HD voice, enterprise call routing, integrated video conferencing, contact center reporting, and robust mobility through Zultys Advanced Communicator (ZAC) and MXmobile smartphone applications. Whether you operate a single corporate headquarters or manage a decentralized workforce across multiple commercial facilities, our local certified engineers guarantee zero-downtime number porting, seamless carrier coordination, custom dial plan programming, and on-site staff training.</p>
+      <p>DFW Business Communications is a local Zultys partner and telecom provider serving businesses across Dallas, Fort Worth, Arlington, Plano, Frisco, Irving, and the surrounding North Texas metroplex. We specialize in designing, deploying, and maintaining resilient all-in-one unified communications (UCaaS), hybrid IP-PBX systems, SIP trunking, and cloud-hosted telecommunications architectures tailored specifically for demanding business environments.</p>
+      <p>Modern organizations need communications systems that combine high-fidelity HD voice, enterprise call routing, integrated video conferencing, contact center reporting, and robust mobility through Zultys Advanced Communicator (ZAC) and MXmobile smartphone applications. Whether you operate a single corporate headquarters or manage a decentralized workforce across multiple commercial facilities, our local engineers handle planned number porting, carrier coordination, custom dial plan programming, and on-site staff training.</p>
       <p>Unlike national VoIP aggregators who route support calls to remote overseas call centers, DFW Business Communications delivers local, on-site technician dispatch within hours. Every installation is backed by comprehensive network readiness testing, QoS voice packet prioritization, carrier failover redundancy, and redundant, high-availability system design.</p>
     `;
     relatedLinks = [
@@ -154,7 +154,7 @@ function generatePrerenderBody(route: string, title: string, description: string
     deepContent = `
       <p>The ${h1} represents the pinnacle of enterprise communication hardware, built from the ground up for maximum voice clarity, reliable hardware longevity, and effortless day-to-day usability. Engineered specifically to interface natively with the Zultys MXvirtual, cloud-hosted, and on-premise IP-PBX platforms, this solution eliminates the interoperability issues and voice latency typical of generic third-party SIP hardware.</p>
       <p>Key architectural highlights include dual auto-sensing Gigabit Ethernet ports with integrated Power over Ethernet (PoE), dedicated hardware acoustic echo cancellation, wideband HD audio codecs (including G.722 and Opus), and full cryptographic support via TLS and SRTP. Users benefit from programmable multi-function keys for one-touch speed dialing, busy lamp fields (BLF), park slots, call recording triggers, and intercom paging.</p>
-      <p>When you purchase or lease your Zultys communication hardware through DFW Business Communications, our certified technical team provisions every phone with zero-touch automated configuration, executes rigorous on-site switch and cabling audits, and provides hands-on executive training for your entire team across Dallas and Fort Worth.</p>
+      <p>When you purchase or lease your Zultys communication hardware through DFW Business Communications, our local technical team provisions every phone with zero-touch automated configuration, executes rigorous on-site switch and cabling audits, and provides hands-on executive training for your entire team across Dallas and Fort Worth.</p>
     `;
     relatedLinks = [
       { label: 'All Zultys Products', href: '/products' },
@@ -170,7 +170,7 @@ function generatePrerenderBody(route: string, title: string, description: string
     ];
   } else if (norm.includes('-vs-') || norm.includes('compare')) {
     deepContent = `
-      <p>Selecting the right enterprise telecommunications platform for your North Texas business is a mission-critical decision. While national public-cloud providers rely heavily on standardized self-service portals, shared public cloud tenants, and remote offshore support desks, Zultys delivered by DFW Business Communications gives you a dedicated local partner, tailored hybrid architectures, and guaranteed voice QoS.</p>
+      <p>Selecting the right enterprise telecommunications platform for your North Texas business is a mission-critical decision. While national public-cloud providers rely heavily on standardized self-service portals, shared public cloud tenants, and remote offshore support desks, Zultys delivered by DFW Business Communications gives you a dedicated local partner, tailored hybrid architectures, and configured voice QoS.</p>
       <p>Unlike competitors that force organizations into rigid multi-year cloud contracts with recurring monthly per-seat licensing fees that escalate over time, Zultys provides unmatched deployment flexibility: deploy 100% in the cloud, on dedicated on-premise hardware appliances, or in a hybrid survivable configuration. If your external internet connection ever suffers an outage, your internal office intercom, paging, emergency 911 dispatch, and local line connectivity continue operating uninterrupted.</p>
       <p>Furthermore, DFW Business Communications provides local on-site technicians dispatched from within the Dallas-Fort Worth Metroplex. We personally audit your cabling, configure your PoE switches and firewall voice VLANS, and support your team 24/7 with zero automated phone trees.</p>
     `;
@@ -189,7 +189,7 @@ function generatePrerenderBody(route: string, title: string, description: string
     deepContent = `
       <p>Specialized industries require communication platforms designed to meet strict regulatory compliance mandates, stringent client confidentiality rules, and demanding workflow efficiencies. DFW Business Communications engineers custom Zultys telecommunication solutions architected specifically to solve the unique voice, messaging, and data challenges of commercial enterprises in Dallas-Fort Worth.</p>
       <p>For healthcare clinics, dental networks, and hospitals, Zultys ensures complete HIPAA compliance with 256-bit AES encryption for all voice calls, encrypted voicemail-to-email delivery, and secure multi-tier user authentication. For legal practices, accounting firms, and financial institutions, built-in cradle-to-grave call recording, automatic billing matter code entry, and CRM integration allow billable client calls to be logged and archived automatically.</p>
-      <p>Every industry deployment is executed with zero downtime. Our local technical specialists coordinate number porting with existing carriers, program custom after-hours auto-attendants, configure hunt groups and ring groups, and provide staff training tailored to your exact operational requirements.</p>
+      <p>Every industry deployment is planned around your operations and schedule. Our local technical specialists coordinate number porting with existing carriers, program custom after-hours auto-attendants, configure hunt groups and ring groups, and provide staff training tailored to your exact operational requirements.</p>
     `;
     relatedLinks = [
       { label: 'Healthcare VoIP Solutions', href: '/fort-worth-zultys-healthcare' },
@@ -206,7 +206,7 @@ function generatePrerenderBody(route: string, title: string, description: string
     const activeCity = cityName && cityName !== 'Dallas-Fort Worth' ? cityName : 'Dallas-Fort Worth';
     deepContent = `
       <p>Businesses throughout ${activeCity}, Texas rely on dependable, crystal-clear business telephone systems to drive daily commerce, support customer inquiries, and coordinate multi-site operations. As an authorized Zultys dealer serving ${activeCity} and the broader North Texas commercial corridor, DFW Business Communications delivers enterprise-grade VoIP phone systems, hosted PBX cloud calling, and unified communications platforms tailored to your company’s exact size and budget.</p>
-      <p>Whether your ${activeCity} facility requires modern desktop Gigabit IP phones (such as the Zultys ZIP 49G and ZIP 47G), smartphone mobility via MXmobile, automated multi-level interactive voice response (IVR) auto-attendants, or Microsoft Teams direct voice integration, our local telecom engineers build a unified ecosystem that optimizes your team's workflow. We manage the entire lifecycle of your telecommunications infrastructure—from carrier coordination and zero-downtime telephone number porting to structured voice cabling and switch QoS optimization.</p>
+      <p>Whether your ${activeCity} facility requires modern desktop Gigabit IP phones (such as the Zultys ZIP 49G and ZIP 47G), smartphone mobility via MXmobile, automated multi-level interactive voice response (IVR) auto-attendants, or Microsoft Teams direct voice integration, our local telecom engineers build a unified ecosystem that optimizes your team's workflow. We manage the entire lifecycle of your telecommunications infrastructure—from carrier coordination and planned telephone number porting to structured voice cabling and switch QoS optimization.</p>
       <p>Unlike national telecommunications resellers with distant call centers, DFW Business Communications is located right here in the DFW Metroplex. If your ${activeCity} office requires hands-on troubleshooting, hardware expansion, or personalized staff training, our certified engineers are on-site quickly to ensure your phones stay connected 24/7/365.</p>
     `;
     relatedLinks = [
@@ -331,7 +331,7 @@ function generatePrerenderBody(route: string, title: string, description: string
           <div style="display: flex; flex-direction: column; gap: 16px; max-width: 900px; margin: 0 auto;">
             <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 24px;">
               <h3 style="font-size: 18px; font-weight: 700; color: #0f172a; margin-top: 0; margin-bottom: 8px;">Can we port our existing phone numbers to the new Zultys system?</h3>
-              <p style="color: #475569; font-size: 15px; margin: 0;">Yes. DFW Business Communications manages the entire telephone number porting process with your existing telecom carrier. We coordinate all main billing numbers, direct inward dial (DID) lines, and toll-free numbers for a seamless, zero-downtime cutover.</p>
+              <p style="color: #475569; font-size: 15px; margin: 0;">Yes. DFW Business Communications manages the entire telephone number porting process with your existing telecom carrier. We coordinate all main billing numbers, direct inward dial (DID) lines, and toll-free numbers for a seamless, planned cutover.</p>
             </div>
             <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 24px;">
               <h3 style="font-size: 18px; font-weight: 700; color: #0f172a; margin-top: 0; margin-bottom: 8px;">How does Zultys support remote and hybrid employees?</h3>
@@ -737,7 +737,7 @@ function injectSEOMetadataAndBody(html: string, urlPath: string): string {
         name: `Can we port our existing phone numbers to Zultys?`,
         acceptedAnswer: {
           '@type': 'Answer',
-          text: `Yes. DFW Business Communications manages the entire telephone number porting process with your current carrier to ensure a seamless zero-downtime cutover.`
+          text: `Yes. DFW Business Communications manages the entire telephone number porting process with your current carrier to ensure a seamless, planned cutover.`
         }
       },
       {

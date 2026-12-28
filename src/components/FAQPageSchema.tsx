@@ -43,7 +43,7 @@ const PRESET_FAQS: Record<string, Array<{ question: string; answer: string }>> =
     },
     {
       question: "Can I keep my existing Dallas-Fort Worth business phone numbers?",
-      answer: "Yes, we handle the entire number porting process. We coordinate directly with your current DFW carriers to transfer all your local and toll-free numbers over to the Zultys system with absolutely zero downtime."
+      answer: "Yes, we handle the entire number porting process. We coordinate directly with your current DFW carriers to transfer all your local and toll-free numbers over to the Zultys system with a planned cutover designed to keep your phones working during the transition."
     }
   ],
   "/fort-worth-zultys-business-phone-systems": [
@@ -73,7 +73,7 @@ const PRESET_FAQS: Record<string, Array<{ question: string; answer: string }>> =
   "/zultys-pricing": [
     {
       question: "How much does a Zultys business phone system cost in DFW?",
-      answer: "Pricing depends on your deployment style (Cloud hosted vs. On-Premise appliance) and user count. DFW Business Communications guarantees the best local pricing with deep partner-volume discounts."
+      answer: "Pricing depends on your deployment style (Cloud hosted vs. On-Premise appliance), user count, phones, licenses, installation, and services. DFW Business Communications provides an itemized local quote before you commit."
     },
     {
       question: "Are there contract-free options for Zultys Cloud?",

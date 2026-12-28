@@ -8,7 +8,7 @@ const features = [
   { name: 'Mobile App with Full Presence', zultys: true, others: true },
   { name: 'Integrated Contact Center', zultys: true, others: true },
   { name: 'No Hidden Per-Feature Fees', zultys: true, others: false },
-  { name: 'Lifetime Hardware Warranty Options', zultys: true, others: false },
+  { name: 'Hardware Warranty Options', zultys: true, others: false },
 ];
 
 export function Comparison() {

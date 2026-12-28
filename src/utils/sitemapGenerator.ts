@@ -245,7 +245,6 @@ export function watchAndGenerateSitemap(): void {
  */
 export function buildSitemapXml(): string {
   const routes = extractRoutesFromApp();
-  const lastmod = new Date().toISOString().split("T")[0];
 
   const xmlEntries = routes
     .filter((route) => {
@@ -275,7 +274,6 @@ export function buildSitemapXml(): string {
       const seo = getRouteSEO(route);
       return `  <url>
     <loc>https://dallasfortworthzultys.com${seo.path}</loc>
-    <lastmod>${lastmod}</lastmod>
     <changefreq>${seo.changefreq}</changefreq>
     <priority>${seo.priority}</priority>
   </url>`;

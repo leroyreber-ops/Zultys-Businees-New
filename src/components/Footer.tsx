@@ -1,5 +1,5 @@
 import { HashLink as Link } from './HashLink';
-import { Phone, Mail, MapPin, Facebook, Linkedin, Twitter, ExternalLink, Globe, Shield, Cpu, FileText } from 'lucide-react';
+import { Phone, Mail, MapPin, Facebook, Linkedin, Twitter, ExternalLink, Shield, Cpu, FileText } from 'lucide-react';
 import { ZultysLogo } from './ZultysLogo';
 
 export function Footer() {
@@ -130,13 +130,6 @@ export function Footer() {
 
             <ul className="space-y-3.5 text-sm">
               <li className="flex items-start gap-3">
-                <Globe className="h-5 w-5 text-zultys-green shrink-0 mt-0.5" />
-                <div>
-                  <span className="font-bold text-white block">Custom Website Design</span>
-                  <span className="text-slate-400 text-xs">High-converting designs and rental websites built to rank.</span>
-                </div>
-              </li>
-              <li className="flex items-start gap-3">
                 <Shield className="h-5 w-5 text-zultys-gold shrink-0 mt-0.5" />
                 <div>
                   <span className="font-bold text-white block">Security & Surveillance</span>
@@ -165,38 +158,11 @@ export function Footer() {
                 Partner Resources & Sister Sites
               </h4>
               <p className="text-xs text-slate-400 max-w-2xl">
-                Explore recommended services for professional business growth, physical security integrations, custom web development, and digital communications.
+                Explore recommended services for physical security integrations and business communications.
               </p>
             </div>
             
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs font-semibold shrink-0">
-              <a 
-                href="https://DallasFortworthwebsitedesigners.com" 
-                target="_blank" 
-                rel="noopener noreferrer" 
-                className="flex items-center gap-2 text-slate-300 hover:text-zultys-green transition-colors bg-white/5 hover:bg-white/10 px-4 py-2.5 rounded-xl border border-white/5 hover:border-white/20"
-              >
-                <span>DFW Website Designers</span>
-                <ExternalLink className="h-3 w-3 text-slate-500" />
-              </a>
-              <a 
-                href="https://DallasFortworthwebsitedesigns.com" 
-                target="_blank" 
-                rel="noopener noreferrer" 
-                className="flex items-center gap-2 text-slate-300 hover:text-zultys-green transition-colors bg-white/5 hover:bg-white/10 px-4 py-2.5 rounded-xl border border-white/5 hover:border-white/20"
-              >
-                <span>DFW Website Designs</span>
-                <ExternalLink className="h-3 w-3 text-slate-500" />
-              </a>
-              <a 
-                href="https://FortWorthwebsiterental.com" 
-                target="_blank" 
-                rel="noopener noreferrer" 
-                className="flex items-center gap-2 text-slate-300 hover:text-zultys-green transition-colors bg-white/5 hover:bg-white/10 px-4 py-2.5 rounded-xl border border-white/5 hover:border-white/20"
-              >
-                <span>Fort Worth Website Rental</span>
-                <ExternalLink className="h-3 w-3 text-slate-500" />
-              </a>
               <a 
                 href="https://DFWwholesalesecurity.com" 
                 target="_blank" 

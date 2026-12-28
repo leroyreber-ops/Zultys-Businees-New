@@ -41,13 +41,13 @@ interface Message {
 }
 
 const SERVICE_OPTIONS = [
-  { id: 'cloud-voip', label: 'Cloud PBX / Hosted VoIP', icon: '☁️', desc: 'Fully managed, 99.999% SLA, $19-$35/seat' },
+  { id: 'cloud-voip', label: 'Cloud PBX / Hosted VoIP', icon: '☁️', desc: 'Fully managed cloud phone system — priced by quote' },
   { id: 'on-premise', label: 'On-Premise IP-PBX (MX250/SE)', icon: '🏢', desc: 'Capital ownership, zero seat fees, on-site control' },
   { id: 'hybrid', label: 'Hybrid Business Phone System', icon: '🔄', desc: 'On-site server + cloud failover disaster recovery' },
   { id: 'contact-center', label: 'Contact Center & IVR Queues', icon: '🎧', desc: 'Omnichannel routing, supervisor dashboards, recordings' },
   { id: 'teams-integration', label: 'Microsoft Teams Phone Integration', icon: '💼', desc: 'Direct routing without clunky add-on software' },
   { id: 'cabling-network', label: 'Structured Cabling & Network QoS', icon: '🔌', desc: 'Cat6/Fiber cabling, PoE switches, SD-WAN optimization' },
-  { id: 'support-repair', label: 'Zultys Maintenance & Repair', icon: '🛠️', desc: 'Certified local DFW emergency technician dispatch' },
+  { id: 'support-repair', label: 'Zultys Maintenance & Repair', icon: '🛠️', desc: 'Local DFW technician dispatch for clients' },
   { id: 'free-audit', label: 'Free Telecom & Bill Assessment', icon: '📊', desc: 'On-site carrier audit & network readiness check' },
 ];
 
@@ -111,7 +111,12 @@ export function AIBookingConcierge() {
       }
     };
     window.addEventListener('open-ai-booking' as any, handleGlobalOpen);
-    return () => window.removeEventListener('open-ai-booking' as any, handleGlobalOpen);
+    const handleGlobalClose = () => setIsOpen(false);
+    window.addEventListener('close-ai-booking' as any, handleGlobalClose);
+    return () => {
+      window.removeEventListener('open-ai-booking' as any, handleGlobalOpen);
+      window.removeEventListener('close-ai-booking' as any, handleGlobalClose);
+    };
   }, []);
 
   const handleSendMessage = async (userText: string) => {
