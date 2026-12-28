@@ -144,7 +144,7 @@ export function Installation() {
                 },
                 {
                   title: 'Expert Configuration',
-                  description: 'Our certified technicians configure your Zultys system to meet your specific business requirements and call flows.',
+                  description: 'Our technicians configure your Zultys system to meet your specific business requirements and call flows.',
                   icon: Settings,
                 },
                 {
@@ -178,7 +178,7 @@ export function Installation() {
                     A successful communication system starts with a professional installation. At DFW Business Communications, we understand that your phone system is the lifeline of your business. Whether you are a small startup in Fort Worth or a large enterprise with multiple locations across the Dallas-Fort Worth metroplex, a seamless <strong>Zultys installation Fort Worth</strong> is critical for ensuring long-term reliability, high-quality voice traffic, and a positive user experience.
                   </p>
                   <p>
-                    Our team of certified technicians has years of experience installing and configuring Zultys MX systems for a wide range of industries. We don't just "plug in phones"; we provide a comprehensive, end-to-end installation service that covers everything from initial site surveys and network assessments to custom call flow design, hardware mounting, and post-installation training. We work closely with your IT team to ensure that your Zultys system is perfectly integrated into your existing infrastructure, providing a robust and scalable communication platform that grows with your business.
+                    Our team of experienced technicians has years of experience installing and configuring Zultys MX systems for a wide range of industries. We don't just "plug in phones"; we provide a comprehensive, end-to-end installation service that covers everything from initial site surveys and network assessments to custom call flow design, hardware mounting, and post-installation training. We work closely with your IT team to ensure that your Zultys system is perfectly integrated into your existing infrastructure, providing a robust and scalable communication platform that grows with your business.
                   </p>
                   <p>
                     When you choose DFW Business Communications for your <strong>Zultys setup in DFW</strong>, you're choosing a local partner dedicated to your success. We pride ourselves on our attention to detail, our technical expertise, and our commitment to providing the highest level of personal service to our North Texas clients.
@@ -450,7 +450,7 @@ export function Installation() {
                 <div className="bg-slate-50 p-8 rounded-2xl border border-slate-100 text-center">
                   <CheckCircle className="h-12 w-12 text-slate-600 mx-auto mb-4" />
                   <h4 className="font-bold">Certification</h4>
-                  <p className="text-sm text-gray-600">Our technicians are fully Zultys certified.</p>
+                  <p className="text-sm text-gray-600">Our technicians are trained on the Zultys platform.</p>
                 </div>
                 <div className="bg-slate-50 p-8 rounded-2xl border border-slate-100 text-center">
                   <Clock className="h-12 w-12 text-slate-600 mx-auto mb-4" />
@@ -519,8 +519,8 @@ export function Installation() {
             <div className="grid md:grid-cols-3 gap-8 mt-16">
               <div className="p-8 rounded-2xl bg-slate-50 border border-slate-200">
                 <CheckCircle className="h-12 w-12 text-blue-600 mx-auto mb-6" />
-                <h4 className="text-xl font-bold mb-4">Certified Expertise</h4>
-                <p className="text-gray-600">Our technicians are fully certified on the Zultys MX platform and latest VoIP technologies.</p>
+                <h4 className="text-xl font-bold mb-4">Platform Expertise</h4>
+                <p className="text-gray-600">Our technicians are trained on the Zultys MX platform and the latest VoIP technologies.</p>
               </div>
               <div className="p-8 rounded-2xl bg-slate-50 border border-slate-200">
                 <Users className="h-12 w-12 text-blue-600 mx-auto mb-6" />

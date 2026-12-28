@@ -58,18 +58,18 @@ export function Home() {
   const { openQuote } = useQuote();
 
   useSEO({
-    title: 'Zultys Phone Systems Dallas-Fort Worth | DFW Dealer',
+    title: 'Business Phone Systems Dallas–Fort Worth | Zultys Solutions',
     description: "Authorized Zultys dealer for Dallas-Fort Worth business phone systems \u2014 cloud VoIP, IP-PBX, IP phones, installation and local support. Call 817-231-2962.",
     keywords: 'Fort Worth Zultys, Dallas Zultys dealer, Zultys partner Fort Worth, Zultys phone system Dallas, Zultys MX250 Fort Worth, Zultys dealer DFW, Fort Worth VoIP, Dallas business phone systems, Zultys authorized partner, DFW Zultys installation',
     canonicalUrl: 'https://dallasfortworthzultys.com/',
-    ogTitle: 'Zultys Phone Systems Dallas-Fort Worth | DFW Dealer',
+    ogTitle: 'Business Phone Systems Dallas–Fort Worth | Zultys Solutions',
     ogDescription: "Authorized Zultys dealer for Dallas-Fort Worth business phone systems \u2014 cloud VoIP, IP-PBX, IP phones, installation and local support. Call 817-231-2962.",
-    twitterTitle: 'Zultys Phone Systems Dallas-Fort Worth | DFW Dealer',
+    twitterTitle: 'Business Phone Systems Dallas–Fort Worth | Zultys Solutions',
     twitterDescription: "Authorized Zultys dealer for Dallas-Fort Worth business phone systems \u2014 cloud VoIP, IP-PBX, IP phones, installation and local support. Call 817-231-2962.",
   });
 
   const benefits = [
-    'Reduce telecommunication costs by up to 60%',
+    'Cloud, on-premise, and hybrid deployment options',
     'Scale instantly as your business grows',
     'Redundant, high-availability system design',
     '24/7 local Fort Worth support',
@@ -82,7 +82,7 @@ export function Home() {
   const stats = [
     { icon: Users, value: 'Local', label: 'Fort Worth-Based Dealer & Support' },
     { icon: TrendingUp, value: '24/7', label: 'Emergency Support for Clients' },
-    { icon: Award, value: '15+', label: 'Years of Experience' },
+    { icon: Clock, value: 'Mon–Fri', label: 'Office Hours 8 AM–5 PM' },
     { icon: Phone, value: 'Zultys', label: 'Authorized Dealer — Sales & Service' },
   ];
 
@@ -119,11 +119,11 @@ export function Home() {
                 </Link>
                 
                 <h1 className="text-4xl md:text-6xl lg:text-7xl font-extrabold mb-6 leading-[1.15] text-white tracking-tight drop-shadow-2xl">
-                  Zultys Business Phone Systems in Dallas–Fort Worth
+                  Business Phone Systems for Dallas–Fort Worth Businesses
                 </h1>
                 
                 <p className="text-lg md:text-xl lg:text-2xl mb-8 text-slate-200/95 leading-relaxed max-w-xl font-medium">
-                  Enterprise‑grade VoIP, cloud calling, and unified communications built for North Texas organizations.
+                  Cloud phones, office phone systems, professional installation, number transfer, staff training, and local support for Dallas–Fort Worth businesses — built on the Zultys platform.
                 </p>
                 
                 <div className="flex flex-col sm:flex-row gap-4 items-stretch sm:items-center">
@@ -334,7 +334,7 @@ export function Home() {
                 Ask Questions & Book Your DFW Phone Consultation
               </h2>
               <p className="mt-4 text-base sm:text-lg text-slate-300 font-normal leading-relaxed">
-                Connect directly with our intelligent AI concierge for instant telecom pricing, phone model comparisons, and zero-downtime porting answers—or book a free on-site survey anywhere in Dallas–Fort Worth.
+                Connect directly with our intelligent AI concierge for instant telecom pricing, phone model comparisons, and number porting answers—or book a free on-site survey anywhere in Dallas–Fort Worth.
               </p>
             </div>
 
@@ -344,6 +344,7 @@ export function Home() {
                 {
                   icon: '☁️',
                   title: 'Cloud Hosted PBX / VoIP',
+                  link: '/zultys-cloud-services',
                   tag: 'Per-Seat Pricing — Ask for a Quote',
                   desc: 'Fully managed cloud phone system with redundant, high-availability design, desktop ZAC softphone, mobile apps, and zero server maintenance.',
                   action: 'Explore Cloud'
@@ -351,13 +352,15 @@ export function Home() {
                 {
                   icon: '🏢',
                   title: 'On-Premise IP-PBX (MX250)',
+                  link: '/fort-worth-zultys-on-premise',
                   tag: 'Zero Monthly Seat Fees',
-                  desc: 'Dedicated on-site telecommunications server supporting up to 1,000 users with complete LAN control and SIP trunking savings.',
+                  desc: 'Dedicated on-site telecommunications server supporting up to 500 users with complete LAN control and SIP trunking.',
                   action: 'View On-Prem'
                 },
                 {
                   icon: '💼',
                   title: 'Microsoft Teams Phone Integration',
+                  link: '/zultys-vs-microsoft-teams',
                   tag: 'Direct Routing',
                   desc: 'Native dial tone and PBX features directly inside Teams with IVR, call recording, and contact center queues.',
                   action: 'Learn Teams'
@@ -365,6 +368,7 @@ export function Home() {
                 {
                   icon: '🎧',
                   title: 'Contact Center & ACD Queues',
+                  link: '/fort-worth-zultys-contact-center',
                   tag: 'Omnichannel & Visual',
                   desc: 'Skills-based call routing, live supervisor whisper/barge-in, visual wallboards, and compliance call recording.',
                   action: 'Contact Center'
@@ -372,6 +376,7 @@ export function Home() {
                 {
                   icon: '🔄',
                   title: 'Hybrid Business Phone Systems',
+                  link: '/fort-worth-zultys-hybrid',
                   tag: 'Local + Cloud Backup',
                   desc: 'Combine on-site appliance survivability with automatic cloud disaster recovery failover during internet drops.',
                   action: 'Hybrid Options'
@@ -379,6 +384,7 @@ export function Home() {
                 {
                   icon: '🔌',
                   title: 'Structured Cabling & Network QoS',
+                  link: '/fort-worth-zultys-installation',
                   tag: 'Cat6 & Fiber',
                   desc: 'Enterprise Cat6/Fiber cabling, PoE Gigabit switching, and bandwidth prioritization for crystal-clear HD voice.',
                   action: 'Network Services'
@@ -386,15 +392,17 @@ export function Home() {
                 {
                   icon: '🛠️',
                   title: 'DFW Emergency Support & Repair',
+                  link: '/fort-worth-zultys-support',
                   tag: 'Same-Day Dispatch',
-                  desc: 'Certified local technicians dispatched across 180+ DFW cities for system moves, line additions, and urgent repairs.',
+                  desc: 'Local technicians dispatched across the Dallas–Fort Worth Metroplex for system moves, line additions, and urgent repairs.',
                   action: 'Emergency Service'
                 },
                 {
                   icon: '📊',
                   title: 'Free Telecom & Bill Assessment',
+                  link: '/free-voip-site-audit',
                   tag: '100% Free Audit',
-                  desc: 'On-site site survey, carrier bill review, and guaranteed total-cost-of-ownership savings analysis.',
+                  desc: 'On-site site survey, carrier bill review, and a total-cost-of-ownership review of your current phone service.',
                   action: 'Book Free Audit'
                 }
               ].map((service, index) => (
@@ -428,6 +436,11 @@ export function Home() {
                     <span>Book or Quote Service</span>
                     <ArrowRight className="h-3.5 w-3.5 group-hover:translate-x-1 transition-transform" />
                   </button>
+                  {service.link && (
+                    <Link to={service.link} className="mt-3 text-xs font-bold text-slate-300 hover:text-emerald-300 underline underline-offset-4">
+                      Learn more about {service.title}
+                    </Link>
+                  )}
                 </div>
               ))}
             </div>
@@ -697,11 +710,11 @@ export function Home() {
                 },
                 {
                   q: "Can I keep my existing business phone numbers?",
-                  a: "Yes! We handle the entire number porting process for you. We work with your current Dallas or Fort Worth carriers to move your existing business numbers over to the Zultys platform with zero downtime during the transition."
+                  a: "Yes! We handle the entire number porting process for you. We work with your current Dallas or Fort Worth carriers to move your existing business numbers over to the Zultys platform with a planned cutover during the transition."
                 },
                 {
                   q: "Is Zultys a good fit for small businesses, or just larger companies?",
-                  a: "Zultys is highly scalable. We have successfully deployed Zultys systems for small DFW startups with 5 users and large enterprise organizations with over 500 users. You only pay for what you need, and you can easily add lines as your business grows."
+                  a: "Zultys is highly scalable, from small DFW offices with a handful of users to large organizations with hundreds of users. Your system is sized to what you need today, and you can add lines as your business grows."
                 },
                 {
                   q: "What kind of internet connection do I need for Zultys VoIP in DFW?",
