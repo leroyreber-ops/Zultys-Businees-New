@@ -138,6 +138,67 @@ export function routeConciergeIntent(query: string, rawAnswer?: string): Concier
     };
   }
 
+  // 1b. Sizing / solution-fit questions. These take priority over generic
+  // hardware matching: a sizing question is about the whole system, not a
+  // handset, even when the message contains the word "phone".
+  const hasSizingSignal =
+    /\b\d+\s?-\s?(person|people|user|employee|staff)/.test(q) ||
+    /\b\d+\s+(person|people|users|employees|staff)\b/.test(q) ||
+    q.includes('person office') ||
+    q.includes('people office') ||
+    q.includes('small office') ||
+    q.includes('our office');
+  const hasFitSignal =
+    q.includes('fit') ||
+    q.includes('suitable') ||
+    q.includes('right for') ||
+    q.includes('best for') ||
+    q.includes('recommend') ||
+    q.includes('which system') ||
+    q.includes('what system');
+  const hasHardwareSpecific =
+    q.includes('zip') || q.includes('49g') || q.includes('47g') ||
+    q.includes('handset') || q.includes('desk phone');
+  if (!hasHardwareSpecific && (hasFitSignal || (hasSizingSignal && (q.includes('what') || q.includes('which') || q.includes('need'))))) {
+    return {
+      intent: 'solution-fit',
+      intentLabel: 'Phone System Fit & Sizing',
+      verifiedAnswer: rawAnswer || "The right phone system depends on a few things: how many office locations you have and how many people work remotely; your existing internet, network, and phone equipment; how you handle calls — queues, recording, and any integration needs; and whether you prefer a cloud or on-premise setup. A short assessment lets a specialist match the system to how your team actually works. How many locations and remote users should the system cover?",
+      actions: [
+        {
+          id: 'cloud-pbx',
+          label: 'Cloud Phone Systems',
+          url: CONCIERGE_DESTINATIONS['cloud-pbx'].canonicalUrl,
+          category: 'Cloud Phone Systems'
+        },
+        {
+          id: 'hybrid-pbx',
+          label: 'Hybrid & On-Premise Systems',
+          url: CONCIERGE_DESTINATIONS['hybrid-pbx'].canonicalUrl,
+          category: 'Phone Systems'
+        },
+        {
+          id: 'free-audit',
+          label: 'Book Free Bill & Site Audit',
+          url: CONCIERGE_DESTINATIONS['free-audit'].canonicalUrl,
+          category: 'Assessment'
+        },
+        {
+          id: 'contact-specialist',
+          label: 'Discuss Your Setup',
+          url: '/contact?service=Phone+system',
+          category: 'Contact'
+        }
+      ],
+      fallback: {
+        label: 'Speak with Leroy: 817-231-2962',
+        phone: '817-231-2962',
+        url: '/contact'
+      },
+      disclosure: SPECIALIST_DISCLOSURE
+    };
+  }
+
   // 2. Microsoft Teams Phone Integration
   if (q.includes('teams') || q.includes('microsoft') || q.includes('m365') || q.includes('office 365')) {
     return {
@@ -278,7 +339,45 @@ export function routeConciergeIntent(query: string, rawAnswer?: string): Concier
     };
   }
 
-  // 6. Installation, Maintenance, Support & Emergency Repair
+  // 6a. Support / maintenance / repair for an existing system. Support
+  // questions lead with the dedicated support page and direct contact —
+  // not installation or a sales assessment.
+  const isInstallPrimary = q.includes('install') || q.includes('cabling') || q.includes('new system');
+  const hasSupportSignal =
+    q.includes('support') || q.includes('repair') || q.includes('maintenance') ||
+    q.includes('help') || q.includes('broken') || q.includes('not working') ||
+    q.includes('issue') || q.includes('problem') || q.includes('hours') ||
+    q.includes('emergency') || q.includes('down') || q.includes('service') ||
+    q.includes('technician');
+  if (!isInstallPrimary && hasSupportSignal) {
+    return {
+      intent: 'support',
+      intentLabel: 'Zultys Support & Maintenance',
+      verifiedAnswer: rawAnswer || "For support on your existing Zultys system, contact our local Dallas–Fort Worth team. Office hours are Mon–Fri 8 AM–5 PM, with 24/7 emergency support for clients. Email: info@dallasfortworthzultys.com, or call 817-231-2962.",
+      actions: [
+        {
+          id: 'support',
+          label: 'Zultys Support & Maintenance',
+          url: CONCIERGE_DESTINATIONS['support'].canonicalUrl,
+          category: 'Local Support'
+        },
+        {
+          id: 'contact-specialist',
+          label: 'Contact Support',
+          url: '/contact?service=Installation+or+support',
+          category: 'Contact'
+        }
+      ],
+      fallback: {
+        label: 'Direct Support Line: 817-231-2962',
+        phone: '817-231-2962',
+        url: '/contact'
+      },
+      disclosure: SPECIALIST_DISCLOSURE
+    };
+  }
+
+  // 6b. Installation & new-system setup
   if (q.includes('support') || q.includes('repair') || q.includes('service') || q.includes('technician') || q.includes('install') || q.includes('down') || q.includes('cabling')) {
     return {
       intent: 'installation-support',

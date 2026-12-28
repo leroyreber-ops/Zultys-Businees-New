@@ -71,6 +71,30 @@ KNOWLEDGE FACTS:
 // function instance and is NOT a reliable distributed control.
 let geminiDisabledUntil = 0;
 
+// Sanitized provider-error classification for server-side logs ONLY.
+// Returns a coarse class + HTTP status when the SDK provides one. Never
+// includes key material, authorization headers, message contents, or the
+// provider's raw error text, and is never returned in API responses.
+function classifyProviderError(err: any): { cls: string; status: string } {
+  const status = typeof err?.status === "number" ? err.status : undefined;
+  const msg = String(err?.message || err || "");
+  if (/not configured/i.test(msg)) return { cls: "missing_key", status: "none" };
+  if (/cooldown/i.test(msg)) return { cls: "cooldown", status: "none" };
+  if (status === 400 && /api key/i.test(msg)) return { cls: "auth_invalid_key", status: "400" };
+  if (status === 401 || status === 403) return { cls: "auth_permission", status: String(status) };
+  if (status === 404) return { cls: "model_unavailable", status: "404" };
+  if (status === 429) return { cls: "quota_rate_limit", status: "429" };
+  if (status !== undefined) return { cls: "provider_http", status: String(status) };
+  if (/timeout|timed out|abort/i.test(msg)) return { cls: "timeout", status: "none" };
+  if (/fetch|network|econn|enotfound|socket/i.test(msg)) return { cls: "network", status: "none" };
+  return { cls: "unknown", status: "none" };
+}
+
+function logProviderFallback(err: any): void {
+  const { cls, status } = classifyProviderError(err);
+  console.warn(`[ai-concierge] provider_fallback class=${cls} status=${status}`);
+}
+
 async function defaultGenerateReply(input: {
   message: string;
   conversationHistory: unknown;
@@ -123,7 +147,10 @@ async function defaultGenerateReply(input: {
     config: {
       systemInstruction: SYSTEM_INSTRUCTION,
       temperature: 0.5,
-      maxOutputTokens: 500
+      // 1000 (was 500): Gemini Flash thinking tokens count against the
+      // output budget, and a 500-token cap could starve the visible reply
+      // and return empty text despite a successful provider call.
+      maxOutputTokens: 1000
     }
   });
 
@@ -211,15 +238,24 @@ export async function handleAiConcierge(
           contextPage: typeof contextPage === "string" ? contextPage : ""
         });
         isAiGrounded = Boolean(rawAiReply);
+        if (!isAiGrounded) {
+          // Provider call completed but returned no usable text. Logged
+          // distinctly (sanitized) so this is not confused with a missing
+          // key or an HTTP provider failure in the function logs.
+          console.warn("[ai-concierge] provider_fallback class=empty_response status=none");
+        }
       } catch (providerError: any) {
         geminiDisabledUntil = Date.now() + 5 * 60 * 1000;
-        console.warn(
-          "Gemini provider failed in ai-concierge, using verified intent router fallback:",
-          providerError?.message || providerError
-        );
+        // Sanitized log only: error class + HTTP status. The raw provider
+        // error (which can echo request details) is never logged or returned.
+        logProviderFallback(providerError);
         rawAiReply = "";
         isAiGrounded = false;
       }
+    } else {
+      // Deterministic-only mode: no provider key is configured for this
+      // function instance, so Gemini is intentionally not called.
+      console.warn("[ai-concierge] provider_skipped class=missing_key status=none");
     }
 
     // Deterministically route intent and ensure strictly verified canonical actions.

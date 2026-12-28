@@ -72,6 +72,13 @@ export const CONCIERGE_DESTINATIONS: Record<string, ConciergeDestination> = {
     canonicalUrl: '/zultys-pricing',
     description: 'Transparent pricing for cloud seats, on-premise servers, and free bill audits.'
   },
+  'support': {
+    id: 'support',
+    label: 'Zultys Support & Maintenance',
+    category: 'Local Support',
+    canonicalUrl: '/fort-worth-zultys-support',
+    description: 'Support and maintenance for existing Zultys systems from local DFW technicians, with 24/7 emergency support for clients.'
+  },
   'support-installation': {
     id: 'support-installation',
     label: 'Installation, Cabling & Support',

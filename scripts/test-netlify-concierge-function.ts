@@ -141,6 +141,44 @@ async function main() {
 
   delete process.env.GEMINI_API_KEY;
 
+  // ---------- E) Intent routing: sizing-fit priority + support-first ----------
+  const fitRes = await handleAiConcierge(
+    { method: "POST", bodyText: JSON.stringify({ message: "What phone system would fit a 15-person office?", conversationHistory: [], contextPage: "/" }), ip: "10.5.0.1" },
+    {}
+  );
+  const fitBody: any = fitRes.json;
+  check("E1 sizing question -> solution-fit intent, no handset pitch",
+    fitRes.status === 200 && fitBody.intent === "solution-fit" &&
+    !String(fitBody.reply).includes("ZIP 49G") &&
+    /locations/i.test(String(fitBody.reply)) && /remote/i.test(String(fitBody.reply)) &&
+    /internet/i.test(String(fitBody.reply)) && /network/i.test(String(fitBody.reply)) &&
+    /queues/i.test(String(fitBody.reply)) && /recording/i.test(String(fitBody.reply)) &&
+    /cloud/i.test(String(fitBody.reply)) && /on-premise/i.test(String(fitBody.reply)) &&
+    (String(fitBody.reply).match(/\?/g) || []).length === 1 &&
+    actionsAllowlisted(fitBody.actions),
+    `intent=${fitBody.intent}`);
+
+  const hwRes = await handleAiConcierge(
+    { method: "POST", bodyText: JSON.stringify({ message: "Tell me about the ZIP 49G desk phone", conversationHistory: [], contextPage: "/" }), ip: "10.5.0.2" },
+    {}
+  );
+  const hwBody: any = hwRes.json;
+  check("E2 hardware-specific question -> hardware-phones intent",
+    hwRes.status === 200 && hwBody.intent === "hardware-phones" && actionsAllowlisted(hwBody.actions),
+    `intent=${hwBody.intent}`);
+
+  const supRes = await handleAiConcierge(
+    { method: "POST", bodyText: JSON.stringify({ message: "How do I get support for my Zultys system?", conversationHistory: [], contextPage: "/" }), ip: "10.5.0.3" },
+    {}
+  );
+  const supBody: any = supRes.json;
+  check("E3 support question -> support intent, support page is FIRST action, no assessment action",
+    supRes.status === 200 && supBody.intent === "support" &&
+    supBody.actions?.[0]?.url === "/fort-worth-zultys-support" &&
+    !supBody.actions?.some((a: any) => String(a.url).includes("free-voip-site-audit")) &&
+    actionsAllowlisted(supBody.actions),
+    `first=${supBody.actions?.[0]?.url}`);
+
   // ---------- Rate limit (best-effort, in-memory): 31st request -> 429 ----------
   let lastStatus = 0;
   for (let i = 0; i < 31; i++) {
