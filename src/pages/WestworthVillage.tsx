@@ -208,7 +208,7 @@ export function WestworthVillage() {
                       Westworth Village is a vital and growing business community within the larger Dallas-Fort Worth Metroplex. In this competitive North Texas business climate, organizations of all sizes—from growing local startups near key municipal districts to large-scale enterprises with multi-regional presence—require a state-of-the-art communication infrastructure that is stable, secure, and highly scalable. That is where professional <strong>Zultys business phone systems Westworth Village</strong> solutions from DFW Business Communications deliver a distinct competitive advantage.
                     </p>
                     <p className="leading-relaxed mb-8">
-                      We specialize in providing high-performance <strong>VoIP and unified communications systems</strong> that Westworth Village organizations rely on to keep their employees, partners, and customers connected. Our customized communication setups are designed to handle the specific operational demands of local businesses, whether you operate a medical facility requiring strict HIPAA compliance, a professional services firm looking to improve client experiences, or a logistics and manufacturing facility needing robust overhead paging and multi-device routing. By partnering with DFW Business Communications, you gain access to factory-certified engineers, expert on-site training, and dedicated 24/7 local support.
+                      We specialize in providing high-performance <strong>VoIP and unified communications systems</strong> that Westworth Village organizations rely on to keep their employees, partners, and customers connected. Our customized communication setups are designed to handle the specific operational demands of local businesses, whether you operate a medical facility requiring strict HIPAA compliance, a professional services firm looking to improve client experiences, or a logistics and manufacturing facility needing robust overhead paging and multi-device routing. By partnering with DFW Business Communications, you gain access to experienced local engineers, expert on-site training, and dedicated 24/7 local support.
                     </p>
                     <p className="leading-relaxed mb-8">
                       Our local presence in the DFW area ensures that we understand the unique challenges and opportunities facing Westworth Village organizations. We do not just sell hardware; we provide a comprehensive communication strategy that includes professional site surveys, seamless installation, and ongoing 24/7 local support.
@@ -232,7 +232,7 @@ export function WestworthVillage() {
                       loading="lazy"
                     />
                     <div className="absolute -bottom-6 -left-6 bg-charcoal text-white p-10 rounded-3xl shadow-2xl border border-white/10 hidden md:block">
-                      <div className="text-5xl font-black mb-1 text-zultys-green">#1</div>
+                      <div className="text-5xl font-black mb-1 text-zultys-green">Local</div>
                       <div className="text-sm font-black uppercase tracking-widest text-gray-400">Authorized Zultys Dealer</div>
                     </div>
                   </div>
@@ -353,7 +353,7 @@ export function WestworthVillage() {
                   </h2>
                   <div className="prose prose-lg prose-invert text-gray-100 max-w-none">
                     <p className="text-xl leading-relaxed mb-8">
-                      At the core of our <strong>Westworth Village Zultys</strong> solutions is the Zultys MX series. This enterprise-grade platform is designed for 99.999% reliability, ensuring your business communications are always up and running.
+                      At the core of our <strong>Westworth Village Zultys</strong> solutions is the Zultys MX series. This enterprise-grade platform is designed for dependable reliability in your business communications.
                     </p>
                     <p className="leading-relaxed mb-6">
                       The MX series is a truly unified platform, meaning all features—from voice and video to contact center and mobile integration—run on a single software stream. This eliminates the complexity and instability often found in "bolted-on" solutions. For a Westworth Village business, this means a more stable system and a lower total cost of ownership.
@@ -421,7 +421,7 @@ export function WestworthVillage() {
                   </h2>
                   <div className="prose prose-lg text-gray-600 prose-strong:text-charcoal max-w-none">
                     <p className="leading-relaxed mb-6">
-                      A successful <strong>Westworth Village Zultys</strong> rollout requires more than just good hardware. It requires a partner who understands your network, your workflow, and your business goals. DFW Business Communications provides a white-glove implementation process that ensures a smooth transition with zero downtime.
+                      A successful <strong>Westworth Village Zultys</strong> rollout requires more than just good hardware. It requires a partner who understands your network, your workflow, and your business goals. DFW Business Communications provides a white-glove implementation process that ensures a smooth, planned transition.
                     </p>
                     <p className="leading-relaxed mb-6">
                       We start with a comprehensive site survey of your Westworth Village office to identify any potential network issues. We then pre-configure your Zultys system to your exact specifications, including call routing, auto-attendants, and user profiles. Our professional installation team then handles the physical setup and provides hands-on training for your entire staff.
@@ -464,16 +464,16 @@ export function WestworthVillage() {
                   <div className="absolute top-0 right-0 w-32 h-32 bg-gradient-to-br from-zultys-green/10 to-transparent rounded-full blur-2xl"></div>
                   <h3 className="text-2xl font-black text-charcoal mb-6">Compliance & SLA Standard</h3>
                   <p className="text-gray-600 leading-relaxed mb-6">
-                    Our high-availability service level agreements are backed by local North Texas specialists, guaranteeing that your Westworth Village operations never skip a beat.
+                    Our systems are designed for high availability and backed by local North Texas specialists.
                   </p>
                   <div className="space-y-4">
                     <div className="flex items-center gap-3 font-bold text-slate-800">
                       <Shield className="h-5 w-5 text-zultys-green" />
-                      <span>HIPAA and SOC 2 Compliant setups</span>
+                      <span>Secure, Encrypted System Setups</span>
                     </div>
                     <div className="flex items-center gap-3 font-bold text-slate-800">
                       <CheckCircle className="h-5 w-5 text-zultys-green" />
-                      <span>99.999% Service Level Agreements</span>
+                      <span>Local Support & Maintenance Plans</span>
                     </div>
                     <div className="flex items-center gap-3 font-bold text-slate-800">
                       <Clock className="h-5 w-5 text-zultys-green" />
@@ -490,7 +490,7 @@ export function WestworthVillage() {
                     North Texas businesses face increasingly strict compliance mandates. From protecting personal health information (PHI) under HIPAA to adhering to corporate financial reporting guidelines, your telephone platform must be secure. DFW Business Communications installs hardened Zultys VoIP systems with fully encrypted call records, secure transmission channels, and high-security remote phone provisioning.
                   </p>
                   <p className="text-lg text-slate-600 leading-relaxed">
-                    Furthermore, every single communication package is backed by our strict regional uptime guarantee. We operate persistent monitoring servers that scan for device dropouts, SIP registration losses, and carrier route delays. If an anomaly is detected on your local system in Westworth Village, our team addresses it instantly, avoiding any visible disruption to your operations.
+                    Furthermore, every communication package is backed by our local North Texas support team. We operate persistent monitoring servers that scan for device dropouts, SIP registration losses, and carrier route delays. If an anomaly is detected on your local system in Westworth Village, our team addresses it instantly, avoiding any visible disruption to your operations.
                   </p>
                 </div>
               </div>
@@ -546,7 +546,7 @@ export function WestworthVillage() {
                 {[
                   {
                     q: 'Can we keep our existing Westworth Village phone numbers when migrating to Zultys?',
-                    a: 'Absolutely! We manage the entire number porting process, coordinating with your current carrier to ensure a seamless transition of all your direct dials, main lines, and toll-free numbers with zero downtime on migration day.'
+                    a: 'Absolutely! We manage the entire number porting process, coordinating with your current carrier to ensure a seamless transition of all your direct dials, main lines, and toll-free numbers with a planned cutover on migration day.'
                   },
                   {
                     q: 'What is the difference between Zultys Cloud and Zultys On-Premise?',
@@ -558,7 +558,7 @@ export function WestworthVillage() {
                   },
                   {
                     q: 'How does DFW Business Communications provide local support?',
-                    a: 'Unlike nationwide providers who rely on remote call centers, we are based locally in the DFW Metroplex. We provide on-site installation, face-to-face staff training, and rapid on-site dispatch of certified technicians if physical support is ever needed at your Westworth Village facility.'
+                    a: 'Unlike nationwide providers who rely on remote call centers, we are based locally in the DFW Metroplex. We provide on-site installation, face-to-face staff training, and rapid on-site dispatch of local technicians if physical support is ever needed at your Westworth Village facility.'
                   }
                 ].map((faq, idx) => (
                   <div key={idx} className="bg-slate-50 p-8 rounded-[2rem] border border-slate-100">

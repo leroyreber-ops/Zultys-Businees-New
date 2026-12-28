@@ -188,7 +188,7 @@ export function ZultysVsCompetitors() {
                     { title: 'Local DFW Support', desc: 'National providers can\'t send a technician to your office in 2 hours. We can.' },
                     { title: 'Lower Total Cost', desc: 'No hidden "per-feature" fees. Most enterprise features are included in the core license.' },
                     { title: 'Deployment Choice', desc: 'Cloud, On-Premise, or Hybrid. We give you the choice that fits your business.' },
-                    { title: 'Superior Reliability', desc: 'Built-in redundancy and 99.999% uptime guarantee for critical care.' }
+                    { title: 'Superior Reliability', desc: 'Built-in redundancy options for businesses that cannot afford missed calls.' }
                   ].map((item, i) => (
                     <div key={i} className="flex gap-6">
                       <div className="flex-shrink-0 w-12 h-12 bg-blue-600 rounded-xl flex items-center justify-center text-white">

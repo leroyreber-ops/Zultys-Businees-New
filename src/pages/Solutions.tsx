@@ -458,7 +458,7 @@ export function Solutions() {
                     <span className="text-lg">Secure & Reliable</span>
                   </div>
                   <p className="text-sm text-gray-500 leading-relaxed">
-                    Enterprise-grade encryption and 99.99% uptime guarantee for your peace of mind.
+                    Enterprise-grade encryption and redundant system design for your peace of mind.
                   </p>
                 </div>
               </div>

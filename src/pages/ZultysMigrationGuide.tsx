@@ -88,7 +88,7 @@ export function ZultysMigrationGuide() {
               strategy, it's a powerful opportunity to modernize your Dallas-Fort Worth 
               organization. This comprehensive Zultys migration guide outlines our proven, 
               step-by-step process for transitioning from legacy PBX hardware to a modern 
-              unified communications platform. Learn how we ensure zero downtime, preserve 
+              unified communications platform. Learn how we plan the cutover, preserve 
               your existing phone numbers, and empower your DFW team with advanced 
               collaboration tools.
             </p>
@@ -197,7 +197,7 @@ export function ZultysMigrationGuide() {
 
               <h3 className="text-2xl font-bold text-slate-900 mt-12 mb-4">Number Porting and Continuity</h3>
               <p>
-                One of the biggest concerns for DFW businesses is losing their established phone numbers. We manage the entire number porting process, coordinating with your current carrier to ensure a seamless transition. We also set up temporary call forwarding during the cutover period to guarantee that you never miss a customer call.
+                One of the biggest concerns for DFW businesses is losing their established phone numbers. We manage the entire number porting process, coordinating with your current carrier to ensure a seamless transition. We also set up temporary call forwarding during the cutover period so calls keep reaching you during the transition.
               </p>
 
               <h3 className="text-2xl font-bold text-slate-900 mt-12 mb-4">Custom Workflow Design</h3>
@@ -210,7 +210,7 @@ export function ZultysMigrationGuide() {
                 <div className="space-y-8">
                   <div>
                     <h4 className="text-lg font-bold text-slate-900 mb-2">Will my business experience downtime during the migration?</h4>
-                    <p className="text-slate-600">Our goal is zero downtime. We pre-configure and test the new system alongside your existing one, performing the final cutover during off-peak hours to ensure a seamless transition for your DFW business.</p>
+                    <p className="text-slate-600">We plan every cutover to keep your phones working. We pre-configure and test the new system alongside your existing one, performing the final cutover during off-peak hours for your DFW business.</p>
                   </div>
                   <div>
                     <h4 className="text-lg font-bold text-slate-900 mb-2">Can I keep my existing analog devices (fax machines, paging)?</h4>

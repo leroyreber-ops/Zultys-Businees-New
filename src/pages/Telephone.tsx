@@ -232,7 +232,7 @@ export function Telephone() {
                     loading="lazy"
                   />
                   <div className="absolute -bottom-6 -left-6 bg-charcoal text-white p-10 rounded-3xl shadow-2xl border border-white/10 hidden md:block">
-                    <div className="text-5xl font-black mb-1 text-zultys-green">#1</div>
+                    <div className="text-5xl font-black mb-1 text-zultys-green">Local</div>
                     <div className="text-sm font-black uppercase tracking-widest text-gray-400">Authorized Zultys Dealer</div>
                   </div>
                 </div>
@@ -353,7 +353,7 @@ export function Telephone() {
                 </h2>
                 <div className="prose prose-lg prose-invert text-gray-100 max-w-none">
                   <p className="text-xl leading-relaxed mb-8">
-                    At the heart of our <strong>Telephone Zultys</strong> services is the enterprise-grade MX platform. Built for 99.999% reliability, it ensures your Telephone business is always operational regardless of conditions.
+                    At the heart of our <strong>Telephone Zultys</strong> services is the enterprise-grade MX platform. Built for dependable reliability for your Telephone business communications.
                   </p>
                   <p className="leading-relaxed mb-6">
                     The MX series is a truly unified platform, with all features integrated on a single software stream. For a Telephone business, this means a more stable system and a much lower total cost of ownership compared to piecemeal systems.
@@ -438,7 +438,7 @@ export function Telephone() {
                     { title: 'Local North Texas Service', desc: 'Direct on-site support for Telephone businesses from local expert technicians.' },
                     { title: '24/7 Monitoring', desc: 'Proactive system monitoring to ensure your Telephone business stays unified.' },
                     { title: 'Personalized Training', desc: 'In-person training for your Telephone team on all modern Zultys features.' },
-                    { title: 'Seamless Transition', desc: 'Zero-downtime implementation for your Telephone office communications.' }
+                    { title: 'Seamless Transition', desc: 'Planned implementation for your Telephone office communications.' }
                   ].map((item, i) => (
                     <div key={i} className="flex gap-6">
                       <div className="bg-zultys-green/10 p-2 rounded-2xl h-fit">

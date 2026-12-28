@@ -487,7 +487,7 @@ export function ZultysBusinessPhoneSystems() {
                     <strong>Optimizing Your DFW Business</strong> with Zultys Cloud Solutions is about more than just moving to the cloud; it's about gaining the agility and resilience your North Texas organization needs to thrive in a competitive market. Our cloud-based Zultys systems provide seamless connectivity for your entire DFW team, whether they are in a Downtown Fort Worth high-rise, a home office in Arlington, or on the road in Dallas.
                   </p>
                   <p className="leading-relaxed">
-                    We handle all the technical details of your cloud migration, ensuring a smooth transition for your Dallas or Fort Worth enterprise with zero downtime. With Zultys Cloud, you benefit from automatic updates, enterprise-grade security, and the peace of mind that comes with knowing your communication system is managed by local DFW experts who understand your business.
+                    We handle all the technical details of your cloud migration, with a planned cutover for your Dallas or Fort Worth enterprise. With Zultys Cloud, you benefit from automatic updates, enterprise-grade security, and the peace of mind that comes with knowing your communication system is managed by local DFW experts who understand your business.
                   </p>
                 </div>
               </div>
@@ -516,7 +516,7 @@ export function ZultysBusinessPhoneSystems() {
                   Choosing the right <strong>Zultys business phone system Fort Worth</strong> is a significant decision for your organization's future, and you don't have to make it alone. DFW Business Communications has over 20 years of experience helping North Texas companies navigate the complex world of telecommunications.
                 </p>
                 <p className="text-xl leading-relaxed mb-12">
-                  From the initial consultation and site survey to professional installation and lifetime local support, we are with you every step of the way. Our local Fort Worth presence means that if you ever have an issue, we can be on-site quickly to resolve it, ensuring your business stays connected and productive. We pride ourselves on being the #1 authorized Zultys dealer in the DFW area, delivering technology that drives real results.
+                  From the initial consultation and site survey to professional installation and ongoing local support, we are with you every step of the way. Our local Fort Worth presence means that if you ever have an issue, we can be on-site quickly to resolve it, ensuring your business stays connected and productive. We are an authorized Zultys dealer in the DFW area, delivering technology that drives real results.
                 </p>
                 <div className="bg-gray-50 p-12 rounded-[2.5rem] border border-gray-100 shadow-xl">
                   <p className="font-black text-charcoal text-3xl mb-4">

@@ -128,7 +128,7 @@ export function Support() {
                   asChild
                   className="border-2 border-white text-white hover:bg-white hover:text-slate-900 text-lg px-8 py-6"
                 >
-                  <a href="tel:8177176012">Call Support Now</a>
+                  <a href="tel:8172312962">Call (817) 231-2962</a>
                 </Button>
               </div>
             </div>
@@ -148,7 +148,7 @@ export function Support() {
               {[
                 {
                   title: 'Local DFW Experts',
-                  description: 'Our team of certified Zultys technicians is based right here in Fort Worth, ready to help when you need us.',
+                  description: 'Our team of Zultys technicians is based right here in Fort Worth, ready to help when you need us.',
                   icon: Users,
                 },
                 {
@@ -215,7 +215,7 @@ export function Support() {
                 
                 <div className="mt-12 space-y-4">
                   {[
-                    'Certified Zultys technical assistance from local experts',
+                    'Zultys technical assistance from local experts',
                     'Remote & on-site support options for fast resolution',
                     'Proactive software update & security patch management',
                     'Hardware replacement & comprehensive warranty support',
@@ -286,7 +286,7 @@ export function Support() {
               <div>
                 <h3 className="text-3xl font-bold text-gray-900 mb-6">Customized Support Plans for DFW Businesses of All Sizes</h3>
                 <p>
-                  We recognize that every organization has unique support requirements. That's why we offer <strong>Customized Support Plans</strong> tailored to the specific needs of your DFW business. Whether you need basic maintenance and software updates or comprehensive 24/7 emergency support with guaranteed response times, we have a plan that fits your budget and operational goals in North Texas.
+                  We recognize that every organization has unique support requirements. That's why we offer <strong>Customized Support Plans</strong> tailored to the specific needs of your DFW business. Whether you need basic maintenance and software updates or comprehensive 24/7 emergency support with defined response times, we have a plan that fits your budget and operational goals in North Texas.
                 </p>
                 <p>
                   Our team works with you to evaluate your communication infrastructure and design a support strategy that provides the best value for your DFW enterprise. From small Fort Worth startups to large Dallas corporations, we provide the expert Zultys support you need to stay connected and productive.
@@ -335,8 +335,8 @@ export function Support() {
                     <p>We are a local Fort Worth company, providing fast, on-site support and personal service that national providers cannot match. We know the DFW business landscape.</p>
                   </div>
                   <div>
-                    <h4 className="text-xl font-bold text-blue-600 mb-3">Certified Zultys Experts</h4>
-                    <p>Our technicians are fully certified by Zultys, ensuring they have the deep technical knowledge required to support and maintain your complex communication system.</p>
+                    <h4 className="text-xl font-bold text-blue-600 mb-3">Zultys Support Experts</h4>
+                    <p>Our technicians are trained on the Zultys platform, with the technical knowledge required to support and maintain your communication system.</p>
                   </div>
                   <div>
                     <h4 className="text-xl font-bold text-blue-600 mb-3">Fast Response Times</h4>

@@ -188,7 +188,7 @@ export function ZultysVsAvaya() {
                   <div className="space-y-8">
                     <div>
                       <h4 className="text-lg font-bold text-slate-900 mb-2">Can I keep my existing phone numbers when moving from Avaya to Zultys?</h4>
-                      <p className="text-slate-600">Yes! We handle the entire number porting process for you, ensuring a seamless transition from your legacy Avaya system to Zultys without any downtime for your DFW business.</p>
+                      <p className="text-slate-600">Yes! We handle the entire number porting process for you, with a planned cutover from your legacy Avaya system to Zultys for your DFW business.</p>
                     </div>
                     <div>
                       <h4 className="text-lg font-bold text-slate-900 mb-2">Does Zultys support the same features as my Avaya PBX?</h4>

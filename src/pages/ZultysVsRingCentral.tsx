@@ -188,7 +188,7 @@ export function ZultysVsRingCentral() {
                   <div className="space-y-8">
                     <div>
                       <h4 className="text-lg font-bold text-slate-900 mb-2">Can I keep my existing DFW phone numbers?</h4>
-                      <p className="text-slate-600">Yes. We handle the entire porting process for your Dallas or Fort Worth numbers, ensuring a seamless transition with zero downtime.</p>
+                      <p className="text-slate-600">Yes. We handle the entire porting process for your Dallas or Fort Worth numbers, with a planned cutover designed to keep your phones working through the transition.</p>
                     </div>
                     <div>
                       <h4 className="text-lg font-bold text-slate-900 mb-2">Does Zultys work with my existing network?</h4>

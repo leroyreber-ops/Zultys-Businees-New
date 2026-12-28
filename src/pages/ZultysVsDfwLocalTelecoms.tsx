@@ -137,7 +137,7 @@ export function ZultysVsDfwLocalTelecoms() {
               zultysAdvantages={[
                 'Custom dial-plan, routing & call-flow configurations',
                 'Fully factory-certified local engineers dispatch',
-                '99.999% voice survivability with local MX failover',
+                'Voice survivability with local MX failover',
                 'Direct local technician assigned to your account',
                 'Native, robust secure desktop & mobile integration',
                 'Transparent pricing with no unannounced fee increases'
@@ -152,7 +152,7 @@ export function ZultysVsDfwLocalTelecoms() {
               ]}
               features={[
                 { feature: 'Personalized Support', zultys: 'Local Certified Engineers', competitor: 'Overseas Call Centers', zultysDetail: 'On-site same day response', competitorDetail: 'Complex tier phone queues' },
-                { feature: 'Uptime Reliability', zultys: '99.999% SLA + MX Hardware', competitor: 'Public Internet Dependent', zultysDetail: 'Local failover active', competitorDetail: 'Outage equals total blackout' },
+                { feature: 'Uptime Reliability', zultys: 'Redundant MX Hardware Options', competitor: 'Public Internet Dependent', zultysDetail: 'Local failover available', competitorDetail: 'Outage can interrupt service' },
                 { feature: 'Setup Customization', zultys: 'Tailored Call Routing & Queues', competitor: 'Template Standard Config', zultysDetail: 'Built for your workflow', competitorDetail: 'You adjust to their setup' },
                 { feature: 'Account Specialist', zultys: true, competitor: false, zultysDetail: 'Dedicated local consultant', competitorDetail: 'Next agent in line queue' },
                 { feature: 'Mobile Application', zultys: 'Secure Native Mobile ZAC App', competitor: 'Fragile Legacy App Client', zultysDetail: 'No VPN, masks personal number', competitorDetail: 'Dropped calls, high latency' }
@@ -192,7 +192,7 @@ export function ZultysVsDfwLocalTelecoms() {
                   </div>
                   <div>
                     <h4 className="font-bold text-slate-900 mb-2">Can we keep our local business numbers?</h4>
-                    <p className="text-slate-600 text-sm">Absolutely. We manage the entire transfer process, coordinating between standard carriers and our secure trunking networks to ensure seamless, zero-downtime porting on migration day.</p>
+                    <p className="text-slate-600 text-sm">Absolutely. We manage the entire transfer process, coordinating between standard carriers and our secure trunking networks to ensure seamless, planned porting on migration day.</p>
                   </div>
                 </div>
               </div>

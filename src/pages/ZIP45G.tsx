@@ -216,7 +216,7 @@ export function ZIP45G() {
                       In today's digital world, the security of your business communications is more important than ever. The ZIP 45G supports enterprise-grade security protocols, including TLS and SRTP, to ensure that your voice traffic and signaling are encrypted and protected from unauthorized access.
                     </p>
                     <p className="text-white">
-                      This is critical for DFW companies in sensitive industries like healthcare, legal, and finance, where maintaining confidentiality is a top priority. Furthermore, when paired with a Zultys MX series IP PBX, you benefit from a system designed for 99.999% uptime, ensuring that your business is always reachable.
+                      This is critical for DFW companies in sensitive industries like healthcare, legal, and finance, where maintaining confidentiality is a top priority. Furthermore, when paired with a Zultys MX series IP PBX, you benefit from a system designed for dependable reliability, so your business stays reachable.
                     </p>
                   </div>
                   <div className="grid grid-cols-2 gap-4">
@@ -227,7 +227,7 @@ export function ZIP45G() {
                     </div>
                     <div className="bg-white/10 p-6 rounded-xl border border-white/20">
                       <Zap className="h-8 w-8 text-blue-400 mb-4" />
-                      <h4 className="font-bold mb-2 text-white">99.999% Uptime</h4>
+                      <h4 className="font-bold mb-2 text-white">Dependable Reliability</h4>
                       <p className="text-sm text-white">Enterprise-grade reliability.</p>
                     </div>
                     <div className="bg-white/10 p-6 rounded-xl border border-white/20">
