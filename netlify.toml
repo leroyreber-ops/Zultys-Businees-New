@@ -1,6 +1,7 @@
 [build]
   command = "npm run build"
   publish = "dist"
+  functions = "netlify/functions"
 
 [[edge_functions]]
   path = "/*"
@@ -584,6 +585,29 @@
   from = "/white-settlement-tx-zultys-phone-systems"
   to = "/white-settlement-business-phones"
   status = 301
+  force = true
+
+# === Public lead API (Netlify Functions) ===
+# Exact per-endpoint rewrites preserve the frontend's existing /api/... URLs.
+# These must be evaluated before the SPA fallback below. The edge function
+# already excludes /api/*, so these rewrites own all API traffic.
+[[redirects]]
+  from = "/api/send-email"
+  to = "/.netlify/functions/send-email"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/api/book-consultation"
+  to = "/.netlify/functions/book-consultation"
+  status = 200
+  force = true
+
+# Any other /api/* path gets a JSON 404 from a function — never HTML.
+[[redirects]]
+  from = "/api/*"
+  to = "/.netlify/functions/api-not-found"
+  status = 200
   force = true
 
 # SPA fallback ONLY for unmatched client routes (prerendered route files are served first)

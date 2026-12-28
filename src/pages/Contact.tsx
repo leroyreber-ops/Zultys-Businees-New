@@ -23,6 +23,7 @@ import {
 import { toast } from 'sonner';
 
 export function Contact() {
+  const [isSubmitting, setIsSubmitting] = useState(false);
   const [formData, setFormData] = useState({
     name: '',
     email: '',
@@ -63,7 +64,10 @@ export function Contact() {
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    
+    // Prevent duplicate submissions while a request is pending.
+    if (isSubmitting) return;
+    setIsSubmitting(true);
+
     const loadingToast = toast.loading('Sending message...');
     
     try {
@@ -86,9 +90,14 @@ export function Contact() {
         })
       });
 
-      const result = await response.json();
-      
-      if (result.success) {
+      let result: any = null;
+      try {
+        result = await response.json();
+      } catch {
+        result = null;
+      }
+
+      if (response.ok && result && result.success) {
         toast.success(result.message || 'Message sent! We will contact you shortly.', { id: loadingToast });
         setFormData({ 
           name: '', 
@@ -101,11 +110,13 @@ export function Contact() {
           message: '' 
         });
       } else {
-        toast.error(result.error || result.message || 'Unable to send message. Please call 817-231-2962.', { id: loadingToast, duration: 6000 });
+        toast.error(result?.error || result?.message || 'Unable to send message. Please call 817-231-2962.', { id: loadingToast, duration: 6000 });
       }
     } catch (error) {
       toast.error('Network connection issue. Please call our DFW team directly at 817-231-2962.', { id: loadingToast, duration: 6000 });
       console.error('Form submission error:', error);
+    } finally {
+      setIsSubmitting(false);
     }
   };
 
@@ -256,8 +267,8 @@ export function Contact() {
                         onChange={(e) => setFormData({ ...formData, message: e.target.value })}
                       ></textarea>
                     </div>
-                    <Button type="submit" className="w-full bg-zultys-green hover:bg-zultys-green/90 text-white py-8 text-xl font-black shadow-xl hover:shadow-zultys-green/20 transition-all rounded-xl">
-                      Send Message
+                    <Button type="submit" disabled={isSubmitting} className="w-full bg-zultys-green hover:bg-zultys-green/90 text-white py-8 text-xl font-black shadow-xl hover:shadow-zultys-green/20 transition-all rounded-xl disabled:opacity-60">
+                      {isSubmitting ? 'Sending...' : 'Send Message'}
                       <Send className="ml-3 h-6 w-6" />
                     </Button>
                   </form>

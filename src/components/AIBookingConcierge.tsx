@@ -199,11 +199,11 @@ export function AIBookingConcierge() {
       });
 
       const data = await res.json();
-      if (data.success) {
+      if (res.ok && data.success) {
         setBookingCompleted(true);
         setBookingRefId(data.bookingId || `DFW-${Math.floor(100000 + Math.random() * 900000)}`);
-        toast.success('Consultation Booked!', {
-          description: data.message || 'Our DFW Zultys telecom specialist will contact you shortly to confirm.'
+        toast.success('Consultation Request Sent', {
+          description: data.message || 'Your request is not a confirmed appointment yet — our DFW Zultys telecom specialist will contact you to confirm a time.'
         });
       } else {
         toast.error('Booking Request Could Not Be Delivered', {
@@ -539,10 +539,10 @@ export function AIBookingConcierge() {
                         <CheckCircle2 className="h-10 w-10" />
                       </div>
                       <h3 className="text-2xl font-extrabold text-slate-900 dark:text-white">
-                        Consultation Successfully Booked!
+                        Consultation Request Received!
                       </h3>
                       <p className="text-slate-600 dark:text-slate-300 text-sm leading-relaxed max-w-md mx-auto">
-                        Thank you, <strong className="text-slate-900 dark:text-white">{bookingForm.name}</strong>. Your consultation request for <strong className="text-slate-900 dark:text-white">{bookingForm.serviceType}</strong> has been assigned reference <span className="font-mono bg-slate-200 dark:bg-slate-800 px-2 py-0.5 rounded font-bold text-zultys-green">#{bookingRefId}</span>.
+                        Thank you, <strong className="text-slate-900 dark:text-white">{bookingForm.name}</strong>. Your consultation request for <strong className="text-slate-900 dark:text-white">{bookingForm.serviceType}</strong> has been assigned reference <span className="font-mono bg-slate-200 dark:bg-slate-800 px-2 py-0.5 rounded font-bold text-zultys-green">#{bookingRefId}</span>. This is a request, not a confirmed appointment — a specialist will contact you to confirm a time.
                       </p>
 
                       <div className="bg-white dark:bg-slate-800 p-6 rounded-2xl border border-slate-200 dark:border-slate-700 text-left space-y-3 shadow-sm max-w-md mx-auto text-xs">

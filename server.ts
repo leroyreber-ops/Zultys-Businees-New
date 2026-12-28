@@ -982,7 +982,7 @@ KNOWLEDGE FACTS:
 
       return res.status(200).json({
         success: true,
-        message: "Consultation booked successfully. Our DFW telecom specialist will contact you to confirm.",
+        message: "Consultation request received. This request is not a confirmed appointment yet — our DFW telecom specialist will contact you to confirm a time.",
         bookingId
       });
     } catch (error: any) {

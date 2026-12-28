@@ -217,10 +217,27 @@ export function createMailTransporter(): nodemailer.Transporter {
       user: config.user,
       pass: config.pass,
     },
+    // Normal TLS certificate validation is mandatory — never bypass it.
+    tls: {
+      rejectUnauthorized: true,
+    },
     connectionTimeout: 15000,
     greetingTimeout: 15000,
     socketTimeout: 20000,
   });
+}
+
+/**
+ * HTML-escape user-supplied content before interpolating it into HTML email.
+ */
+export function escapeHtml(input: unknown): string {
+  if (typeof input !== "string") return "";
+  return input
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;")
+    .replace(/'/g, "&#39;");
 }
 
 /**
@@ -257,6 +274,8 @@ export function isHoneypotTriggered(body: Record<string, any>): boolean {
 
 /**
  * In-Memory Sliding-Window Rate Limiter
+ * Best-effort only: state lives in a single server process/instance, so this
+ * is NOT a reliable distributed rate limit across serverless instances.
  */
 interface RateLimitRecord {
   count: number;

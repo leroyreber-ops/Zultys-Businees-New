@@ -134,9 +134,9 @@ export function HeroAIConciergeCard() {
         })
       });
       const data = await res.json();
-      if (data.success) {
+      if (res.ok && data.success) {
         setIsBooked(true);
-        toast.success(data.message || 'Consultation booked! Our DFW technician will reach out.');
+        toast.success(data.message || 'Consultation request received. Our DFW technician will contact you to confirm a time.');
       } else {
         toast.error('Booking Could Not Be Completed', {
           description: data.error || 'Please call or text 817-231-2962 to schedule directly.'
