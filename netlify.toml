@@ -603,6 +603,12 @@
   status = 200
   force = true
 
+[[redirects]]
+  from = "/api/ai-concierge"
+  to = "/.netlify/functions/ai-concierge"
+  status = 200
+  force = true
+
 # Any other /api/* path gets a JSON 404 from a function — never HTML.
 [[redirects]]
   from = "/api/*"

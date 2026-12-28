@@ -22,6 +22,7 @@ const require = createRequire(import.meta.url);
 const fns = {
   "send-email": require("/tmp/zultys-fns/send-email.cjs").handler,
   "book-consultation": require("/tmp/zultys-fns/book-consultation.cjs").handler,
+  "ai-concierge": require("/tmp/zultys-fns/ai-concierge.cjs").handler,
   "api-not-found": require("/tmp/zultys-fns/api-not-found.cjs").handler
 };
 const DIST = path.resolve(process.env.HOME, "workspace/seo/zultys-overhaul-2026-12-27/work/dist");
@@ -30,6 +31,7 @@ const DIST = path.resolve(process.env.HOME, "workspace/seo/zultys-overhaul-2026-
 function routeApi(pathname) {
   if (pathname === "/api/send-email") return "send-email";
   if (pathname === "/api/book-consultation") return "book-consultation";
+  if (pathname === "/api/ai-concierge") return "ai-concierge";
   if (pathname.startsWith("/api/")) return "api-not-found";
   return null;
 }
@@ -94,11 +96,19 @@ resp = await post("/api/book-consultation", { name: "Route Book", phone: "817-55
 data = await resp.json().catch(() => null);
 check("R3 POST /api/book-consultation phone-only -> 200 JSON + bookingId", resp.status === 200 && data?.success === true && !!data?.bookingId);
 
-// R4: unknown API path -> JSON 404 (key regression: was HTML 404 page)
-resp = await fetch(base + "/api/ai-concierge", { method: "POST", headers: { "Content-Type": "application/json" }, body: "{}" });
-const ct = resp.headers.get("content-type") || "";
+// R4: ai-concierge is a real function now -> 200 JSON with a routed reply
+// (no GEMINI_API_KEY in this harness, so the deterministic router answers).
+delete process.env.GEMINI_API_KEY;
+resp = await fetch(base + "/api/ai-concierge", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ message: "Cost for 15 users?" }) });
+let ct = resp.headers.get("content-type") || "";
 data = await resp.json().catch(() => null);
-check("R4 POST /api/ai-concierge (unmigrated) -> 404 JSON not HTML", resp.status === 404 && data?.success === false && ct.includes("json"), ct);
+check("R4 POST /api/ai-concierge -> 200 JSON reply, no price estimates", resp.status === 200 && data?.success === true && typeof data?.reply === "string" && !/\$\s?\d/.test(data.reply) && (ct.includes("json")), ct);
+
+// R4b: unknown API path -> JSON 404 (key regression: was HTML 404 page)
+resp = await fetch(base + "/api/definitely-not-a-route", { method: "POST", headers: { "Content-Type": "application/json" }, body: "{}" });
+ct = resp.headers.get("content-type") || "";
+data = await resp.json().catch(() => null);
+check("R4b POST /api/unknown -> 404 JSON not HTML", resp.status === 404 && data?.success === false && ct.includes("json"), ct);
 
 // R5: GET on a lead endpoint -> 405 JSON
 resp = await fetch(base + "/api/send-email");
