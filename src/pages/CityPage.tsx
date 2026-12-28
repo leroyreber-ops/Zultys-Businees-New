@@ -56,7 +56,7 @@ export function CityPage({ city }: CityPageProps) {
                   {[
                     { title: 'Local DFW Support', desc: 'We are just a short drive from your office, providing on-site installation and training.' },
                     { title: 'Customized for North Texas', desc: 'Our solutions are designed to handle the specific needs of the DFW business climate.' },
-                    { title: 'Zero Downtime Migration', desc: 'We handle the porting of your existing numbers with precision and care.' }
+                    { title: 'Planned Migration', desc: 'We handle the porting of your existing numbers with precision and care.' }
                   ].map((item, i) => (
                     <div key={i} className="flex gap-4">
                       <div className="mt-1 bg-zultys-green/10 p-1 rounded-full h-fit">
@@ -76,7 +76,7 @@ export function CityPage({ city }: CityPageProps) {
                     { icon: Shield, title: 'Secure', label: 'Enterprise Grade' },
                     { icon: Zap, title: 'Fast', label: 'Gigabit Ready' },
                     { icon: Headphones, title: 'Support', label: '24/7 Local' },
-                    { icon: Clock, title: 'Uptime', label: '99.99% SLA' }
+                    { icon: Clock, title: 'Support', label: 'Local DFW Team' }
                   ].map((stat, i) => (
                     <div key={i} className="text-center">
                       <div className="bg-white p-4 rounded-2xl shadow-sm w-fit mx-auto mb-4">

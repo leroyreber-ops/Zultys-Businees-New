@@ -33,17 +33,17 @@ export function About() {
 
   useSEO({
     title: 'About Us | DFW Business Communications | Zultys Fort Worth & Dallas',
-    description: 'Learn about DFW Business Communications, your premier Zultys dealer in Fort Worth and Dallas. Over 15 years of experience in DFW business phone systems.',
+    description: 'Learn about DFW Business Communications, your local Zultys dealer in Fort Worth and Dallas for business phone systems, installation, and support.',
     keywords: 'Zultys dealer Dallas, business phone provider Fort Worth, DFW communications company, phone system experts Texas, unified communications provider Dallas',
     canonicalUrl: 'https://dallasfortworthzultys.com/about',
     ogTitle: 'About Us | DFW Business Communications | Zultys Fort Worth & Dallas',
-    ogDescription: 'Learn about DFW Business Communications, your premier Zultys dealer in Fort Worth and Dallas. Over 15 years of experience in DFW business phone systems.',
+    ogDescription: 'Learn about DFW Business Communications, your local Zultys dealer in Fort Worth and Dallas for business phone systems, installation, and support.',
   });
 
   const stats = [
-    { label: 'Years Experience', value: '15+', icon: Clock },
-    { label: 'Satisfied Clients', value: '500+', icon: Users },
-    { label: 'Zultys Certifications', value: 'All', icon: Award },
+    { label: 'Based In', value: 'Fort Worth', icon: Clock },
+    { label: 'Service Area', value: 'DFW-Wide', icon: Users },
+    { label: 'Zultys Dealer', value: 'Authorized', icon: Award },
     { label: 'Local Support', value: '24/7', icon: Shield },
   ];
 
@@ -117,7 +117,7 @@ export function About() {
                 </h2>
                 <div className="prose prose-lg text-gray-600 prose-headings:text-charcoal prose-headings:font-black prose-strong:text-charcoal max-w-none">
                   <p className="text-xl leading-relaxed mb-8">
-                    Founded with a vision to simplify business communications, DFW Business Communications has grown into the premier <strong>Zultys Dallas Fort Worth dealer</strong> and authorized service provider. For over 15 years, we have helped companies of all sizes—from small Fort Worth startups to large Dallas enterprises—navigate the evolving landscape of telecommunications.
+                    Founded with a vision to simplify business communications, DFW Business Communications is a <strong>Zultys Dallas Fort Worth dealer</strong> and authorized service provider. We help companies of all sizes—from small Fort Worth startups to large Dallas enterprises—navigate the evolving landscape of telecommunications.
                   </p>
                   <p className="leading-relaxed mb-6">
                     We believe that technology should empower people, not frustrate them. That's why we chose to partner with Zultys. Their "all-in-one" philosophy aligns perfectly with our commitment to delivering reliable, easy-to-use, and feature-rich communication platforms. As your local <strong>Zultys phone system DFW</strong> experts, we provide the deep technical knowledge and personalized service that national providers simply can't match.

@@ -203,7 +203,7 @@ export function CloudServices() {
                 },
                 {
                   title: 'Superior Reliability',
-                  description: 'Our cloud infrastructure is designed for 99.999% uptime, with built-in redundancy at every level to keep your DFW operations running smoothly.',
+                  description: 'Our cloud infrastructure is designed for high availability, with built-in redundancy at every level to keep your DFW operations running smoothly.',
                 },
                 {
                   title: 'Expert Management',

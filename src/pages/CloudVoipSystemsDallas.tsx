@@ -23,7 +23,7 @@ export function CloudVoipSystemsDallas() {
     <div className="min-h-screen bg-white text-slate-800">
       <Hero 
         title={<span className="text-white block font-black leading-tight">Cloud VoIP Systems Dallas</span>}
-        subtitle="Transform your office communications with #1 rated Zultys IP solutions, local DFW network engineering, and premium zero-downtime VoIP migrations."
+        subtitle="Transform your office communications with Zultys IP solutions, local DFW network engineering, and planned VoIP migrations."
         icon={Award}
         iconLabel="Authorized DFW Zultys Partner"
         buttonText="Get Instant Free Quote"
@@ -73,7 +73,7 @@ export function CloudVoipSystemsDallas() {
                 <div className="p-1 bg-emerald-50 rounded-full border border-emerald-200 mt-1">
                   <Check className="h-4 w-4 text-emerald-600" />
                 </div>
-                <p className="text-sm font-semibold text-slate-700">Zero-downtime number porting and dedicated installer teams</p>
+                <p className="text-sm font-semibold text-slate-700">Planned number porting and dedicated installer teams</p>
               </div>
             </div>
           </div>
