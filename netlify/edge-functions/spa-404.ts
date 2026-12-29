@@ -11,12 +11,21 @@ export default async (request: Request, context: Context) => {
     return;
   }
 
-  // Let static assets, API paths, and Netlify internal/system paths pass through untouched
+  // Let static assets, API paths, and Netlify internal/system paths pass through untouched.
+  // "/netlify-prerender-function" is the Netlify Prerender extension's internal
+  // rewrite target for AI/social/search bot requests (user-agent
+  // "Netlify-Prerender-Extension"). It is not a public route, so the
+  // VALID_PATHS allowlist below returned this function's 404 to every such
+  // bot (verified live Dec 29, 2026: GPTBot, ChatGPT-User, OAI-SearchBot,
+  // ClaudeBot, PerplexityBot, CCBot and facebookexternalhit all received 404
+  // on every page while browsers received 200). Pass it through untouched -
+  // same fix applied to RainbowInsurance-8-12 on Dec 28, 2026.
   if (
     pathname.includes(".") || 
     pathname.startsWith("/assets/") ||
     pathname.startsWith("/api/") || 
     pathname.startsWith("/.netlify/") ||
+    pathname === "/netlify-prerender-function" ||
     pathname.startsWith("/@") ||
     pathname.startsWith("/node_modules/")
   ) {
