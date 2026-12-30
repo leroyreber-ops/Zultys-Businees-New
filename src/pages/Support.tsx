@@ -60,7 +60,7 @@ export function Support() {
       canonical.setAttribute('rel', 'canonical');
       document.head.appendChild(canonical);
     }
-    canonical.setAttribute('href', 'https://dallasfortworthzultys.com/support-maintenance');
+    canonical.setAttribute('href', 'https://dallasfortworthzultys.com/fort-worth-zultys-support');
 
     // JSON-LD Schema
     const schema = {

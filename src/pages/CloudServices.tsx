@@ -64,7 +64,7 @@ export function CloudServices() {
       canonical.setAttribute('rel', 'canonical');
       document.head.appendChild(canonical);
     }
-    canonical.setAttribute('href', 'https://dallasfortworthzultys.com/cloud-services');
+    canonical.setAttribute('href', 'https://dallasfortworthzultys.com/zultys-cloud-services');
 
     // JSON-LD Schema
     const schema = {

@@ -87,6 +87,10 @@ function generatePrerenderBody(route: string, title: string, description: string
     h1 = "About DFW Business Communications";
   } else if (norm === '/contact') {
     h1 = "Contact DFW Zultys Phone Experts";
+  } else if (norm === '/fort-worth-zultys-installation') {
+    h1 = "Zultys Installation & Setup for DFW Businesses";
+  } else if (norm === '/fort-worth-zultys-support') {
+    h1 = "Zultys Support & Maintenance for DFW Businesses";
   } else if (norm.includes('audit')) {
     h1 = "Free VoIP & Telecom Network Readiness Audit";
   } else if (norm.includes('faq')) {
@@ -140,6 +144,9 @@ function generatePrerenderBody(route: string, title: string, description: string
     `;
     relatedLinks = [
       { label: 'Zultys Cloud Services', href: '/zultys-cloud-services' },
+      { label: 'Professional Installation', href: '/fort-worth-zultys-installation' },
+      { label: 'Zultys Pricing & Quotes', href: '/zultys-pricing' },
+      { label: 'Zultys Support & Maintenance', href: '/fort-worth-zultys-support' },
       { label: 'ZIP 49G Smart Media Phone', href: '/fort-worth-zultys-zip-49g-phone' },
       { label: 'ZIP 47G Executive Gigabit Phone', href: '/fort-worth-zultys-zip-47g-phone' },
       { label: 'Zultys MX-SE Hardware Appliance', href: '/fort-worth-zultys-mx-se' },
@@ -149,6 +156,101 @@ function generatePrerenderBody(route: string, title: string, description: string
       { label: 'Plano Zultys Dealer', href: '/plano-zultys-dealer' },
       { label: 'Frisco VoIP Solutions', href: '/frisco-voip-solutions' },
       { label: 'Free VoIP Site Audit', href: '/free-voip-site-audit' }
+    ];
+  } else if (norm === '/zultys-cloud-services' || norm === '/fort-worth-zultys-cloud-services') {
+    deepContent = `
+      <h2>What a Zultys cloud phone system actually is</h2>
+      <p>A Zultys cloud phone system moves your business calling to a hosted platform instead of a phone-system box in your office closet. Your desk phones, the ZAC desktop application, and the MXmobile smartphone app all connect to the same system over your internet connection, so an employee at a desk in Fort Worth, a second office, or a home office works from the same extension list, the same auto-attendant, and the same voicemail. DFW Business Communications designs, deploys, and supports Zultys cloud systems for Dallas-Fort Worth businesses from our office at 2203 8th Ave, Fort Worth, TX 76110.</p>
+      <h2>Who cloud fits — and who it may not</h2>
+      <p>Cloud is usually the right fit when your team is spread across locations or works remotely, when you want to add users without buying server hardware, or when you do not want to maintain an on-premise appliance. If your building has unreliable internet, or you need calling to keep working on-site during an internet outage, compare the <a href="/fort-worth-zultys-hybrid">hybrid</a> and <a href="/fort-worth-zultys-on-premise">on-premise</a> deployments before deciding — we will tell you honestly which model matches your building and your call volume.</p>
+      <h2>Call handling your team uses every day</h2>
+      <p>Cloud deployments include the call-handling tools documented across this site: multi-level auto-attendants (IVR), ring and hunt groups, call queues, voicemail-to-email, call recording options, presence and secure chat in ZAC, and mobile calling through MXmobile. For teams that answer high call volumes, the same platform extends to <a href="/fort-worth-zultys-contact-center">contact center</a> queues and reporting.</p>
+      <h2>What your internet connection must handle</h2>
+      <p>Cloud calling is only as good as the connection underneath it. Before any migration we check your bandwidth, your router and switching, Power over Ethernet for desk phones, and voice prioritization (QoS) on your network. If the network is not ready, we scope the fixes first — that assessment is part of our <a href="/fort-worth-zultys-installation">installation</a> process, and a <a href="/free-voip-site-audit">free VoIP site audit</a> is the easiest way to start.</p>
+      <h2>How a cloud migration runs</h2>
+      <p>We document your current numbers and call flow, plan the porting of your existing telephone numbers so nothing is lost in the move, provision accounts and phones, program the auto-attendant and ring groups with you, schedule the cutover, and train your staff on the phones, ZAC, and MXmobile. Your old system stays live until the new one is verified.</p>
+      <h2>Who handles what</h2>
+      <p>The Zultys cloud platform hosts the system software and calling infrastructure. DFW Business Communications handles everything local: system design, number porting, network readiness, phone provisioning, on-site setup when needed, staff training, and ongoing support. Our office hours are Monday–Friday, 8 AM–5 PM, and existing clients have 24/7 emergency support. When something goes wrong you call (817) 231-2962 and talk to the team that installed your system — see how ongoing <a href="/fort-worth-zultys-support">support and maintenance</a> works.</p>
+      <h2>What we need to quote cloud service</h2>
+      <p>The number of users and locations, how many of them work remotely, the desk phones or apps each person needs, and any call-recording or contact-center requirements. Cost factors are explained on our <a href="/zultys-pricing">pricing page</a>; every quote is itemized before you sign anything. Call (817) 231-2962 or use the <a href="/contact">contact page</a> to start.</p>
+    `;
+    relatedLinks = [
+      { label: 'Professional Installation', href: '/fort-worth-zultys-installation' },
+      { label: 'Zultys Pricing & Quotes', href: '/zultys-pricing' },
+      { label: 'Support & Maintenance', href: '/fort-worth-zultys-support' },
+      { label: 'Hybrid Phone Systems', href: '/fort-worth-zultys-hybrid' },
+      { label: 'On-Premise Phone Systems', href: '/fort-worth-zultys-on-premise' },
+      { label: 'Contact Center Systems', href: '/fort-worth-zultys-contact-center' },
+      { label: 'Free VoIP Site Audit', href: '/free-voip-site-audit' },
+      { label: 'Contact Us', href: '/contact' }
+    ];
+  } else if (norm === '/fort-worth-zultys-installation') {
+    deepContent = `
+      <h2>Installation is where phone systems succeed or fail</h2>
+      <p>The same Zultys system can feel flawless or frustrating depending on how it was installed. DFW Business Communications installs Zultys cloud, hybrid, and on-premise systems for Dallas-Fort Worth businesses from 2203 8th Ave, Fort Worth, TX 76110 — and the installation work below is handled by our own local team, not subcontracted to a national dispatch pool.</p>
+      <h2>Step 1: Site assessment</h2>
+      <p>We walk your facility, count and place every phone, document your current numbers, carriers, and call flow, and note paging, door-phone, fax, and alarm-line requirements. The assessment produces the written scope your quote is built from, so there are no surprises mid-project. A <a href="/free-voip-site-audit">free VoIP site audit</a> covers the same ground if you are still deciding.</p>
+      <h2>Step 2: Network readiness</h2>
+      <p>Voice quality problems are usually network problems. We verify internet bandwidth, switch capacity and Power over Ethernet for the phones, cabling condition at each drop, and router/firewall settings for voice prioritization (QoS). Anything that needs correcting — a switch, a cabling run, a router setting — is identified and priced in the quote before installation day, not discovered during it.</p>
+      <h2>Step 3: Number porting and cutover planning</h2>
+      <p>Your existing telephone numbers are ported to the new system on a planned schedule coordinated with your current carrier, so customers keep dialing the numbers they know. The cutover itself is scheduled around your business hours, the new system is built and tested in parallel, and your team is never left without working phones while we switch over.</p>
+      <h2>Step 4: Equipment setup and programming</h2>
+      <p>We install and provision the Zultys MX appliance for on-premise and <a href="/fort-worth-zultys-hybrid">hybrid</a> systems, or provision your <a href="/zultys-cloud-services">cloud</a> service, then place and test every desk phone, program extensions, ring groups, auto-attendants, and voicemail, and set up the ZAC desktop and MXmobile apps for the people who need them.</p>
+      <h2>Step 5: Training and post-installation assistance</h2>
+      <p>We train your staff on transferring, conferencing, voicemail, and the apps before we leave, and we stay available after go-live for the adjustments every office needs in the first weeks — a ring group changed, an auto-attendant greeting re-recorded, a new hire added. Ongoing help after that is covered on our <a href="/fort-worth-zultys-support">support and maintenance</a> page. Office hours are Monday–Friday, 8 AM–5 PM, with 24/7 emergency support for existing clients.</p>
+      <h2>What is included, and what is scoped separately</h2>
+      <p>System programming, phone provisioning, number-porting coordination, cutover management, and user training are part of a standard installation. New cabling runs, additional network hardware, and multi-site rollouts are scoped and priced in writing after the assessment, before work begins. <a href="/zultys-pricing">Pricing factors</a> are explained openly, and the fastest way to start is a call to (817) 231-2962 or the <a href="/contact">contact page</a>.</p>
+    `;
+    relatedLinks = [
+      { label: 'Zultys Cloud Services', href: '/zultys-cloud-services' },
+      { label: 'Zultys Pricing & Quotes', href: '/zultys-pricing' },
+      { label: 'Support & Maintenance', href: '/fort-worth-zultys-support' },
+      { label: 'Hybrid Phone Systems', href: '/fort-worth-zultys-hybrid' },
+      { label: 'Free VoIP Site Audit', href: '/free-voip-site-audit' },
+      { label: 'Contact Us', href: '/contact' }
+    ];
+  } else if (norm === '/zultys-pricing') {
+    deepContent = `
+      <h2>Why there is no honest flat price for a business phone system</h2>
+      <p>Two businesses with the same headcount can need very different systems. One needs basic desk phones and a single auto-attendant; the other needs call recording, a <a href="/fort-worth-zultys-contact-center">contact center</a>, and phones in three locations. Publishing a single price for both would mislead one of them, so this page explains exactly what your Zultys quote is built from — and every quote we write is itemized, so you can see what each part costs before you commit.</p>
+      <h2>The factors that determine your price</h2>
+      <p><strong>Users and calling needs.</strong> How many people need extensions, how many are remote or mobile-only, and how your calls are answered — a simple ring group costs less to build than multi-level auto-attendants and queues.</p>
+      <p><strong>Deployment model.</strong> A <a href="/zultys-cloud-services">cloud</a> system is a monthly subscription per user with little upfront hardware. An <a href="/fort-worth-zultys-on-premise">on-premise</a> MX system is primarily a one-time hardware investment that you own. A <a href="/fort-worth-zultys-hybrid">hybrid</a> system combines on-site equipment with cloud services. The right model depends on your building, your internet connection, and how you prefer to pay — we quote the model that fits, and we will show you the comparison.</p>
+      <p><strong>Equipment.</strong> Desk phones (such as the Zultys ZIP series), conference phones, headsets, and any switches or cabling your network needs, confirmed during the site assessment.</p>
+      <p><strong>Licensing and features.</strong> The Zultys features you actually use — ZAC desktop and MXmobile apps, call recording, contact-center seats, fax services — rather than a bundle priced for features you never touch.</p>
+      <p><strong>Installation scope.</strong> Number porting, programming, cutover, and training are part of a standard <a href="/fort-worth-zultys-installation">installation</a>; new cabling runs or multi-site work are scoped separately and quoted in writing first.</p>
+      <p><strong>Support and term.</strong> The level of ongoing <a href="/fort-worth-zultys-support">support and maintenance</a> you choose, and the contract term for subscription services.</p>
+      <h2>What an itemized quote from us includes</h2>
+      <p>Your users and extensions, the deployment model, every phone and piece of hardware by model, licensing and features selected, installation and porting scope, training, and the support arrangement — each as its own line, with one-time and recurring amounts separated. If something is not included, the quote says so.</p>
+      <h2>What we need from you to quote accurately</h2>
+      <p>Your number of users and locations, the phones or apps each person needs, whether staff work remotely, the features you rely on today, and your current contract situation if you have one. A <a href="/free-voip-site-audit">free VoIP site audit</a> gathers most of this for you. Then call (817) 231-2962, email info@dallasfortworthzultys.com, or use the <a href="/contact">contact page</a> — DFW Business Communications, 2203 8th Ave, Fort Worth, TX 76110, Monday–Friday 8 AM–5 PM.</p>
+    `;
+    relatedLinks = [
+      { label: 'Zultys Cloud Services', href: '/zultys-cloud-services' },
+      { label: 'Professional Installation', href: '/fort-worth-zultys-installation' },
+      { label: 'Support & Maintenance', href: '/fort-worth-zultys-support' },
+      { label: 'On-Premise Phone Systems', href: '/fort-worth-zultys-on-premise' },
+      { label: 'Hybrid Phone Systems', href: '/fort-worth-zultys-hybrid' },
+      { label: 'Free VoIP Site Audit', href: '/free-voip-site-audit' },
+      { label: 'Contact Us', href: '/contact' }
+    ];
+  } else if (norm === '/fort-worth-zultys-support') {
+    deepContent = `
+      <h2>Local Zultys support from the team that knows your system</h2>
+      <p>DFW Business Communications supports the Zultys systems we install — and Zultys systems installed by others — for businesses across Dallas-Fort Worth. Support is handled from our Fort Worth office at 2203 8th Ave, Fort Worth, TX 76110. Office hours are Monday–Friday, 8 AM–5 PM, and existing clients have 24/7 emergency support for system-down problems.</p>
+      <h2>What support covers</h2>
+      <p>Troubleshooting call-quality and connectivity problems, phone and extension changes (moves, adds, and changes), auto-attendant and ring-group updates, voicemail issues, ZAC and MXmobile app help, user training for new staff, and on-site technician visits anywhere in the DFW area when a problem cannot be fixed remotely. If your system was installed by another provider and you are not getting answers, we can evaluate it — start with a <a href="/free-voip-site-audit">free VoIP site audit</a>.</p>
+      <h2>How to request support</h2>
+      <p>Call (817) 231-2962 during office hours, email info@dallasfortworthzultys.com, or send the form on our <a href="/contact">contact page</a>. Telling us your system model (for example, which MX appliance or cloud service you run), how many users are affected, and when the problem started helps us resolve most issues on the first contact.</p>
+      <h2>Support, maintenance, and new work — what is what</h2>
+      <p>Keeping your existing system running — fixes, changes, and guidance — is support and maintenance work. Expanding the system, adding a location, or replacing it is project work, quoted separately and in writing before it begins; see <a href="/zultys-pricing">how pricing works</a> and what a new <a href="/fort-worth-zultys-installation">installation</a> involves. Thinking about moving an aging on-premise system to the <a href="/zultys-cloud-services">cloud</a> or a <a href="/fort-worth-zultys-hybrid">hybrid</a> deployment? We will assess what you have and tell you plainly whether a move is worth it.</p>
+    `;
+    relatedLinks = [
+      { label: 'Zultys Cloud Services', href: '/zultys-cloud-services' },
+      { label: 'Professional Installation', href: '/fort-worth-zultys-installation' },
+      { label: 'Zultys Pricing & Quotes', href: '/zultys-pricing' },
+      { label: 'Free VoIP Site Audit', href: '/free-voip-site-audit' },
+      { label: 'Contact Us', href: '/contact' }
     ];
   } else if (norm.includes('product') || norm.includes('zip-') || norm.includes('z-2') || norm.includes('mx-') || norm.includes('gateways') || norm.includes('zac')) {
     deepContent = `
@@ -892,7 +994,7 @@ VALID_PATHS.forEach((route) => {
 
 console.log(`\n🎉 STATIC PRE-RENDERING COMPLETED SUCCESSFULLY!`);
 console.log(`✅ Processed ${successCount} total routes in 'dist/'.`);
-console.log(`   - Fully Pre-rendered Indexable HTML Pages: ${successCount - redirectCount}`);
+console.log(`   - Fully Pre-rendered HTML Pages (indexable + intentionally noindex): ${successCount - redirectCount}`);
 console.log(`   - 301 Meta-Redirect Alias Stubs: ${redirectCount}`);
 if (errorCount > 0) {
   console.warn(`⚠️ Encountered errors on ${errorCount} pages.`);

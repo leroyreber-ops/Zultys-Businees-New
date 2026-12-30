@@ -61,7 +61,7 @@ export function ContactCenter() {
       canonical.setAttribute('rel', 'canonical');
       document.head.appendChild(canonical);
     }
-    canonical.setAttribute('href', 'https://dallasfortworthzultys.com/contact-center-solutions');
+    canonical.setAttribute('href', 'https://dallasfortworthzultys.com/fort-worth-zultys-contact-center');
 
     // JSON-LD Schema
     const schema = {

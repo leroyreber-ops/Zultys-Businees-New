@@ -60,7 +60,7 @@ export function Installation() {
       canonical.setAttribute('rel', 'canonical');
       document.head.appendChild(canonical);
     }
-    canonical.setAttribute('href', 'https://dallasfortworthzultys.com/installation-setup');
+    canonical.setAttribute('href', 'https://dallasfortworthzultys.com/fort-worth-zultys-installation');
 
     // JSON-LD Schema
     const schema = {
