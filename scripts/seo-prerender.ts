@@ -63,6 +63,80 @@ function getServerCityName(pathStr: string): string {
 }
 
 /**
+ * Batch 1 (2026-12-31 indexing diagnosis): page-specific H1 overrides for every
+ * page whose H1 was produced by the slug-template fallback (81 URLs), plus the
+ * duplicate-H1 groups (cloud cluster x5, /products vs /zultys-ip-phones,
+ * /zultys-vs-competitors vs /zultys-vs-dfw-local-telecoms, Fort Worth trio).
+ * Real city pages keep their sensible service + city H1 from the city branch
+ * (unique per city, no artifact). Every H1 across the sitemap is unique after
+ * these overrides; none contains a template artifact (non-city slug + ", TX",
+ * doubled brand phrase, or truncation).
+ */
+const ROUTE_H1_OVERRIDES: Record<string, string> = {
+  // Pattern A — garbled "Fort Worth Zultys <Topic>, TX" pages
+  '/fort-worth-zultys-contact-center': 'Zultys Contact Center Solutions for DFW Businesses',
+  '/fort-worth-zultys-education': 'Zultys Phone Systems for Education in Fort Worth',
+  '/fort-worth-zultys-enterprise': 'Zultys Phone Systems for Enterprise Businesses in Fort Worth',
+  '/fort-worth-zultys-healthcare': 'Zultys Phone Systems for Healthcare in Fort Worth',
+  '/fort-worth-zultys-hybrid': 'Zultys Hybrid Phone Systems for DFW Businesses',
+  '/fort-worth-zultys-mobile-zac': 'Zultys Advanced Communicator (ZAC) Mobile App',
+  '/fort-worth-zultys-multi-location': 'Zultys Phone Systems for Multi-Location Businesses in Fort Worth',
+  '/fort-worth-zultys-mxconference': 'Zultys MXconference Multi-Party Video & Web Collaboration',
+  '/fort-worth-zultys-mxmobile': 'Zultys MXmobile Unified Communications Smartphone App',
+  '/fort-worth-zultys-on-premise': 'Zultys On-Premise Phone Systems for DFW Businesses',
+  '/fort-worth-zultys-phone-system-small-business': 'Zultys Small Business Phone Systems in Fort Worth',
+  '/fort-worth-zultys-professional-services': 'Zultys Phone Systems for Professional Services in Fort Worth',
+  '/fort-worth-zultys-real-estate': 'Zultys Phone Systems for Real Estate in Fort Worth',
+  '/fort-worth-zultys-retail-automotive': 'Zultys Phone Systems for Retail & Automotive in Fort Worth',
+  '/fort-worth-zultys-small-business': 'Zultys Phone Systems for Small Businesses in Fort Worth',
+  '/fort-worth-zultys-training': 'Zultys Staff & Administrator Training in Fort Worth',
+  '/fort-worth-zultys-video-conferencing-system': 'Zultys Video Conferencing Systems for DFW Businesses',
+  '/fort-worth-zultys-z23g-phone': 'Zultys Z23G Enterprise IP Phone',
+  '/fort-worth-zultys-zac': 'Zultys Advanced Communicator (ZAC) Unified Client',
+  // Pattern B — non-city pages that wore a slug as a "city"
+  '/blog': 'Zultys VoIP Blog & Telecom Insights',
+  '/blog/how-to-optimize-your-office-network-for-voip-performance': 'How to Optimize Your Office Network for VoIP Performance',
+  '/blog/why-zultys-is-the-best-choice-for-dfw-small-businesses': 'Why Zultys Is the Best Choice for DFW Small Businesses',
+  '/blog/on-premise-vs-cloud-which-zultys-deployment-is-right-for-you': 'On-Premise vs. Cloud: Which Zultys Deployment Is Right for You?',
+  '/case-studies': 'Zultys Case Studies & Client Success Stories',
+  '/case-studies/healthcare-zultys-migration-dallas': 'Healthcare Zultys Migration in Dallas — Case Study',
+  '/certifications-awards': 'Zultys Partner Certifications & Awards',
+  '/collin-county-voip-systems': 'Zultys VoIP Phone Systems in Collin County, TX',
+  '/hipaa-compliant-voip': 'HIPAA-Compliant VoIP Phone Systems',
+  '/our-team': 'Meet the DFW Business Communications Team',
+  '/privacy': 'Privacy Policy',
+  '/remote-work-solutions': 'Zultys Remote & Hybrid Work Phone Solutions',
+  '/sitemap.html': 'Dallas Fort Worth Zultys Sitemap',
+  '/terms': 'Terms of Service',
+  '/voip-glossary': 'VoIP & Business Phone Glossary',
+  '/voip-security-encryption': 'VoIP Security & Encryption for Business Phone Systems',
+  '/zultys-crm-integration-guide': 'Zultys CRM Integration Guide',
+  '/zultys-for-education': 'Zultys Phone Systems for Education',
+  '/zultys-for-financial-services': 'Zultys Phone Systems for Financial Services',
+  '/zultys-for-hospitality': 'Zultys Phone Systems for Hospitality',
+  '/zultys-for-legal-firms': 'Zultys Phone Systems for Legal Firms',
+  '/zultys-for-manufacturing-logistics': 'Zultys Phone Systems for Manufacturing & Logistics',
+  '/zultys-for-non-profits': 'Zultys Phone Systems for Non-Profits',
+  '/zultys-for-real-estate': 'Zultys Phone Systems for Real Estate',
+  '/zultys-for-retail': 'Zultys Phone Systems for Retail',
+  '/zultys-migration-guide-dfw': 'Zultys Migration Guide for DFW Businesses',
+  '/zultys-support': 'Zultys Support & Troubleshooting in DFW',
+  '/zultys-user-guides': 'Zultys User Guides & Manuals',
+  // Fort Worth trio — differentiate the two that shared the keeper's H1
+  // (/fort-worth-zultys-business-phone-systems keeps "Zultys Business Phone Systems in Fort Worth, TX")
+  '/fort-worth-zultys-systems': 'Zultys Phone Systems in Fort Worth, TX',
+  '/fort-worth-zultys-voip-phone-system': 'Zultys VoIP Phone System in Fort Worth, TX',
+  // Cloud cluster — differentiate from /zultys-cloud-services' H1
+  '/fort-worth-zultys-cloud-services': 'Zultys Cloud Phone Services in Fort Worth, TX',
+  '/fort-worth-zultys-cloud-phone-system': 'Zultys Cloud Phone System in Fort Worth, TX',
+  '/dallas-zultys-cloud-phones': 'Zultys Cloud Phone System in Dallas, TX',
+  // /products keeps "Zultys IP Phones & Communications Hardware"
+  '/zultys-ip-phones': 'Zultys IP Phones for DFW Businesses',
+  // /zultys-vs-competitors keeps "Zultys vs Competitors"
+  '/zultys-vs-dfw-local-telecoms': 'Zultys vs DFW Local Telecom Providers'
+};
+
+/**
  * Generates rich, semantic, crawlable HTML inside <div id="root">
  * so every page has an accessible H1, main content, breadcrumbs, nav,
  * internal links, FAQs, and conversion CTAs.
@@ -73,6 +147,9 @@ function generatePrerenderBody(route: string, title: string, description: string
   
   // 1. Determine exact H1
   let h1 = title.split('|')[0].trim();
+  if (ROUTE_H1_OVERRIDES[norm]) {
+    h1 = ROUTE_H1_OVERRIDES[norm];
+  } else
   if (isHome) {
     h1 = "Business Phone Systems for Dallas–Fort Worth Businesses";
   } else if (norm.includes('pricing')) {
@@ -325,6 +402,23 @@ function generatePrerenderBody(route: string, title: string, description: string
       { label: 'Free VoIP Site Survey', href: '/free-voip-site-audit' },
       { label: 'Contact Local Support', href: '/contact' }
     ];
+  }
+
+  // Batch 1: contact-center / hybrid / on-premise link back to installation + support
+  if (
+    norm === '/fort-worth-zultys-contact-center' ||
+    norm === '/fort-worth-zultys-hybrid' ||
+    norm === '/fort-worth-zultys-on-premise'
+  ) {
+    const backLinks = [
+      { label: 'Professional Installation', href: '/fort-worth-zultys-installation' },
+      { label: 'Zultys Support & Maintenance', href: '/fort-worth-zultys-support' }
+    ];
+    for (const link of backLinks) {
+      if (!relatedLinks.some(existing => existing.href === link.href)) {
+        relatedLinks.push(link);
+      }
+    }
   }
 
   // 4. Build standard HTML string for inside #root

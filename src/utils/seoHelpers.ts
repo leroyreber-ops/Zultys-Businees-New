@@ -757,10 +757,49 @@ function enhanceTitleWithFocusKeywords(title: string, path: string): string {
   return enhanced;
 }
 
+/**
+ * Batch 1 (2026-12-31 indexing diagnosis): exact title overrides for the 20 URLs
+ * that shared 6 duplicate titles. Each URL below gets a unique title reflecting
+ * its distinct angle; the designated primary page of each group keeps its
+ * existing title (not listed here). Descriptions/keywords stay generated.
+ */
+const PAGE_TITLE_OVERRIDES: Record<string, string> = {
+  // Group: "Zultys VoIP for Businesses | DFW Phone Systems" x6
+  '/solutions': 'Zultys Unified Communications & VoIP Solutions | DFW',
+  '/remote-work-solutions': 'Remote & Hybrid Work VoIP Solutions | Zultys DFW',
+  '/bedford-zultys-solutions': 'Zultys Phone Systems Bedford TX | VoIP & Cloud PBX',
+  '/frisco-voip-solutions': 'Zultys Phone Systems Frisco TX | VoIP & Cloud PBX',
+  '/lewisville-voip-solutions': 'Zultys Phone Systems Lewisville TX | VoIP & Cloud PBX',
+  '/watauga-voip-solutions': 'Zultys Phone Systems Watauga TX | VoIP & Cloud PBX',
+  // Group: "Zultys Cloud Phone System | Hosted Business VoIP" x5
+  // (primary /zultys-cloud-services keeps that title)
+  '/fort-worth-zultys-cloud-services': 'Zultys Cloud Phone Services in Fort Worth, TX | Hosted VoIP',
+  '/fort-worth-zultys-cloud-phone-system': 'Fort Worth Zultys Cloud Phone System | DFW VoIP',
+  '/dallas-zultys-cloud-phones': 'Zultys Cloud Phone System in Dallas, TX | Hosted VoIP',
+  '/blog/on-premise-vs-cloud-which-zultys-deployment-is-right-for-you': 'On-Premise vs. Cloud: Which Zultys Deployment Is Right for You?',
+  // Group: "Zultys Business Phone Systems Fort Worth TX" x3
+  // (primary /fort-worth-zultys-business-phone-systems keeps that title)
+  '/fort-worth-zultys-systems': 'Fort Worth Zultys Phone Systems | Cloud, Hybrid & On-Premise',
+  '/fort-worth-zultys-voip-phone-system': 'Zultys VoIP Phone System in Fort Worth, TX | DFW',
+  // Group: "Zultys Phone Systems Dallas | VoIP Provider" x2
+  // (primary /dallas-zultys-phones keeps that title)
+  '/case-studies/healthcare-zultys-migration-dallas': 'Healthcare Zultys Migration in Dallas | Case Study',
+  // Group: "Zultys VoIP Solutions for Small to Medium Businesses (SMBs)" x2
+  // (primary /fort-worth-zultys-small-business keeps that title)
+  '/fort-worth-zultys-phone-system-small-business': 'Zultys Phone Systems for Fort Worth Small Businesses',
+  // Group: "Zultys vs Competitors | DFW Business VoIP Comparison" x2
+  // (primary /zultys-vs-competitors keeps that title)
+  '/zultys-vs-dfw-local-telecoms': 'Zultys vs DFW Local Telecom Providers | Comparison'
+};
+
 export function generateEliteMetadata(path: string): { title: string; description: string; keywords: string } {
   const metadata = generateEliteRawMetadata(path);
+  const normalized = path.toLowerCase().endsWith('/') && path.length > 1
+    ? path.toLowerCase().slice(0, -1)
+    : path.toLowerCase();
+  const titleOverride = PAGE_TITLE_OVERRIDES[normalized];
   return {
-    title: enhanceTitleWithFocusKeywords(metadata.title, path),
+    title: titleOverride || enhanceTitleWithFocusKeywords(metadata.title, path),
     description: metadata.description,
     keywords: metadata.keywords
   };
