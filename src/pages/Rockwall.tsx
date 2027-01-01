@@ -138,7 +138,7 @@ export function Rockwall() {
       <main className="flex-1">
         <Hero
           title={<>Rockwall Zultys <br /><span className="text-zultys-green">Business Phone Systems.</span></>}
-          subtitle="Empower your Rockwall organization with the most reliable Zultys business phone systems in North Texas. As your local authorized Zultys dealer, we provide expert sales, professional installation, and 24/7 support for businesses across Rockwall."
+          subtitle="Empower your Rockwall organization with Zultys business phone systems in North Texas. As your local authorized Zultys dealer, we provide expert sales, professional installation, and local support for businesses across Rockwall."
           icon={Zap}
           iconLabel="Authorized Rockwall Zultys Partner"
           buttonText="Get a Free Rockwall Quote"

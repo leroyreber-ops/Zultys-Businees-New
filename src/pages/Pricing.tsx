@@ -24,6 +24,7 @@ import {
 import { ImageWithFallback } from '../components/figma/ImageWithFallback';
 import { FoldSection } from '../components/FoldSection';
 import { HERO_BACKGROUND, ZULTYS_IP_PHONES_BG } from '../constants/images';
+import { HERO_IMAGES } from '../constants/heroImages';
 
 export function Pricing() {
   const { openQuote } = useQuote();
@@ -68,11 +69,11 @@ export function Pricing() {
       
       <main className="flex-1">
         {/* Hero Section */}
-        <section className="relative pt-24 pb-32 overflow-hidden bg-slate-900">
-          <div className="absolute inset-0 opacity-20">
-            <img src={HERO_BACKGROUND} alt="DFW Zultys Phone Systems pricing packages and VoIP cloud subscription plans" className="w-full h-full object-cover" />
+        <section className="relative pt-0 pb-32 overflow-hidden bg-slate-900">
+          <div className="relative w-full h-52 sm:h-64 lg:h-80">
+            <img src={HERO_IMAGES.consulting.src} alt="DFW Zultys Phone Systems pricing packages and VoIP cloud subscription plans" className="w-full h-full object-cover" />
           </div>
-          <div className="relative mx-auto max-w-7xl px-6 lg:px-8 z-10 text-center">
+          <div className="relative mx-auto max-w-7xl px-6 lg:px-8 z-10 text-center pt-12">
             <div className="inline-flex items-center gap-2 bg-zultys-green/20 backdrop-blur-md px-4 py-2 rounded-full mb-8 border border-zultys-green/30">
               <Tag className="h-5 w-5 text-zultys-green" />
               <span className="text-sm font-bold text-white uppercase tracking-widest">Pricing & Packages</span>
@@ -126,7 +127,7 @@ export function Pricing() {
                   title: 'On-Premise (CapEx)',
                   desc: 'Higher upfront investment in hardware, but significantly lower long-term monthly costs. Ideal for businesses that want total control and maximum ROI.',
                   icon: Server,
-                  features: ['Total System Control', 'Lowest Long-Term TCO', 'Local Survivability', 'One-Time License Options']
+                  features: ['Total System Control', 'Predictable Long-Term Costs', 'Local Survivability', 'One-Time License Options']
                 },
                 {
                   title: 'Hybrid Model',
@@ -184,7 +185,7 @@ export function Pricing() {
                       The DFW Savings Factor
                     </h4>
                     <p className="text-slate-600 mb-0">
-                      On average, North Texas businesses save <strong>25-40% over 5 years</strong> by choosing a Zultys on-premise or hybrid system compared to a traditional hosted-only provider.
+                      On-premise and hybrid systems change the cost mix — fewer recurring per-seat fees, more one-time licensing — so the better value depends on your user count, term, and growth plans. We model both options side by side in an itemized quote before you decide.
                     </p>
                   </div>
                 </div>

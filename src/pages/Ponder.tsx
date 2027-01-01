@@ -133,7 +133,7 @@ export function Ponder() {
       <main className="flex-1">
         <Hero
           title={<>Ponder Zultys <br /><span className="text-zultys-green">Business Phone Systems.</span></>}
-          subtitle="Empower your Ponder organization with the most reliable Zultys business phone systems in North Texas. As your local authorized Zultys dealer, we provide expert sales, professional installation, and 24/7 support for businesses across Ponder."
+          subtitle="Empower your Ponder organization with Zultys business phone systems in North Texas. As your local authorized Zultys dealer, we provide expert sales, professional installation, and local support for businesses across Ponder."
           icon={Zap}
           iconLabel="Authorized Ponder Zultys Partner"
           buttonText="Get a Free Ponder Quote"

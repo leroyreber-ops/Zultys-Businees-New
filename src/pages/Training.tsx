@@ -25,6 +25,7 @@ import {
   SUPPORT_TEAM,
   ZULTYS_ZAC_MOBILE_COMBO,
 } from '../constants/images';
+import { HERO_IMAGES } from '../constants/heroImages';
 
 export function Training() {
   const { openQuote } = useQuote();
@@ -90,16 +91,16 @@ export function Training() {
       
       <main className="flex-1">
         {/* Hero Section */}
-        <section className="relative bg-slate-900 text-white py-24 lg:py-32 overflow-hidden">
-          <div className="absolute inset-0 z-0">
+        <section className="relative bg-slate-900 text-white pt-0 pb-24 lg:pt-0 lg:pb-32 overflow-hidden">
+          <div className="relative w-full h-52 sm:h-64 lg:h-80">
             <ImageWithFallback
-              src={ZULTYS_FORT_WORTH_BG}
+              src={HERO_IMAGES.meeting.src}
               alt="Zultys Training Fort Worth"
-              className="w-full h-full object-cover opacity-30"
+              className="w-full h-full object-cover"
             />
           </div>
           
-          <div className="relative mx-auto max-w-7xl px-6 lg:px-8 z-10">
+          <div className="relative mx-auto max-w-7xl px-6 lg:px-8 z-10 pt-12">
             <div className="max-w-3xl">
               <div className="inline-flex items-center gap-2 bg-blue-600/20 backdrop-blur-sm px-4 py-2 rounded-full mb-6 border border-blue-500/30">
                 <GraduationCap className="h-5 w-5 text-blue-400" />

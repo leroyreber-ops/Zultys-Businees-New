@@ -25,6 +25,7 @@ import {
   SUPPORT_TEAM,
   OFFICE_COMMUNICATION,
 } from '../constants/images';
+import { HERO_IMAGES } from '../constants/heroImages';
 
 export function RetailAutomotive() {
   const { openQuote } = useQuote();
@@ -65,16 +66,16 @@ export function RetailAutomotive() {
       
       <main className="flex-1">
         {/* Hero Section */}
-        <section className="relative bg-slate-900 text-white py-24 lg:py-32 overflow-hidden">
-          <div className="absolute inset-0 z-0">
+        <section className="relative bg-slate-900 text-white pt-0 pb-24 lg:pt-0 lg:pb-32 overflow-hidden">
+          <div className="relative w-full h-52 sm:h-64 lg:h-80">
             <ImageWithFallback
-              src={ZULTYS_FORT_WORTH_BG}
+              src={HERO_IMAGES.smallBusiness.src}
               alt="Zultys Retail & Automotive Solutions Fort Worth"
-              className="w-full h-full object-cover opacity-30"
+              className="w-full h-full object-cover"
             />
           </div>
           
-          <div className="relative mx-auto max-w-7xl px-6 lg:px-8 z-10">
+          <div className="relative mx-auto max-w-7xl px-6 lg:px-8 z-10 pt-12">
             <div className="max-w-3xl">
               <div className="inline-flex items-center gap-2 bg-blue-600/20 backdrop-blur-sm px-4 py-2 rounded-full mb-6 border border-blue-500/30">
                 <Store className="h-5 w-5 text-blue-400" />
@@ -157,7 +158,7 @@ export function RetailAutomotive() {
                     The DFW area is home to some of the most sophisticated retail environments and largest automotive groups in the country. These businesses require more than just a basic phone system; they need a strategic communication asset that can improve operational efficiency and enhance the customer journey. Zultys ICC (Integrated Contact Center) features, combined with advanced mobility and multi-site integration, provide the perfect solution for DFW businesses looking to stay ahead of the curve.
                   </p>
                   <p>
-                    At DFW Business Communications, we have over 20 years of experience working with retailers and automotive professionals across North Texas. We understand the unique challenges of managing high call volumes during peak shopping seasons, coordinating between sales and service departments, and maintaining a consistent brand image across multiple locations in the DFW area. We are dedicated to providing <strong>dealership phone systems in DFW</strong> that are both powerful and easy to use, allowing you to focus on what you do best—serving your customers and growing your business in the Dallas-Fort Worth region.
+                    At DFW Business Communications, we have extensive experience working with retailers and automotive professionals across North Texas. We understand the unique challenges of managing high call volumes during peak shopping seasons, coordinating between sales and service departments, and maintaining a consistent brand image across multiple locations in the DFW area. We are dedicated to providing <strong>dealership phone systems in DFW</strong> that are both powerful and easy to use, allowing you to focus on what you do best—serving your customers and growing your business in the Dallas-Fort Worth region.
                   </p>
                 </div>
               </div>
@@ -597,7 +598,7 @@ export function RetailAutomotive() {
             <h2 className="text-4xl font-bold mb-8">Your Local Zultys Retail & Auto Partner in Fort Worth and Dallas</h2>
             <div className="prose prose-xl prose-invert mx-auto max-w-4xl text-white">
               <p>
-                When you choose DFW Business Communications for your <strong>Zultys retail or automotive solution</strong>, you are choosing a partner with a deep understanding of the North Texas business community and the unique demands of these fast-paced industries. We've been serving the Dallas-Fort Worth area for over 20 years, and we pride ourselves on providing the highest level of local, personal service to our DFW retail and automotive clients.
+                When you choose DFW Business Communications for your <strong>Zultys retail or automotive solution</strong>, you are choosing a partner with a deep understanding of the North Texas business community and the unique demands of these fast-paced industries. We serve the Dallas-Fort Worth area, and we pride ourselves on providing the highest level of local, personal service to our DFW retail and automotive clients.
               </p>
               <p>
                 From the initial system design and multi-site planning to the final staff training and ongoing support, we are with you every step of the way. We know that in retail and automotive, every customer interaction matters, and we are dedicated to ensuring that your communication system supports your mission of providing exceptional value and service to your customers in the DFW metroplex. Our local expertise ensures that your system is configured for maximum efficiency and reliability.

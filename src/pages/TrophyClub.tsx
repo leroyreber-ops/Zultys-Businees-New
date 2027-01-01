@@ -133,7 +133,7 @@ export function TrophyClub() {
       <main className="flex-1">
         <Hero
           title={<>Trophy Club Zultys <br /><span className="text-zultys-green">Business Phone Systems.</span></>}
-          subtitle="Empower your Trophy Club organization with the most reliable Zultys business phone systems in North Texas. As your local authorized Zultys dealer, we provide expert sales, professional installation, and 24/7 support for businesses across Trophy Club."
+          subtitle="Empower your Trophy Club organization with Zultys business phone systems in North Texas. As your local authorized Zultys dealer, we provide expert sales, professional installation, and local support for businesses across Trophy Club."
           icon={Zap}
           iconLabel="Authorized Trophy Club Zultys Partner"
           buttonText="Get a Free Trophy Club Quote"

@@ -138,7 +138,7 @@ export function Princeton() {
       <main className="flex-1">
         <Hero
           title={<>Princeton Zultys <br /><span className="text-zultys-green">Business Phone Systems.</span></>}
-          subtitle="Empower your Princeton organization with the most reliable Zultys business phone systems in North Texas. As your local authorized Zultys dealer, we provide expert sales, professional installation, and 24/7 support for businesses across Princeton."
+          subtitle="Empower your Princeton organization with Zultys business phone systems in North Texas. As your local authorized Zultys dealer, we provide expert sales, professional installation, and local support for businesses across Princeton."
           icon={Zap}
           iconLabel="Authorized Princeton Zultys Partner"
           buttonText="Get a Free Princeton Quote"

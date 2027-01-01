@@ -133,7 +133,7 @@ export function Sanger() {
       <main className="flex-1">
         <Hero
           title={<>Sanger Zultys <br /><span className="text-zultys-green">Business Phone Systems.</span></>}
-          subtitle="Empower your Sanger organization with the most reliable Zultys business phone systems in North Texas. As your local authorized Zultys dealer, we provide expert sales, professional installation, and 24/7 support for businesses across Sanger."
+          subtitle="Empower your Sanger organization with Zultys business phone systems in North Texas. As your local authorized Zultys dealer, we provide expert sales, professional installation, and local support for businesses across Sanger."
           icon={Zap}
           iconLabel="Authorized Sanger Zultys Partner"
           buttonText="Get a Free Sanger Quote"

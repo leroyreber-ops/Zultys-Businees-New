@@ -23,6 +23,7 @@ import {
 } from 'lucide-react';
 import { ImageWithFallback } from '../components/figma/ImageWithFallback';
 import { HERO_BACKGROUND, ZULTYS_MX_MOBILE_ZAC } from '../constants/images';
+import { HERO_IMAGES } from '../constants/heroImages';
 
 export function RemoteWorkSolutions() {
   const { openQuote } = useQuote();
@@ -67,11 +68,11 @@ export function RemoteWorkSolutions() {
       
       <main className="flex-1">
         {/* Hero Section */}
-        <section className="relative pt-24 pb-32 overflow-hidden bg-slate-950">
-          <div className="absolute inset-0 opacity-20">
-            <img src={HERO_BACKGROUND} alt="Authorized Zultys Phone Systems and Cloud VoIP Installation in Remote Work Solutions, Texas" className="w-full h-full object-cover" />
+        <section className="relative pt-0 pb-32 overflow-hidden bg-slate-950">
+          <div className="relative w-full h-52 sm:h-64 lg:h-80">
+            <img src={HERO_IMAGES.cloudTeam.src} alt="Authorized Zultys Phone Systems and Cloud VoIP Installation in Remote Work Solutions, Texas" className="w-full h-full object-cover" />
           </div>
-          <div className="relative mx-auto max-w-7xl px-6 lg:px-8 z-10 text-center">
+          <div className="relative mx-auto max-w-7xl px-6 lg:px-8 z-10 text-center pt-12">
             <div className="inline-flex items-center gap-2 bg-zultys-green/20 backdrop-blur-md px-4 py-2 rounded-full mb-8 border border-zultys-green/30">
               <Home className="h-5 w-5 text-zultys-green" />
               <span className="text-sm font-bold text-white uppercase tracking-widest">Modern Workforce</span>

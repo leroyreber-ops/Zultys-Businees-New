@@ -137,7 +137,7 @@ export function Telephone() {
       <main className="flex-1">
         <Hero
           title={<>Telephone Zultys <br /><span className="text-zultys-green">Business Phone Systems.</span></>}
-          subtitle="Modernize your Telephone business with the most reliable Zultys phone systems in North Texas. As your local authorized Zultys dealer, we provide professional installation and 24/7 technical support for organizations across Telephone."
+          subtitle="Modernize your Telephone business with reliable Zultys phone systems in North Texas. As your local authorized Zultys dealer, we provide professional installation and 24/7 technical support for organizations across Telephone."
           icon={Zap}
           iconLabel="Authorized Telephone Zultys Partner"
           buttonText="Get a Free Telephone Quote"

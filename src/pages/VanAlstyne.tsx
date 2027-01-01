@@ -138,7 +138,7 @@ export function VanAlstyne() {
       <main className="flex-1">
         <Hero
           title={<>Van Alstyne Zultys <br /><span className="text-zultys-green">Business Phone Systems.</span></>}
-          subtitle="Empower your Van Alstyne organization with the most reliable Zultys business phone systems in North Texas. As your local authorized Zultys dealer, we provide expert sales, professional installation, and 24/7 support for businesses across Van Alstyne."
+          subtitle="Empower your Van Alstyne organization with Zultys business phone systems in North Texas. As your local authorized Zultys dealer, we provide expert sales, professional installation, and local support for businesses across Van Alstyne."
           icon={Zap}
           iconLabel="Authorized Van Alstyne Zultys Partner"
           buttonText="Get a Free Van Alstyne Quote"

@@ -151,7 +151,7 @@ export function Solutions() {
       description: 'HIPAA-compliant secure communications designed for medical practices, clinics, and hospitals. Features include patient appointment reminders, secure messaging, and integration with EMR systems.',
       features: ['HIPAA-compliant security', 'Patient reminders', 'Secure messaging', 'EMR integration'],
       link: '/fort-worth-zultys-healthcare',
-      image: 'https://picsum.photos/seed/healthcare/1200/800',
+      image: 'https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1920&q=80',
     },
     {
       title: 'Legal Services',
@@ -159,7 +159,7 @@ export function Solutions() {
       description: 'Confidential client communications with robust call recording, documentation, and billing integration. Perfect for law firms requiring strict compliance and detailed record-keeping.',
       features: ['Call recording', 'Billing integration', 'Confidential voicemail', 'Client ID tracking'],
       link: '/fort-worth-zultys-professional-services',
-      image: 'https://picsum.photos/seed/legal/1200/800',
+      image: 'https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=1920&q=80',
     },
     {
       title: 'Real Estate',
@@ -167,7 +167,7 @@ export function Solutions() {
       description: 'Mobile-first solutions that keep agents connected while showing properties. Features include MXmobile integration, virtual receptionists, and seamless call routing to personal devices.',
       features: ['MXmobile integration', 'Virtual receptionist', 'Call routing', 'Professional identity'],
       link: '/fort-worth-zultys-real-estate',
-      image: 'https://picsum.photos/seed/realestate/1200/800',
+      image: 'https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=1920&q=80',
     },
     {
       title: 'Education',
@@ -175,7 +175,7 @@ export function Solutions() {
       description: 'Unified communications for schools and universities. Features include emergency notification systems, campus-wide paging, and parent-teacher communication portals.',
       features: ['Emergency notifications', 'Campus paging', 'Parent portals', 'Scalable architecture'],
       link: '/fort-worth-zultys-education',
-      image: 'https://picsum.photos/seed/education/1200/800',
+      image: 'https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1920&q=80',
     },
     {
       title: 'Retail & Automotive',
@@ -183,7 +183,7 @@ export function Solutions() {
       description: 'Coordinate across multiple store locations or dealership departments. Features include overhead paging, multi-site directories, and customer service call queues.',
       features: ['Multi-site coordination', 'Overhead paging', 'Call queues', 'Customer service tools'],
       link: '/fort-worth-zultys-retail-automotive',
-      image: 'https://picsum.photos/seed/retail/1200/800',
+      image: 'https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1920&q=80',
     },
     {
       title: 'Enterprise',
@@ -191,7 +191,7 @@ export function Solutions() {
       description: 'Robust solutions for large-scale operations and manufacturing. Features include redundant hardware, high-capacity call handling, and integration with industrial paging systems.',
       features: ['Redundant hardware', 'High capacity', 'Industrial paging', 'Enterprise security'],
       link: '/fort-worth-zultys-enterprise',
-      image: 'https://picsum.photos/seed/enterprise/1200/800',
+      image: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1920&q=80',
     },
   ];
 
@@ -510,7 +510,7 @@ export function Solutions() {
                 </h2>
                 
                 <p className="text-xl leading-relaxed mb-8">
-                  At DFW Business Communications, we provide comprehensive <strong>Zultys solutions Fort Worth</strong> businesses trust to power their daily operations. Our expertise in designing and deploying industry-specific unified communications platforms has made us the #1 choice for VoIP and PBX solutions across the Dallas-Fort Worth metroplex. We understand that a law firm in Dallas has different communication needs than a medical practice in Fort Worth, which is why we specialize in tailored Zultys configurations that address your specific challenges.
+                  At DFW Business Communications, we provide comprehensive <strong>Zultys solutions Fort Worth</strong> businesses trust to power their daily operations. Our expertise in designing and deploying industry-specific unified communications platforms makes us a trusted choice for VoIP and PBX solutions across the Dallas-Fort Worth metroplex. We understand that a law firm in Dallas has different communication needs than a medical practice in Fort Worth, which is why we specialize in tailored Zultys configurations that address your specific challenges.
                 </p>
 
                 <h3 className="text-2xl mb-4 mt-10">
