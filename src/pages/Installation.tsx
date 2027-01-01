@@ -19,6 +19,7 @@ import {
   Layout
 } from 'lucide-react';
 import { ImageWithFallback } from '../components/figma/ImageWithFallback';
+import { FoldSection } from '../components/FoldSection';
 import {
   ZULTYS_FORT_WORTH_BG,
   OFFICE_COMMUNICATION,
@@ -166,6 +167,7 @@ export function Installation() {
         </section>
 
         {/* Detailed Content Section 1: Introduction */}
+        <FoldSection title="Professional Zultys Installation">
         <section className="py-20 bg-white">
           <div className="mx-auto max-w-7xl px-6 lg:px-8">
             <div className="grid lg:grid-cols-2 gap-16 items-center">
@@ -197,8 +199,10 @@ export function Installation() {
             </div>
           </div>
         </section>
+        </FoldSection>
 
         {/* Detailed Content Section 2: Network Assessment */}
+        <FoldSection title="Network Assessment and Planning">
         <section className="py-20 bg-slate-50">
           <div className="mx-auto max-w-7xl px-6 lg:px-8">
             <div className="max-w-4xl mx-auto text-center mb-16">
@@ -238,8 +242,10 @@ export function Installation() {
             </div>
           </div>
         </section>
+        </FoldSection>
 
         {/* Detailed Content Section 3: Custom Configuration */}
+        <FoldSection title="Custom Configuration for Your Workflows">
         <section className="py-20 bg-white">
           <div className="mx-auto max-w-7xl px-6 lg:px-8">
             <div className="grid lg:grid-cols-2 gap-16 items-center">
@@ -288,8 +294,10 @@ export function Installation() {
             </div>
           </div>
         </section>
+        </FoldSection>
 
         {/* New Section: Post-Installation Optimization and Performance Tuning */}
+        <FoldSection title="Post-Installation Optimization">
         <section className="py-20 bg-slate-50">
           <div className="mx-auto max-w-7xl px-6 lg:px-8">
             <div className="grid lg:grid-cols-2 gap-16 items-center">
@@ -335,8 +343,10 @@ export function Installation() {
             </div>
           </div>
         </section>
+        </FoldSection>
 
         {/* New Section: Ongoing System Health Checks and Proactive Maintenance */}
+        <FoldSection title="System Health Checks & Proactive Maintenance">
         <section className="py-20 bg-white">
           <div className="mx-auto max-w-7xl px-6 lg:px-8">
             <div className="max-w-4xl mx-auto text-center mb-16">
@@ -376,8 +386,10 @@ export function Installation() {
             </div>
           </div>
         </section>
+        </FoldSection>
 
         {/* Detailed Content Section 4: Seamless Migration */}
+        <FoldSection title="Seamless Migration">
         <section className="py-20 bg-slate-900 text-white">
           <div className="mx-auto max-w-7xl px-6 lg:px-8">
             <div className="max-w-3xl mb-12">
@@ -406,8 +418,10 @@ export function Installation() {
             </div>
           </div>
         </section>
+        </FoldSection>
 
         {/* Detailed Content Section 5: User Training */}
+        <FoldSection title="Zultys User Training">
         <section className="py-20 bg-white">
           <div className="mx-auto max-w-7xl px-6 lg:px-8">
             <div className="grid lg:grid-cols-2 gap-16 items-center">
@@ -466,8 +480,10 @@ export function Installation() {
             </div>
           </div>
         </section>
+        </FoldSection>
 
         {/* Detailed Content Section 6: Post-Installation Support */}
+        <FoldSection title="Ongoing Support and Optimization">
         <section className="py-20 bg-slate-50">
           <div className="mx-auto max-w-7xl px-6 lg:px-8">
             <div className="max-w-4xl mx-auto text-center mb-16">
@@ -503,8 +519,10 @@ export function Installation() {
             </div>
           </div>
         </section>
+        </FoldSection>
 
         {/* Detailed Content Section 7: Why Choose Us */}
+        <FoldSection title="Why Choose DFW Business Communications">
         <section className="py-20 bg-white">
           <div className="mx-auto max-w-7xl px-6 lg:px-8 text-center">
             <h2 className="text-4xl font-bold text-gray-900 mb-8">Why Choose DFW Business Communications for Your Zultys Installation?</h2>
@@ -535,6 +553,7 @@ export function Installation() {
             </div>
           </div>
         </section>
+        </FoldSection>
 
         <CTASection />
       </main>

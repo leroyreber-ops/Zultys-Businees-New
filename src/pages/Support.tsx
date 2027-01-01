@@ -19,6 +19,7 @@ import {
   LifeBuoy
 } from 'lucide-react';
 import { ImageWithFallback } from '../components/figma/ImageWithFallback';
+import { FoldSection } from '../components/FoldSection';
 import {
   ZULTYS_FORT_WORTH_BG,
   SUPPORT_TEAM,
@@ -174,7 +175,9 @@ export function Support() {
           </div>
         </section>
 
-        {/* Detailed Content Section */}
+        {/* Detailed Content Section — folded per the Dec 31, 2026 Read more /
+            Read less standing rule. Content stays fully in the DOM. */}
+        <FoldSection title="Zultys Support & Maintenance in Detail">
         <section className="py-20 bg-slate-50">
           <div className="mx-auto max-w-7xl px-6 lg:px-8">
             <div className="grid lg:grid-cols-2 gap-16 items-center mb-20">
@@ -354,6 +357,7 @@ export function Support() {
             </div>
           </div>
         </section>
+        </FoldSection>
 
         <CTASection />
       </main>
