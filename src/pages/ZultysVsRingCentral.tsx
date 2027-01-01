@@ -11,6 +11,7 @@ import { CompetitorComparison } from '../components/CompetitorComparison';
 import { CheckCircle, XCircle, ArrowRight, Shield, Zap, Users, BarChart3, Globe, MessageSquare, Phone, Cloud } from 'lucide-react';
 import { ImageWithFallback } from '../components/figma/ImageWithFallback';
 import { HERO_BACKGROUND, ZULTYS_MX_MOBILE_ZAC, ZULTYS_IP_PHONES_BG } from '../constants/images';
+import { HERO_IMAGES } from '../constants/heroImages';
 
 export function ZultysVsRingCentral() {
   const { openQuote } = useQuote();
@@ -75,11 +76,11 @@ export function ZultysVsRingCentral() {
       
       <main className="flex-1">
         {/* Hero Section */}
-        <section className="relative pt-24 pb-32 overflow-hidden bg-slate-950">
-          <div className="absolute inset-0 opacity-20">
-            <img src={HERO_BACKGROUND} alt="Zultys vs Ring Central comparison - Best business VoIP phone systems for DFW enterprise companies" className="w-full h-full object-cover" />
+        <section className="relative pt-0 pb-32 overflow-hidden bg-slate-950">
+          <div className="relative w-full h-52 sm:h-64 lg:h-80">
+            <img src={HERO_IMAGES.supportFloor.src} alt="Zultys vs Ring Central comparison - Best business VoIP phone systems for DFW enterprise companies" className="w-full h-full object-cover" />
           </div>
-          <div className="relative mx-auto max-w-7xl px-6 lg:px-8 z-10 text-center">
+          <div className="relative mx-auto max-w-7xl px-6 lg:px-8 z-10 text-center pt-12">
             <div className="inline-flex items-center gap-2 bg-zultys-green/20 backdrop-blur-md px-4 py-2 rounded-full mb-8 border border-zultys-green/30">
               <BarChart3 className="h-5 w-5 text-zultys-green" />
               <span className="text-sm font-bold text-white uppercase tracking-widest">Expert Comparison</span>
@@ -170,7 +171,7 @@ export function ZultysVsRingCentral() {
 
                 <h3 className="text-2xl font-bold text-slate-900 mt-12 mb-4">3. Total Cost of Ownership (TCO)</h3>
                 <p>
-                  RingCentral's pricing often looks attractive on day one, but as you add features like call recording, advanced analytics, or multi-level auto-attendants, the monthly "per-user" costs can skyrocket. Zultys' "all-in-one" software model means most of these enterprise features are built-in from the start. Over a 3-5 year period, DFW businesses typically save 30-50% by choosing a Zultys system over a high-priced hosted provider.
+                  RingCentral's pricing often looks attractive on day one, but as you add features like call recording, advanced analytics, or multi-level auto-attendants, the monthly "per-user" costs can skyrocket. Zultys' "all-in-one" software model means most of these enterprise features are built-in from the start. Over a 3-5 year period, the cost comparison depends on user count, features, and term — which is why we quote Zultys and hosted options side by side, itemized, before you decide.
                 </p>
 
                 <h3 className="text-2xl font-bold text-slate-900 mt-12 mb-4">4. Integrated Contact Center Capabilities</h3>

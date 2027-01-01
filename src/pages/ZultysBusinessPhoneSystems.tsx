@@ -49,11 +49,11 @@ export function ZultysBusinessPhoneSystems() {
 
   useEffect(() => {
     // Page Title
-    document.title = 'Zultys Business Phone Systems Fort Worth | #1 Authorized Zultys Dealer DFW';
+    document.title = 'Zultys Business Phone Systems Fort Worth | Authorized Zultys Dealer DFW';
     
     // Meta Description
     const metaDescription = document.querySelector('meta[name="description"]');
-    const description = 'Expert Zultys business phone system sales and support in Fort Worth. #1 authorized Zultys partner providing unified communications, cloud systems, and VoIP for DFW businesses.';
+    const description = 'Expert Zultys business phone system sales and support in Fort Worth. Authorized Zultys partner providing unified communications, cloud systems, and VoIP for DFW businesses.';
     if (metaDescription) {
       metaDescription.setAttribute('content', description);
     } else {
@@ -83,7 +83,7 @@ export function ZultysBusinessPhoneSystems() {
 
     // Open Graph Tags
     const ogTags = [
-      { property: 'og:title', content: 'Zultys Business Phone Systems Fort Worth | #1 Authorized Zultys Dealer' },
+      { property: 'og:title', content: 'Zultys Business Phone Systems Fort Worth | Authorized Zultys Dealer' },
       { property: 'og:description', content: 'Enterprise-grade Zultys business phone systems and unified communications for Dallas-Fort Worth businesses. Local expert support.' },
       { property: 'og:url', content: 'https://dallasfortworthzultys.com/fort-worth-zultys-business-phone-systems' },
       { property: 'og:type', content: 'website' },
@@ -165,7 +165,7 @@ export function ZultysBusinessPhoneSystems() {
       <main className="flex-1">
         <Hero
           title={<>Zultys Business Phone Systems <br /><span className="text-zultys-green">Fort Worth, TX.</span></>}
-          subtitle="Empower your North Texas organization with the most reliable Zultys business phone systems Fort Worth has to offer. As your #1 authorized Zultys dealer, we provide expert sales, installation, and 24/7 local support for unified communications and VoIP solutions."
+          subtitle="Empower your North Texas organization with Zultys business phone systems built for North Texas businesses. As your authorized Zultys dealer, we provide expert sales, installation, and 24/7 local support for unified communications and VoIP solutions."
           icon={Zap}
           iconLabel="Authorized Zultys Partner"
           buttonText="Get a Free DFW Quote"
@@ -513,7 +513,7 @@ export function ZultysBusinessPhoneSystems() {
               <h2 className="text-4xl md:text-5xl font-black text-charcoal mb-10">Your Local Fort Worth <span className="text-zultys-green">Zultys Experts.</span></h2>
               <div className="prose prose-lg text-gray-600 mx-auto max-w-none prose-strong:text-charcoal">
                 <p className="text-xl leading-relaxed mb-8">
-                  Choosing the right <strong>Zultys business phone system Fort Worth</strong> is a significant decision for your organization's future, and you don't have to make it alone. DFW Business Communications has over 20 years of experience helping North Texas companies navigate the complex world of telecommunications.
+                  Choosing the right <strong>Zultys business phone system Fort Worth</strong> is a significant decision for your organization's future, and you don't have to make it alone. DFW Business Communications has extensive experience helping North Texas companies navigate the complex world of telecommunications.
                 </p>
                 <p className="text-xl leading-relaxed mb-12">
                   From the initial consultation and site survey to professional installation and ongoing local support, we are with you every step of the way. Our local Fort Worth presence means that if you ever have an issue, we can be on-site quickly to resolve it, ensuring your business stays connected and productive. We are an authorized Zultys dealer in the DFW area, delivering technology that drives real results.

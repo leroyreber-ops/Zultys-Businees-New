@@ -138,7 +138,7 @@ export function WhiteSettlement() {
       <main className="flex-1">
         <Hero
           title={<>White Settlement Zultys <br /><span className="text-zultys-green">Business Phone Systems.</span></>}
-          subtitle="Empower your White Settlement organization with the most reliable Zultys business phone systems in North Texas. As your local authorized Zultys dealer, we provide expert sales, professional installation, and 24/7 support for businesses across White Settlement."
+          subtitle="Empower your White Settlement organization with Zultys business phone systems in North Texas. As your local authorized Zultys dealer, we provide expert sales, professional installation, and local support for businesses across White Settlement."
           icon={Zap}
           iconLabel="Authorized White Settlement Zultys Partner"
           buttonText="Get a Free White Settlement Quote"

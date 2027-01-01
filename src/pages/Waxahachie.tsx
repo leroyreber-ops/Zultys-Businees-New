@@ -138,7 +138,7 @@ export function Waxahachie() {
       <main className="flex-1">
         <Hero
           title={<>Waxahachie Zultys <br /><span className="text-zultys-green">Business Phone Systems.</span></>}
-          subtitle="Empower your Waxahachie organization with the most reliable Zultys business phone systems in North Texas. As your local authorized Zultys dealer, we provide expert sales, professional installation, and 24/7 support for businesses across Waxahachie."
+          subtitle="Empower your Waxahachie organization with Zultys business phone systems in North Texas. As your local authorized Zultys dealer, we provide expert sales, professional installation, and local support for businesses across Waxahachie."
           icon={Zap}
           iconLabel="Authorized Waxahachie Zultys Partner"
           buttonText="Get a Free Waxahachie Quote"

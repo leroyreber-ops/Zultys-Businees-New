@@ -25,6 +25,7 @@ import {
 } from 'lucide-react';
 import { ImageWithFallback } from '../components/figma/ImageWithFallback';
 import { HERO_BACKGROUND, OFFICE_COMMUNICATION } from '../constants/images';
+import { HERO_IMAGES } from '../constants/heroImages';
 
 export function ZultysVsCompetitors() {
   const { openQuote } = useQuote();
@@ -108,11 +109,11 @@ export function ZultysVsCompetitors() {
       
       <main className="flex-1">
         {/* Hero Section */}
-        <section className="relative pt-24 pb-32 overflow-hidden bg-slate-900">
-          <div className="absolute inset-0 opacity-10">
-            <img src={HERO_BACKGROUND} alt="Zultys vs Competitors comparison - Best business VoIP phone systems for DFW enterprise companies" className="w-full h-full object-cover" />
+        <section className="relative pt-0 pb-32 overflow-hidden bg-slate-900">
+          <div className="relative w-full h-52 sm:h-64 lg:h-80">
+            <img src={HERO_IMAGES.callCenter.src} alt="Zultys vs Competitors comparison - Best business VoIP phone systems for DFW enterprise companies" className="w-full h-full object-cover" />
           </div>
-          <div className="relative mx-auto max-w-7xl px-6 lg:px-8 z-10 text-center">
+          <div className="relative mx-auto max-w-7xl px-6 lg:px-8 z-10 text-center pt-12">
             <div className="inline-flex items-center gap-2 bg-blue-500/10 border border-blue-500/20 px-4 py-2 rounded-full mb-8">
               <BarChart3 className="h-5 w-5 text-blue-400" />
               <span className="text-sm font-bold text-blue-100 uppercase tracking-widest">The Ultimate Comparison Hub</span>

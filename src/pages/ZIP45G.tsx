@@ -303,7 +303,7 @@ export function ZIP45G() {
                   </div>
                   <div className="bg-white p-8 rounded-2xl shadow-sm border border-slate-100">
                     <h4 className="text-xl font-bold text-blue-600 mb-4">Expert System Design</h4>
-                    <p className="text-gray-600">Our team has over 20 years of experience in the DFW business communications market. We don't just sell phones; we design complete communication strategies tailored to your specific business goals.</p>
+                    <p className="text-gray-600">Our team has extensive experience in the DFW business communications market. We don't just sell phones; we design complete communication strategies tailored to your specific business goals.</p>
                   </div>
                   <div className="bg-white p-8 rounded-2xl shadow-sm border border-slate-100">
                     <h4 className="text-xl font-bold text-blue-600 mb-4">Professional Installation</h4>

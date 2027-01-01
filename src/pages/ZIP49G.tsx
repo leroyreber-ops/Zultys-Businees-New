@@ -444,7 +444,7 @@ export function ZIP49G() {
             <h2 className="text-4xl font-bold mb-8 text-white">Your Local Zultys ZIP 49G Partner in Fort Worth</h2>
             <div className="prose prose-xl prose-invert mx-auto max-w-4xl text-white">
               <p className="text-white">
-                When you choose DFW Business Communications for your <strong>Zultys ZIP 49G executive phones</strong>, you are choosing a partner with a deep understanding of the North Texas business community. We've been serving the Dallas-Fort Worth area for over 20 years, and we pride ourselves on providing the highest level of local, personal service.
+                When you choose DFW Business Communications for your <strong>Zultys ZIP 49G executive phones</strong>, you are choosing a partner with a deep understanding of the North Texas business community. We serve the Dallas-Fort Worth area, and we pride ourselves on providing the highest level of local, personal service.
               </p>
               <p className="text-white">
                 From the initial system design and phone selection to the final staff training and ongoing support, we are with you every step of the way. We know that for many organizations, providing their leadership team with the best possible communication tools is a top priority, and we are dedicated to ensuring that your ZIP 49G phones support your mission of providing exceptional value to your organization.
