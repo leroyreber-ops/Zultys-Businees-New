@@ -38,7 +38,7 @@ export function HeroAIConciergeCard() {
 
   // Booking mini-state
   const [bookData, setBookData] = useState({
-    service: 'Cloud Hosted PBX ($19-$35/seat)',
+    service: 'Cloud Hosted PBX',
     seats: '6-20',
     name: '',
     phone: '',
@@ -324,7 +324,7 @@ export function HeroAIConciergeCard() {
                       onChange={(e) => setBookData(p => ({ ...p, service: e.target.value }))}
                       className="w-full bg-slate-800 text-white text-xs px-2.5 py-2 rounded-xl border border-slate-700 focus:outline-none"
                     >
-                      <option>Cloud PBX ($19-$35/mo)</option>
+                      <option>Cloud PBX</option>
                       <option>On-Prem MX250 IP-PBX</option>
                       <option>Microsoft Teams VoIP</option>
                       <option>Contact Center / Queues</option>

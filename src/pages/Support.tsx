@@ -25,6 +25,7 @@ import {
   SUPPORT_TEAM,
   OFFICE_COMMUNICATION,
 } from '../constants/images';
+import { HERO_IMAGES } from '../constants/heroImages';
 
 export function Support() {
   const { openQuote } = useQuote();
@@ -90,16 +91,16 @@ export function Support() {
       
       <main className="flex-1">
         {/* Hero Section */}
-        <section className="relative bg-slate-900 text-white py-24 lg:py-32 overflow-hidden">
-          <div className="absolute inset-0 z-0">
+        <section className="relative bg-slate-900 text-white pt-0 pb-24 lg:pt-0 lg:pb-32 overflow-hidden">
+          <div className="relative w-full h-52 sm:h-64 lg:h-80">
             <ImageWithFallback
-              src={ZULTYS_FORT_WORTH_BG}
+              src={HERO_IMAGES.callCenterBright.src}
               alt="Zultys Support Fort Worth"
-              className="w-full h-full object-cover opacity-30"
+              className="w-full h-full object-cover"
             />
           </div>
           
-          <div className="relative mx-auto max-w-7xl px-6 lg:px-8 z-10">
+          <div className="relative mx-auto max-w-7xl px-6 lg:px-8 z-10 pt-12">
             <div className="max-w-3xl">
               <div className="inline-flex items-center gap-2 bg-blue-600/20 backdrop-blur-sm px-4 py-2 rounded-full mb-6 border border-blue-500/30">
                 <LifeBuoy className="h-5 w-5 text-blue-400" />
@@ -292,7 +293,7 @@ export function Support() {
                   We recognize that every organization has unique support requirements. That's why we offer <strong>Customized Support Plans</strong> tailored to the specific needs of your DFW business. Whether you need basic maintenance and software updates or comprehensive 24/7 emergency support with defined response times, we have a plan that fits your budget and operational goals in North Texas.
                 </p>
                 <p>
-                  Our team works with you to evaluate your communication infrastructure and design a support strategy that provides the best value for your DFW enterprise. From small Fort Worth startups to large Dallas corporations, we provide the expert Zultys support you need to stay connected and productive.
+                  Our team works with you to evaluate your communication infrastructure and design a support strategy that is built around the needs of your DFW enterprise. From small Fort Worth startups to large Dallas corporations, we provide the expert Zultys support you need to stay connected and productive.
                 </p>
               </div>
 

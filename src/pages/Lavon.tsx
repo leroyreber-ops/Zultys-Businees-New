@@ -133,7 +133,7 @@ export function Lavon() {
       <main className="flex-1">
         <Hero
           title={<>Lavon Zultys <br /><span className="text-zultys-green">Business Phone Systems.</span></>}
-          subtitle="Empower your Lavon organization with the most reliable Zultys business phone systems in North Texas. As your local authorized Zultys dealer, we provide expert sales, professional installation, and 24/7 support for businesses across Lavon."
+          subtitle="Empower your Lavon organization with Zultys business phone systems in North Texas. As your local authorized Zultys dealer, we provide expert sales, professional installation, and local support for businesses across Lavon."
           icon={Zap}
           iconLabel="Authorized Lavon Zultys Partner"
           buttonText="Get a Free Lavon Quote"

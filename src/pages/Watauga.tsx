@@ -138,7 +138,7 @@ export function Watauga() {
       <main className="flex-1">
         <Hero
           title={<>Watauga Zultys <br /><span className="text-zultys-green">Business Phone Systems.</span></>}
-          subtitle="Empower your Watauga organization with the most reliable Zultys business phone systems in North Texas. As your local authorized Zultys dealer, we provide expert sales, professional installation, and 24/7 support for businesses across Watauga."
+          subtitle="Empower your Watauga organization with Zultys business phone systems in North Texas. As your local authorized Zultys dealer, we provide expert sales, professional installation, and local support for businesses across Watauga."
           icon={Zap}
           iconLabel="Authorized Watauga Zultys Partner"
           buttonText="Get a Free Watauga Quote"

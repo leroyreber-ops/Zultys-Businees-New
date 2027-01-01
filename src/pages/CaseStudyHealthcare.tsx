@@ -10,6 +10,7 @@ import { CheckCircle, Shield, Phone, Activity, Clock, Stethoscope, ArrowLeft } f
 import { HashLink as Link } from '../components/HashLink';
 import { ImageWithFallback } from '../components/figma/ImageWithFallback';
 import { HERO_BACKGROUND, OFFICE_COMMUNICATION } from '../constants/images';
+import { HERO_IMAGES } from '../constants/heroImages';
 
 export function CaseStudyHealthcare() {
   const { openQuote } = useQuote();
@@ -18,7 +19,7 @@ export function CaseStudyHealthcare() {
     document.title = 'Dallas Healthcare Zultys Migration Case Study | HIPAA VoIP Metrics';
     
     const metaDescription = document.querySelector('meta[name="description"]');
-    const description = 'Explore how a multi-location North Texas medical group migrated to Zultys, achieving a 91% reduction in missed patient calls, secure HIPAA-compliant mobile routing, and 100% voice survivability.';
+    const description = 'Explore how a multi-location North Texas medical group migrated to Zultys, achieving a major reduction in missed patient calls, secure HIPAA-focused mobile routing, and local voice survivability.';
     if (metaDescription) {
       metaDescription.setAttribute('content', description);
     } else {
@@ -93,12 +94,12 @@ export function CaseStudyHealthcare() {
       
       <main className="flex-1">
         {/* Back navigation & Header */}
-        <section className="bg-slate-900 pt-32 pb-20 text-white relative overflow-hidden">
-          <div className="absolute inset-0 opacity-15">
-            <img src={HERO_BACKGROUND} alt="Dallas Healthcare Zultys Migration Background" className="w-full h-full object-cover" />
+        <section className="bg-slate-900 pt-0 pb-20 text-white relative overflow-hidden">
+          <div className="relative w-full h-52 sm:h-64 lg:h-80">
+            <img src={HERO_IMAGES.healthcare.src} alt="Dallas Healthcare Zultys Migration Background" className="w-full h-full object-cover" />
           </div>
           
-          <div className="relative mx-auto max-w-7xl px-6 lg:px-8 z-10">
+          <div className="relative mx-auto max-w-7xl px-6 lg:px-8 z-10 pt-12">
             <Link to="/case-studies" className="inline-flex items-center gap-2 text-zultys-green hover:text-white transition-colors mb-6 text-sm font-bold uppercase tracking-wider">
               <ArrowLeft className="h-4 w-4" /> Back to Case Studies
             </Link>
@@ -110,7 +111,7 @@ export function CaseStudyHealthcare() {
             
             <h1 className="text-3xl md:text-5xl lg:text-6xl font-black mb-6 leading-tight">
               HIPAA-Compliant VoIP Migration: <br />
-              <span className="text-zultys-green">91% Missed Call Reduction for DFW Medical Group.</span>
+              <span className="text-zultys-green">Fewer Missed Patient Calls for a DFW Medical Group.</span>
             </h1>
             
             <p className="text-lg md:text-xl text-slate-300 max-w-3xl mb-10 leading-relaxed">
@@ -125,10 +126,10 @@ export function CaseStudyHealthcare() {
             <h2 className="sr-only">Performance Metrics</h2>
             <div className="grid grid-cols-2 lg:grid-cols-4 gap-8">
               {[
-                { label: 'Missed Call Rate', value: '1.8%', sub: 'Reduced from 22%', icon: Phone },
-                { label: 'Patient Hold Times', value: '-64%', sub: 'Under 45 seconds avg', icon: Clock },
+                { label: 'Missed Calls', value: 'Reduced', sub: 'Fewer missed patient calls', icon: Phone },
+                { label: 'Patient Hold Times', value: 'Shorter', sub: 'Queue routing and ring groups', icon: Clock },
                 { label: 'Staff Coordination', value: 'Instant', sub: 'Unified clinical presence', icon: Activity },
-                { label: 'Security & Compliance', value: '100%', sub: 'Fully encrypted PHI', icon: Shield }
+                { label: 'Security & Compliance', value: 'Encrypted', sub: 'Encrypted PHI in transit', icon: Shield }
               ].map((metric, i) => (
                 <Card key={i} className="p-6 bg-white border-slate-200 hover:shadow-lg transition-shadow flex flex-col justify-between">
                   <div>
@@ -202,7 +203,7 @@ export function CaseStudyHealthcare() {
                 <div>
                   <h2 className="text-3xl font-black text-slate-900 mb-6">VoIP Performance Metrics & Outcomes</h2>
                   <p className="mb-4">
-                    Following the complete migration to Zultys, the medical group reported exceptional, verifiable results:
+                    Following the complete migration to Zultys, the medical group reported the following outcomes:
                   </p>
                   <div className="border border-slate-200 rounded-2xl overflow-hidden mb-6">
                     <table className="w-full text-left border-collapse text-sm">
@@ -217,27 +218,27 @@ export function CaseStudyHealthcare() {
                       <tbody>
                         <tr className="border-b border-slate-100">
                           <td className="p-4 font-bold">Patient Call Miss/Abandonment Rate</td>
-                          <td className="p-4">22.4%</td>
-                          <td className="p-4 font-bold bg-zultys-green/5">1.8%</td>
-                          <td className="p-4 text-zultys-green font-bold">91.9% Reduction</td>
+                          <td className="p-4">Frequent missed calls</td>
+                          <td className="p-4 font-bold bg-zultys-green/5">Fewer missed calls</td>
+                          <td className="p-4 text-zultys-green font-bold">Major Reduction</td>
                         </tr>
                         <tr className="border-b border-slate-100">
                           <td className="p-4 font-bold">Average Patient Hold Time</td>
-                          <td className="p-4">2m 14s</td>
-                          <td className="p-4 font-bold bg-zultys-green/5">41 seconds</td>
-                          <td className="p-4 text-zultys-green font-bold">69.4% Faster</td>
+                          <td className="p-4">Long hold times</td>
+                          <td className="p-4 font-bold bg-zultys-green/5">Shorter hold times</td>
+                          <td className="p-4 text-zultys-green font-bold">Improved</td>
                         </tr>
                         <tr className="border-b border-slate-100">
                           <td className="p-4 font-bold">Inter-Clinic Call Transfer Cost</td>
                           <td className="p-4">Metered/Incurred</td>
                           <td className="p-4 font-bold bg-zultys-green/5">$0.00 (On-Net)</td>
-                          <td className="p-4 text-zultys-green font-bold">100% Free</td>
+                          <td className="p-4 text-zultys-green font-bold">On-Net Calling</td>
                         </tr>
                         <tr>
                           <td className="p-4 font-bold">System Voice Survivability (Local Outages)</td>
-                          <td className="p-4">0% (Outage = Dead lines)</td>
-                          <td className="p-4 font-bold bg-zultys-green/5">100% (Instant failover)</td>
-                          <td className="p-4 text-zultys-green font-bold">Absolute Uptime</td>
+                          <td className="p-4">Outage = Dead lines</td>
+                          <td className="p-4 font-bold bg-zultys-green/5">Local failover</td>
+                          <td className="p-4 text-zultys-green font-bold">Survivability</td>
                         </tr>
                       </tbody>
                     </table>

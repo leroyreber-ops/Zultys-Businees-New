@@ -138,7 +138,7 @@ export function WillowPark() {
       <main className="flex-1">
         <Hero
           title={<>Willow Park Zultys <br /><span className="text-zultys-green">Business Phone Systems.</span></>}
-          subtitle="Empower your Willow Park organization with the most reliable Zultys business phone systems in North Texas. As your local authorized Zultys dealer, we provide expert sales, professional installation, and 24/7 support for businesses across Willow Park."
+          subtitle="Empower your Willow Park organization with Zultys business phone systems in North Texas. As your local authorized Zultys dealer, we provide expert sales, professional installation, and local support for businesses across Willow Park."
           icon={Zap}
           iconLabel="Authorized Willow Park Zultys Partner"
           buttonText="Get a Free Willow Park Quote"

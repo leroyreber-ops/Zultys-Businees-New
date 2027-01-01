@@ -138,7 +138,7 @@ export function LakeWorth() {
       <main className="flex-1">
         <Hero
           title={<>Lake Worth Zultys <br /><span className="text-zultys-green">Business Phone Systems.</span></>}
-          subtitle="Empower your Lake Worth organization with the most reliable Zultys business phone systems in North Texas. As your local authorized Zultys dealer, we provide expert sales, professional installation, and 24/7 support for businesses across Lake Worth."
+          subtitle="Empower your Lake Worth organization with Zultys business phone systems in North Texas. As your local authorized Zultys dealer, we provide expert sales, professional installation, and local support for businesses across Lake Worth."
           icon={Zap}
           iconLabel="Authorized Lake Worth Zultys Partner"
           buttonText="Get a Free Lake Worth Quote"

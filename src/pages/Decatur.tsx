@@ -133,7 +133,7 @@ export function Decatur() {
       <main className="flex-1">
         <Hero
           title={<>Decatur Zultys <br /><span className="text-zultys-green">Business Phone Systems.</span></>}
-          subtitle="Empower your Decatur organization with the most reliable Zultys business phone systems in North Texas. As your local authorized Zultys dealer, we provide expert sales, professional installation, and 24/7 support for businesses across Decatur."
+          subtitle="Empower your Decatur organization with Zultys business phone systems in North Texas. As your local authorized Zultys dealer, we provide expert sales, professional installation, and local support for businesses across Decatur."
           icon={Zap}
           iconLabel="Authorized Decatur Zultys Partner"
           buttonText="Get a Free Decatur Quote"

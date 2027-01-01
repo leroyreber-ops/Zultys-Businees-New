@@ -515,7 +515,7 @@ export function CloudServices() {
             </h2>
             <div className="prose prose-xl mx-auto max-w-4xl text-gray-600 prose-strong:text-charcoal">
               <p className="leading-relaxed mb-10">
-                Choosing a cloud provider is a big decision that impacts every aspect of your business operations. When you choose DFW Business Communications for your <strong>Zultys Cloud services</strong>, you are choosing a local partner with over 15 years of experience serving the Dallas-Fort Worth area.
+                Choosing a cloud provider is a big decision that impacts every aspect of your business operations. When you choose DFW Business Communications for your <strong>Zultys Cloud services</strong>, you are choosing a local partner with deep experience serving the Dallas-Fort Worth area.
               </p>
             </div>
             <div className="grid md:grid-cols-3 gap-8 mt-20">

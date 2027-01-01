@@ -138,7 +138,7 @@ export function Prosper() {
       <main className="flex-1">
         <Hero
           title={<>Prosper Zultys <br /><span className="text-zultys-green">Business Phone Systems.</span></>}
-          subtitle="Empower your Prosper organization with the most reliable Zultys business phone systems in North Texas. As your local authorized Zultys dealer, we provide expert sales, professional installation, and 24/7 support for businesses across Prosper."
+          subtitle="Empower your Prosper organization with Zultys business phone systems in North Texas. As your local authorized Zultys dealer, we provide expert sales, professional installation, and local support for businesses across Prosper."
           icon={Zap}
           iconLabel="Authorized Prosper Zultys Partner"
           buttonText="Get a Free Prosper Quote"

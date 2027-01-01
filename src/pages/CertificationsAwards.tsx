@@ -21,6 +21,7 @@ import {
 } from 'lucide-react';
 import { ImageWithFallback } from '../components/figma/ImageWithFallback';
 import { HERO_BACKGROUND, ZULTYS_LOGO } from '../constants/images';
+import { HERO_IMAGES } from '../constants/heroImages';
 
 export function CertificationsAwards() {
   const { openQuote } = useQuote();
@@ -65,11 +66,11 @@ export function CertificationsAwards() {
       
       <main className="flex-1">
         {/* Hero Section */}
-        <section className="relative pt-24 pb-32 overflow-hidden bg-slate-950">
-          <div className="absolute inset-0 opacity-20">
-            <img src={HERO_BACKGROUND} alt="Authorized Zultys Phone Systems and Cloud VoIP Installation in Certifications Awards, Texas" className="w-full h-full object-cover" />
+        <section className="relative pt-0 pb-32 overflow-hidden bg-slate-950">
+          <div className="relative w-full h-52 sm:h-64 lg:h-80">
+            <img src={HERO_IMAGES.consulting.src} alt="Authorized Zultys Phone Systems and Cloud VoIP Installation in Certifications Awards, Texas" className="w-full h-full object-cover" />
           </div>
-          <div className="relative mx-auto max-w-7xl px-6 lg:px-8 z-10 text-center">
+          <div className="relative mx-auto max-w-7xl px-6 lg:px-8 z-10 text-center pt-12">
             <div className="inline-flex items-center gap-2 bg-zultys-green/20 backdrop-blur-md px-4 py-2 rounded-full mb-8 border border-zultys-green/30">
               <Trophy className="h-5 w-5 text-zultys-green" />
               <span className="text-sm font-bold text-white uppercase tracking-widest">Excellence in Service</span>
@@ -150,7 +151,7 @@ export function CertificationsAwards() {
                   <ul className="space-y-4 mt-8">
                     {[
                       'Direct access to Zultys tier-3 engineering support',
-                      'Guaranteed genuine Zultys hardware and software',
+                      'Genuine Zultys hardware and software',
                       'Expert installation that follows factory best practices',
                       'Ongoing system optimization and security updates',
                       'Peace of mind knowing your system is in expert hands'
@@ -168,7 +169,7 @@ export function CertificationsAwards() {
                 <div className="relative rounded-[2rem] overflow-hidden shadow-2xl border border-slate-200 bg-white p-12 flex flex-col items-center justify-center text-center">
                   <Medal className="h-24 w-24 text-zultys-green mb-8" />
                   <h3 className="text-3xl font-black text-slate-900 mb-4">Authorized Zultys Partner</h3>
-                  <p className="text-slate-500 font-bold uppercase tracking-widest">Serving Dallas-Fort Worth Since 2004</p>
+                  <p className="text-slate-500 font-bold uppercase tracking-widest">Serving Dallas-Fort Worth Businesses</p>
                 </div>
               </div>
             </div>

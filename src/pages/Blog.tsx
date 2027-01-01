@@ -18,7 +18,7 @@ const posts = [
     date: "April 10, 2026",
     author: "Leroy Reber",
     category: "Industry Insights",
-    image: "https://picsum.photos/seed/business/800/600",
+    image: "https://images.unsplash.com/photo-1556740738-b6a63e27c4df?auto=format&fit=crop&w=1920&q=80",
     slug: "why-zultys-is-the-best-choice-for-dfw-small-businesses"
   },
   {
@@ -28,7 +28,7 @@ const posts = [
     date: "March 28, 2026",
     author: "Leroy Reber",
     category: "Technical Guide",
-    image: "https://picsum.photos/seed/tech/800/600",
+    image: "https://images.pexels.com/photos/1148820/pexels-photo-1148820.jpeg?auto=compress&cs=tinysrgb&w=1920",
     slug: "on-premise-vs-cloud-which-zultys-deployment-is-right-for-you"
   },
   {
@@ -38,7 +38,7 @@ const posts = [
     date: "March 15, 2026",
     author: "Leroy Reber",
     category: "Best Practices",
-    image: "https://picsum.photos/seed/network/800/600",
+    image: "https://images.pexels.com/photos/4682187/pexels-photo-4682187.jpeg?auto=compress&cs=tinysrgb&w=1920",
     slug: "how-to-optimize-your-office-network-for-voip-performance"
   }
 ];

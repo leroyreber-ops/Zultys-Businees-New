@@ -416,7 +416,7 @@ export function generateEliteRawMetadata(path: string): { title: string; descrip
 
     return {
       title: `Zultys vs ${competitor} | DFW Business Phone System Comparison`,
-      description: `Comparing Zultys vs ${competitor} for Dallas-Fort Worth offices. Discover why Zultys provides superior voice quality, lower TCO, local professional setup, and custom hybrid features that national competitors lack.`,
+      description: `Comparing Zultys vs ${competitor} for Dallas-Fort Worth offices. Compare deployment options, local professional setup and support, and hybrid configurations for Dallas-Fort Worth offices.`,
       keywords: `Zultys vs ${competitor}, DFW business phone comparison, Zultys advantages, cloud VoIP comparison Dallas, ${competitor} alternatives Texas`
     };
   }
@@ -500,7 +500,7 @@ export function generateEliteRawMetadata(path: string): { title: string; descrip
   if (normalized === '/about') {
     return {
       title: 'About DFW Business Communications | Certified Zultys Partner',
-      description: 'We are Dallas-Fort Worth’s leading authorized Zultys partner. Our certified on-site engineers, system architects, and support personnel design, install, and service business VoIP networks across DFW.',
+      description: 'We are an authorized Zultys partner serving Dallas-Fort Worth. Our certified on-site engineers, system architects, and support personnel design, install, and service business VoIP networks across DFW.',
       keywords: 'Zultys partner Dallas, VoIP provider Fort Worth, DFW Business Communications, certified Zultys technicians Texas'
     };
   }
@@ -792,15 +792,51 @@ const PAGE_TITLE_OVERRIDES: Record<string, string> = {
   '/zultys-vs-dfw-local-telecoms': 'Zultys vs DFW Local Telecom Providers | Comparison'
 };
 
+
+/**
+ * Sweep (2027-01-01): unique meta descriptions for the 25 URLs that shared
+ * 9 duplicate descriptions. Each is page-specific and uses only documented
+ * facts (services, local design/installation/training/support, porting,
+ * 817-231-2962). Titles unchanged.
+ */
+const PAGE_DESCRIPTION_OVERRIDES: Record<string, string> = {
+  '/bedford-zultys-solutions': 'Zultys business phone systems for Bedford, TX offices — cloud, hybrid, and on-premise VoIP with local design, installation, number porting, training, and support from DFW Business Communications.',
+  '/frisco-voip-solutions': 'Zultys VoIP and cloud phone systems for Frisco, TX businesses, with local system design, professional installation, number porting, staff training, and ongoing support. Call 817-231-2962.',
+  '/lewisville-voip-solutions': 'Zultys phone systems and hosted VoIP for Lewisville, TX offices — design, installation, porting, and training handled locally by DFW Business Communications.',
+  '/remote-work-solutions': 'Zultys remote and hybrid work phone solutions for DFW teams: ZAC desktop and MXmobile apps keep office extensions, video, and chat working from anywhere, with local setup and support.',
+  '/solutions': 'Zultys unified communications solutions for Dallas-Fort Worth businesses — cloud, hybrid, and on-premise phone systems, contact center, Microsoft Teams calling, and CRM integration with local support.',
+  '/watauga-voip-solutions': 'Zultys VoIP phone systems for Watauga, TX businesses, installed and supported locally — cloud or on-premise options, number porting, and hands-on staff training.',
+  '/blog': 'VoIP and business phone system articles from DFW Business Communications — Zultys cloud vs on-premise guidance, network optimization tips, and DFW small-business phone advice.',
+  '/blog/how-to-optimize-your-office-network-for-voip-performance': 'How to optimize your office network for VoIP performance: bandwidth, QoS, switching, and cabling steps that keep Zultys calls clear, from DFW Business Communications.',
+  '/blog/on-premise-vs-cloud-which-zultys-deployment-is-right-for-you': 'On-premise vs cloud Zultys deployment compared for DFW offices — control, cost structure, survivability, and growth factors, plus when a hybrid design fits best.',
+  '/zultys-vs-competitors': 'Compare Zultys with national VoIP competitors for Dallas-Fort Worth offices: deployment options, local installation and support, and total cost factors explained by DFW Business Communications.',
+  '/zultys-vs-dfw-local-telecoms': 'Zultys vs DFW local telecom providers — how a national platform with a local Fort Worth dealer compares on features, installation, training, and ongoing support.',
+  '/blog/why-zultys-is-the-best-choice-for-dfw-small-businesses': 'Why DFW small businesses choose Zultys phone systems: one platform for voice, mobile, and video, with local Fort Worth design, installation, and support.',
+  '/fort-worth-zultys-phone-system-small-business': 'Zultys phone systems sized for Fort Worth small businesses — right-sized lines and phones, local installation, number porting, and training from DFW Business Communications.',
+  '/fort-worth-zultys-small-business': 'Small-business Zultys VoIP in Fort Worth, TX: cloud and on-premise options that grow with your team, installed and supported by local engineers. Call 817-231-2962.',
+  '/case-studies/healthcare-zultys-migration-dallas': 'Case study: a Dallas healthcare provider migrated to Zultys VoIP — the deployment approach, HIPAA-focused configuration, and local support model from DFW Business Communications.',
+  '/fort-worth-zultys-healthcare': 'Zultys VoIP for Fort Worth healthcare providers and medical clinics — HIPAA-focused phone systems with local design, installation, training, and support.',
+  '/fort-worth-zultys-business-phone-systems': 'Business phone systems in Fort Worth, TX from DFW Business Communications — Zultys cloud, hybrid, and on-premise VoIP with on-site setup, number porting, and 24/7 emergency support for existing clients.',
+  '/fort-worth-zultys-systems': 'Fort Worth Zultys systems explained: MX on-premise appliances, cloud hosting, and hybrid designs compared, with local installation and support from DFW Business Communications.',
+  '/fort-worth-zultys-voip-phone-system': 'Zultys VoIP phone systems in Fort Worth, TX — HD voice desk phones, ZAC and mobile apps, and local design, installation, and support. Call 817-231-2962 for an itemized quote.',
+  '/fort-worth-zultys-education': 'Zultys phone systems for Fort Worth schools and education campuses — campus-wide calling, safety-focused configuration, and local installation, training, and support.',
+  '/zultys-for-education': 'Zultys VoIP solutions for schools, K-12 districts, and higher education in Dallas-Fort Worth, with local system design, installation, and support from DFW Business Communications.',
+  '/fort-worth-zultys-real-estate': 'Zultys VoIP for Fort Worth real estate agencies and brokerages — mobile apps that keep agents reachable on their office number, with local setup and support.',
+  '/zultys-for-real-estate': 'Zultys phone systems for Dallas-Fort Worth real estate teams: desk phones, mobile and desktop apps, and multi-office options, installed and supported locally.',
+  '/fort-worth-zultys-support': 'Zultys support and maintenance in Fort Worth, TX — local technicians, system changes, training, and 24/7 emergency support for existing clients. Call 817-231-2962.',
+  '/zultys-support': 'Zultys support for Dallas-Fort Worth businesses from DFW Business Communications — local design, installation, training, and maintenance help. Call 817-231-2962.'
+};
+
 export function generateEliteMetadata(path: string): { title: string; description: string; keywords: string } {
   const metadata = generateEliteRawMetadata(path);
   const normalized = path.toLowerCase().endsWith('/') && path.length > 1
     ? path.toLowerCase().slice(0, -1)
     : path.toLowerCase();
   const titleOverride = PAGE_TITLE_OVERRIDES[normalized];
+  const descriptionOverride = PAGE_DESCRIPTION_OVERRIDES[normalized];
   return {
     title: titleOverride || enhanceTitleWithFocusKeywords(metadata.title, path),
-    description: metadata.description,
+    description: descriptionOverride || metadata.description,
     keywords: metadata.keywords
   };
 }

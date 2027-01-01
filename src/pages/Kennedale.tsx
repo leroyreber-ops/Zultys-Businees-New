@@ -138,7 +138,7 @@ export function Kennedale() {
       <main className="flex-1">
         <Hero
           title={<>Kennedale Zultys <br /><span className="text-zultys-green">Business Phone Systems.</span></>}
-          subtitle="Empower your Kennedale organization with the most reliable Zultys business phone systems in North Texas. As your local authorized Zultys dealer, we provide expert sales, professional installation, and 24/7 support for businesses across Kennedale."
+          subtitle="Empower your Kennedale organization with Zultys business phone systems in North Texas. As your local authorized Zultys dealer, we provide expert sales, professional installation, and local support for businesses across Kennedale."
           icon={Zap}
           iconLabel="Authorized Kennedale Zultys Partner"
           buttonText="Get a Free Kennedale Quote"

@@ -506,7 +506,7 @@ export function MXSE() {
             <h2 className="text-4xl font-bold mb-8 text-white">Your Local Zultys MX-SE Partner in Fort Worth</h2>
             <div className="prose prose-xl prose-invert mx-auto max-w-4xl text-white">
               <p className="text-white">
-                When you choose DFW Business Communications for your <strong>Zultys MX-SE business communications solution</strong>, you aren't just buying a box; you're gaining a partner dedicated to your success. We've been serving the Dallas-Fort Worth area for over 20 years, and we pride ourselves on providing the highest level of local, personal service.
+                When you choose DFW Business Communications for your <strong>Zultys MX-SE business communications solution</strong>, you aren't just buying a box; you're gaining a partner dedicated to your success. We serve the Dallas-Fort Worth area, and we pride ourselves on providing the highest level of local, personal service.
               </p>
               <p className="text-white">
                 From the initial site survey and system design to the final user training and ongoing support, we are with you every step of the way. We know that every DFW business is unique, and we take the time to understand your specific needs and goals.

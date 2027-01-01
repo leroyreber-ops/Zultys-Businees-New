@@ -138,7 +138,7 @@ export function Cleburne() {
       <main className="flex-1">
         <Hero
           title={<>Cleburne Zultys <br /><span className="text-zultys-green">Business Phone Systems.</span></>}
-          subtitle="Empower your Cleburne organization with the most reliable Zultys business phone systems in North Texas. As your local authorized Zultys dealer, we provide expert sales, professional installation, and 24/7 support for businesses across Cleburne."
+          subtitle="Empower your Cleburne organization with Zultys business phone systems in North Texas. As your local authorized Zultys dealer, we provide expert sales, professional installation, and local support for businesses across Cleburne."
           icon={Zap}
           iconLabel="Authorized Cleburne Zultys Partner"
           buttonText="Get a Free Cleburne Quote"

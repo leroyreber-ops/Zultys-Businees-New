@@ -25,6 +25,7 @@ import {
   OFFICE_COMMUNICATION,
   SUPPORT_TEAM,
 } from '../constants/images';
+import { HERO_IMAGES } from '../constants/heroImages';
 
 export function Installation() {
   const { openQuote } = useQuote();
@@ -90,16 +91,16 @@ export function Installation() {
       
       <main className="flex-1">
         {/* Hero Section */}
-        <section className="relative bg-slate-900 text-white py-24 lg:py-32 overflow-hidden">
-          <div className="absolute inset-0 z-0">
+        <section className="relative bg-slate-900 text-white pt-0 pb-24 lg:pt-0 lg:pb-32 overflow-hidden">
+          <div className="relative w-full h-52 sm:h-64 lg:h-80">
             <ImageWithFallback
-              src={ZULTYS_FORT_WORTH_BG}
+              src={HERO_IMAGES.patchPanel.src}
               alt="Zultys Installation Fort Worth"
-              className="w-full h-full object-cover opacity-30"
+              className="w-full h-full object-cover"
             />
           </div>
           
-          <div className="relative mx-auto max-w-7xl px-6 lg:px-8 z-10">
+          <div className="relative mx-auto max-w-7xl px-6 lg:px-8 z-10 pt-12">
             <div className="max-w-3xl">
               <div className="inline-flex items-center gap-2 bg-blue-600/20 backdrop-blur-sm px-4 py-2 rounded-full mb-6 border border-blue-500/30">
                 <Wrench className="h-5 w-5 text-blue-400" />
@@ -528,7 +529,7 @@ export function Installation() {
             <h2 className="text-4xl font-bold text-gray-900 mb-8">Why Choose DFW Business Communications for Your Zultys Installation?</h2>
             <div className="prose prose-xl mx-auto max-w-4xl text-gray-600">
               <p>
-                With over 20 years of experience serving the Dallas-Fort Worth area, we have built a reputation for excellence in <strong>business phone system installation</strong>. We are a locally owned and operated company, and we take pride in providing a level of personal service and technical expertise that national providers simply can't match.
+                With long experience serving the Dallas-Fort Worth area, we have built a reputation for excellence in <strong>business phone system installation</strong>. We are a locally owned and operated company, and we take pride in providing a level of personal service and technical expertise that national providers simply can't match.
               </p>
               <p>
                 When you partner with us, you're not just getting a new phone system; you're getting a dedicated team of professionals committed to ensuring your communications are a strategic asset for your business. We handle every detail of your <strong>Zultys installation in Fort Worth</strong> with care and precision, ensuring a seamless and successful experience from start to finish.

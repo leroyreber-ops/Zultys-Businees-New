@@ -138,7 +138,7 @@ export function EdgecliffVillage() {
       <main className="flex-1">
         <Hero
           title={<>Edgecliff Village Zultys <br /><span className="text-zultys-green">Business Phone Systems.</span></>}
-          subtitle="Empower your Edgecliff Village organization with the most reliable Zultys business phone systems in North Texas. As your local authorized Zultys dealer, we provide expert sales, professional installation, and 24/7 support for businesses across Edgecliff Village."
+          subtitle="Empower your Edgecliff Village organization with Zultys business phone systems in North Texas. As your local authorized Zultys dealer, we provide expert sales, professional installation, and local support for businesses across Edgecliff Village."
           icon={Zap}
           iconLabel="Authorized Edgecliff Village Zultys Partner"
           buttonText="Get a Free Edgecliff Village Quote"

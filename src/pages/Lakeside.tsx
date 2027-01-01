@@ -138,7 +138,7 @@ export function Lakeside() {
       <main className="flex-1">
         <Hero
           title={<>Lakeside Zultys <br /><span className="text-zultys-green">Business Phone Systems.</span></>}
-          subtitle="Empower your Lakeside organization with the most reliable Zultys business phone systems in North Texas. As your local authorized Zultys dealer, we provide expert sales, professional installation, and 24/7 support for businesses across Lakeside."
+          subtitle="Empower your Lakeside organization with Zultys business phone systems in North Texas. As your local authorized Zultys dealer, we provide expert sales, professional installation, and local support for businesses across Lakeside."
           icon={Zap}
           iconLabel="Authorized Lakeside Zultys Partner"
           buttonText="Get a Free Lakeside Quote"

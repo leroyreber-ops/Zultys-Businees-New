@@ -11,6 +11,7 @@ import { CompetitorComparison } from '../components/CompetitorComparison';
 import { CheckCircle, ArrowRight, Shield, Zap, Users, BarChart3, MessageSquare, Phone, RefreshCw } from 'lucide-react';
 import { ImageWithFallback } from '../components/figma/ImageWithFallback';
 import { HERO_BACKGROUND, ZULTYS_MX_MOBILE_ZAC } from '../constants/images';
+import { HERO_IMAGES } from '../constants/heroImages';
 
 export function ZultysVsAvaya() {
   const { openQuote } = useQuote();
@@ -75,11 +76,11 @@ export function ZultysVsAvaya() {
       
       <main className="flex-1">
         {/* Hero Section */}
-        <section className="relative pt-24 pb-32 overflow-hidden bg-slate-950">
-          <div className="absolute inset-0 opacity-20">
-            <img src={HERO_BACKGROUND} alt="Zultys vs Avaya comparison - Best business VoIP phone systems for DFW enterprise companies" className="w-full h-full object-cover" />
+        <section className="relative pt-0 pb-32 overflow-hidden bg-slate-950">
+          <div className="relative w-full h-52 sm:h-64 lg:h-80">
+            <img src={HERO_IMAGES.supportFloor.src} alt="Zultys vs Avaya comparison - Best business VoIP phone systems for DFW enterprise companies" className="w-full h-full object-cover" />
           </div>
-          <div className="relative mx-auto max-w-7xl px-6 lg:px-8 z-10 text-center">
+          <div className="relative mx-auto max-w-7xl px-6 lg:px-8 z-10 text-center pt-12">
             <div className="inline-flex items-center gap-2 bg-red-600/20 backdrop-blur-md px-4 py-2 rounded-full mb-8 border border-red-500/30">
               <RefreshCw className="h-5 w-5 text-red-400" />
               <span className="text-sm font-bold text-white uppercase tracking-widest">Migration Strategy</span>

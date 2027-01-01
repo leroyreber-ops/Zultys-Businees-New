@@ -138,7 +138,7 @@ export function Arlington() {
       <main className="flex-1">
         <Hero
           title={<>Arlington Zultys <br /><span className="text-zultys-green">Business Phone Systems.</span></>}
-          subtitle="Empower your Arlington organization with the most reliable Zultys business phone systems in North Texas. As your local authorized Zultys dealer, we provide expert sales, professional installation, and 24/7 support for businesses across Arlington."
+          subtitle="Empower your Arlington organization with Zultys business phone systems in North Texas. As your local authorized Zultys dealer, we provide expert sales, professional installation, and local support for businesses across Arlington."
           icon={Zap}
           iconLabel="Authorized Arlington Zultys Partner"
           buttonText="Get a Free Arlington Quote"

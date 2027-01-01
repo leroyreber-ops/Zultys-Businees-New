@@ -138,7 +138,7 @@ export function Rowlett() {
       <main className="flex-1">
         <Hero
           title={<>Rowlett Zultys <br /><span className="text-zultys-green">Business Phone Systems.</span></>}
-          subtitle="Empower your Rowlett organization with the most reliable Zultys business phone systems in North Texas. As your local authorized Zultys dealer, we provide expert sales, professional installation, and 24/7 support for businesses across Rowlett."
+          subtitle="Empower your Rowlett organization with Zultys business phone systems in North Texas. As your local authorized Zultys dealer, we provide expert sales, professional installation, and local support for businesses across Rowlett."
           icon={Zap}
           iconLabel="Authorized Rowlett Zultys Partner"
           buttonText="Get a Free Rowlett Quote"

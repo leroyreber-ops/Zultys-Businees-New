@@ -25,6 +25,7 @@ import {
   ZULTYS_MX250,
   OFFICE_COMMUNICATION,
 } from '../constants/images';
+import { HERO_IMAGES } from '../constants/heroImages';
 
 export function OnPremise() {
   const { openQuote } = useQuote();
@@ -65,16 +66,16 @@ export function OnPremise() {
       
       <main className="flex-1">
         {/* Hero Section */}
-        <section className="relative bg-slate-900 text-white py-24 lg:py-32 overflow-hidden">
-          <div className="absolute inset-0 z-0">
+        <section className="relative bg-slate-900 text-white pt-0 pb-24 lg:pt-0 lg:pb-32 overflow-hidden">
+          <div className="relative w-full h-52 sm:h-64 lg:h-80">
             <ImageWithFallback
-              src={ZULTYS_FORT_WORTH_BG}
+              src={HERO_IMAGES.serverRack.src}
               alt="Zultys On-Premise Solutions Fort Worth"
-              className="w-full h-full object-cover opacity-30"
+              className="w-full h-full object-cover"
             />
           </div>
           
-          <div className="relative mx-auto max-w-7xl px-6 lg:px-8 z-10">
+          <div className="relative mx-auto max-w-7xl px-6 lg:px-8 z-10 pt-12">
             <div className="max-w-3xl">
               <div className="inline-flex items-center gap-2 bg-blue-600/20 backdrop-blur-sm px-4 py-2 rounded-full mb-6 border border-blue-500/30">
                 <Server className="h-5 w-5 text-blue-400" />
@@ -154,7 +155,7 @@ export function OnPremise() {
                     Zultys on-premise solutions are built around our high-performance MX series appliances, which provide a robust and all-in-one platform for your entire organization. These systems are designed to handle high call volumes, complex routing, and deep integration with your existing IT assets. Whether you are a single-site business in Fort Worth or a multi-location enterprise in Dallas, Zultys on-premise delivers the enterprise-grade tools you need to thrive.
                   </p>
                   <p>
-                    At DFW Business Communications, we have over 20 years of experience designing, implementing, and supporting on-premise communication solutions for businesses across North Texas. We understand the unique needs of organizations that prefer to own and manage their own technology assets, and we are dedicated to providing <strong>on-site VoIP solutions in DFW</strong> that are both powerful and manageable.
+                    At DFW Business Communications, we have extensive experience designing, implementing, and supporting on-premise communication solutions for businesses across North Texas. We understand the unique needs of organizations that prefer to own and manage their own technology assets, and we are dedicated to providing <strong>on-site VoIP solutions in DFW</strong> that are both powerful and manageable.
                   </p>
                 </div>
               </div>
@@ -533,7 +534,7 @@ export function OnPremise() {
             <h2 className="text-4xl font-bold mb-8">Your Local Zultys On-Premise Partner in Fort Worth</h2>
             <div className="prose prose-xl prose-invert mx-auto max-w-4xl text-white">
               <p>
-                When you choose DFW Business Communications for your <strong>Zultys on-premise solution</strong>, you are choosing a partner with a deep understanding of the North Texas business community. We've been serving the Dallas-Fort Worth area for over 20 years, and we pride ourselves on providing the highest level of local, personal service.
+                When you choose DFW Business Communications for your <strong>Zultys on-premise solution</strong>, you are choosing a partner with a deep understanding of the North Texas business community. We serve the Dallas-Fort Worth area, and we pride ourselves on providing the highest level of local, personal service.
               </p>
               <p>
                 From the initial system design and implementation to the final staff training and ongoing support, we are with you every step of the way. We know that for many organizations, local control and security are paramount, and we are dedicated to ensuring that your on-site communication system supports your mission of providing exceptional value to your organization.

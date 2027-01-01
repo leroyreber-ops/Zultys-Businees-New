@@ -112,7 +112,7 @@ export function About() {
                   Our Legacy
                 </div>
                 <h2 className="text-4xl md:text-5xl font-black text-charcoal mb-8 leading-tight">
-                  Over 15 Years of <br />
+                  Local Telecom Expertise — <br />
                   <span className="text-zultys-green">Communication Excellence.</span>
                 </h2>
                 <div className="prose prose-lg text-gray-600 prose-headings:text-charcoal prose-headings:font-black prose-strong:text-charcoal max-w-none">
@@ -250,6 +250,7 @@ export function About() {
                     <div>
                       <h4 className="font-black text-charcoal text-2xl mb-2">Address</h4>
                       <p className="text-gray-600 text-xl leading-relaxed">2203 8th Ave.<br />Fort Worth, TX 76110</p>
+                      <p className="text-gray-600 text-base leading-relaxed mt-3">Our Fort Worth location shares the 2203 8th Ave showroom with our sister business, <a href="https://fortworthsecuritycameras.com" target="_blank" rel="noopener noreferrer" className="text-zultys-green font-semibold underline">Fort Worth Security Cameras</a>, so phone and camera projects can be planned in one visit.</p>
                     </div>
                   </div>
                   <div className="flex items-start gap-8 group">

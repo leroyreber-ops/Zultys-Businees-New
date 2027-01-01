@@ -133,7 +133,7 @@ export function RedOak() {
       <main className="flex-1">
         <Hero
           title={<>Red Oak Zultys <br /><span className="text-zultys-green">Business Phone Systems.</span></>}
-          subtitle="Empower your Red Oak organization with the most reliable Zultys business phone systems in North Texas. As your local authorized Zultys dealer, we provide expert sales, professional installation, and 24/7 support for businesses across Red Oak."
+          subtitle="Empower your Red Oak organization with Zultys business phone systems in North Texas. As your local authorized Zultys dealer, we provide expert sales, professional installation, and local support for businesses across Red Oak."
           icon={Zap}
           iconLabel="Authorized Red Oak Zultys Partner"
           buttonText="Get a Free Red Oak Quote"

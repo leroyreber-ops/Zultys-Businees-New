@@ -50,6 +50,7 @@ import {
   ZULTYS_Z22G,
   ZULTYS_Z23G,
 } from '../constants/images';
+import { HERO_IMAGES } from '../constants/heroImages';
 
 export function Products() {
   const { openQuote } = useQuote();
@@ -274,17 +275,17 @@ export function Products() {
       
       <main className="flex-1">
         {/* Hero Section - SaaS Style */}
-        <section className="relative bg-white pt-24 pb-32 overflow-hidden">
-          {/* Background Pattern */}
-          <div className="absolute inset-0 z-0 opacity-[0.03] pointer-events-none">
+        <section className="relative bg-white pt-0 pb-32 overflow-hidden">
+          {/* Full-strength photo banner — no pattern wash over the image. */}
+          <div className="w-full h-56 sm:h-72 lg:h-80">
             <img
-              src={HERO_BACKGROUND}
-              alt="Background Pattern"
+              src={HERO_IMAGES.deskPhone.src}
+              alt="Zultys IP desk phone being dialed on an office desk"
               className="w-full h-full object-cover"
             />
           </div>
-          
-          <div className="relative mx-auto max-w-7xl px-6 lg:px-8 z-10">
+
+          <div className="relative mx-auto max-w-7xl px-6 lg:px-8 z-10 pt-16">
             <div className="text-center max-w-4xl mx-auto">
               <div className="inline-flex items-center gap-2 bg-zultys-green/10 px-4 py-2 rounded-full mb-8 border border-zultys-green/20">
                 <Layers className="h-5 w-5 text-zultys-green" />

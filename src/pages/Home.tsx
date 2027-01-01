@@ -27,6 +27,7 @@ import {
   ZULTYS_MX_MOBILE,
   ZULTYS_FORT_WORTH_BG,
 } from '../constants/images';
+import { HERO_IMAGES } from '../constants/heroImages';
 import {
   Phone,
   Cloud,
@@ -92,23 +93,18 @@ export function Home() {
       
       <main className="flex-1">
         {/* Hero Section - Compact & Unified Layout */}
-        <section className="relative bg-slate-950 overflow-hidden pt-24 pb-16 lg:pt-32 lg:pb-20">
-          {/* Background Image with vivid, colorful professional gradients & grid */}
-          <div className="absolute inset-0 z-0 overflow-hidden">
+        <section className="relative bg-slate-950 overflow-hidden pt-0 pb-16 lg:pb-20">
+          {/* Full-strength Fort Worth skyline banner — no overlay or wash.
+              Headline text sits on the solid band below the photo. */}
+          <div className="w-full h-56 sm:h-72 lg:h-96">
             <ImageWithFallback
-              src={ZULTYS_FORT_WORTH_BG}
-              alt="Dallas Fort Worth Skyline"
-              className="w-full h-full object-cover opacity-65"
+              src={HERO_IMAGES.fwSkyline.src}
+              alt="Downtown Fort Worth skyline across the Trinity River"
+              className="w-full h-full object-cover"
             />
-            {/* Soft, professional gradient overlay using Zultys Green & Gold brand tones */}
-            <div className="absolute inset-0 bg-gradient-to-br from-slate-950 via-slate-900/90 to-emerald-950/40"></div>
-            <div className="absolute inset-0 bg-[radial-gradient(circle_at_bottom_left,rgba(0,168,45,0.15),transparent_50%)]"></div>
-            <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(212,160,23,0.12),transparent_50%)]"></div>
-            {/* Tech dot grid pattern */}
-            <div className="absolute inset-0 bg-[linear-gradient(to_right,#ffffff05_1px,transparent_1px),linear-gradient(to_bottom,#ffffff05_1px,transparent_1px)] bg-[size:32px_32px]"></div>
           </div>
 
-          <div className="relative mx-auto max-w-7xl px-6 lg:px-8 z-10 w-full">
+          <div className="relative mx-auto max-w-7xl px-6 lg:px-8 z-10 w-full pt-12 lg:pt-16">
             {/* Main Row: Left content column and Right interactive artwork column */}
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
               <div className="lg:col-span-7">

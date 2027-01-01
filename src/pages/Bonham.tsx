@@ -138,7 +138,7 @@ export function Bonham() {
       <main className="flex-1">
         <Hero
           title={<>Bonham Zultys <br /><span className="text-zultys-green">Business Phone Systems.</span></>}
-          subtitle="Empower your Bonham organization with the most reliable Zultys business phone systems in North Texas. As your local authorized Zultys dealer, we provide expert sales, professional installation, and 24/7 support for businesses across Bonham."
+          subtitle="Empower your Bonham organization with Zultys business phone systems in North Texas. As your local authorized Zultys dealer, we provide expert sales, professional installation, and local support for businesses across Bonham."
           icon={Zap}
           iconLabel="Authorized Bonham Zultys Partner"
           buttonText="Get a Free Bonham Quote"

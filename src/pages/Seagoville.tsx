@@ -138,7 +138,7 @@ export function Seagoville() {
       <main className="flex-1">
         <Hero
           title={<>Seagoville Zultys <br /><span className="text-zultys-green">Business Phone Systems.</span></>}
-          subtitle="Empower your Seagoville organization with the most reliable Zultys business phone systems in North Texas. As your local authorized Zultys dealer, we provide expert sales, professional installation, and 24/7 support for businesses across Seagoville."
+          subtitle="Empower your Seagoville organization with Zultys business phone systems in North Texas. As your local authorized Zultys dealer, we provide expert sales, professional installation, and local support for businesses across Seagoville."
           icon={Zap}
           iconLabel="Authorized Seagoville Zultys Partner"
           buttonText="Get a Free Seagoville Quote"

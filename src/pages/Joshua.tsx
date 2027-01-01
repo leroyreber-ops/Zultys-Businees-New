@@ -138,7 +138,7 @@ export function Joshua() {
       <main className="flex-1">
         <Hero
           title={<>Joshua Zultys <br /><span className="text-zultys-green">Business Phone Systems.</span></>}
-          subtitle="Empower your Joshua organization with the most reliable Zultys business phone systems in North Texas. As your local authorized Zultys dealer, we provide expert sales, professional installation, and 24/7 support for businesses across Joshua."
+          subtitle="Empower your Joshua organization with Zultys business phone systems in North Texas. As your local authorized Zultys dealer, we provide expert sales, professional installation, and local support for businesses across Joshua."
           icon={Zap}
           iconLabel="Authorized Joshua Zultys Partner"
           buttonText="Get a Free Joshua Quote"

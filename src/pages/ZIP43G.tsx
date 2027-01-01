@@ -249,7 +249,7 @@ export function ZIP43G() {
               <div className="grid md:grid-cols-2 gap-8">
                 <div className="bg-white p-8 rounded-2xl shadow-sm border border-slate-100">
                   <h4 className="text-xl font-bold text-blue-600 mb-4">Local DFW Expertise</h4>
-                  <p className="text-gray-600">We are based in Fort Worth and have served the DFW area for over 20 years. We understand the local business environment and provide personalized service that national vendors can't match.</p>
+                  <p className="text-gray-600">We are based in Fort Worth and serve the DFW area. We understand the local business environment and provide personalized service that national vendors can't match.</p>
                 </div>
                 <div className="bg-white p-8 rounded-2xl shadow-sm border border-slate-100">
                   <h4 className="text-xl font-bold text-blue-600 mb-4">Certified Zultys Support</h4>

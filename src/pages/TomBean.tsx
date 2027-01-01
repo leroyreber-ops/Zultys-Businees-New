@@ -138,7 +138,7 @@ export function TomBean() {
       <main className="flex-1">
         <Hero
           title={<>Tom Bean Zultys <br /><span className="text-zultys-green">Business Phone Systems.</span></>}
-          subtitle="Empower your Tom Bean organization with the most reliable Zultys business phone systems in North Texas. As your local authorized Zultys dealer, we provide expert sales, professional installation, and 24/7 support for businesses across Tom Bean."
+          subtitle="Empower your Tom Bean organization with Zultys business phone systems in North Texas. As your local authorized Zultys dealer, we provide expert sales, professional installation, and local support for businesses across Tom Bean."
           icon={Zap}
           iconLabel="Authorized Tom Bean Zultys Partner"
           buttonText="Get a Free Tom Bean Quote"

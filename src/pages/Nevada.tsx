@@ -138,7 +138,7 @@ export function Nevada() {
       <main className="flex-1">
         <Hero
           title={<>Nevada Zultys <br /><span className="text-zultys-green">Business Phone Systems.</span></>}
-          subtitle="Empower your Nevada organization with the most reliable Zultys business phone systems in North Texas. As your local authorized Zultys dealer, we provide expert sales, professional installation, and 24/7 support for businesses across Nevada."
+          subtitle="Empower your Nevada organization with Zultys business phone systems in North Texas. As your local authorized Zultys dealer, we provide expert sales, professional installation, and local support for businesses across Nevada."
           icon={Zap}
           iconLabel="Authorized Nevada Zultys Partner"
           buttonText="Get a Free Nevada Quote"

@@ -24,6 +24,7 @@ import {
   ZULTYS_MX_MOBILE,
   PEOPLE_ON_CALLS,
 } from '../constants/images';
+import { HERO_IMAGES } from '../constants/heroImages';
 
 export function RealEstate() {
   const { openQuote } = useQuote();
@@ -64,16 +65,16 @@ export function RealEstate() {
       
       <main className="flex-1">
         {/* Hero Section */}
-        <section className="relative bg-slate-900 text-white py-24 lg:py-32 overflow-hidden">
-          <div className="absolute inset-0 z-0">
+        <section className="relative bg-slate-900 text-white pt-0 pb-24 lg:pt-0 lg:pb-32 overflow-hidden">
+          <div className="relative w-full h-52 sm:h-64 lg:h-80">
             <ImageWithFallback
-              src={ZULTYS_FORT_WORTH_BG}
+              src={HERO_IMAGES.realEstate.src}
               alt="Zultys Real Estate Solutions Fort Worth"
-              className="w-full h-full object-cover opacity-30"
+              className="w-full h-full object-cover"
             />
           </div>
           
-          <div className="relative mx-auto max-w-7xl px-6 lg:px-8 z-10">
+          <div className="relative mx-auto max-w-7xl px-6 lg:px-8 z-10 pt-12">
             <div className="max-w-3xl">
               <div className="inline-flex items-center gap-2 bg-blue-600/20 backdrop-blur-sm px-4 py-2 rounded-full mb-6 border border-blue-500/30">
                 <Home className="h-5 w-5 text-blue-400" />
@@ -153,7 +154,7 @@ export function RealEstate() {
                     From the initial property inquiry to the final closing, every interaction matters. A missed call or a delayed response can mean the difference between a successful deal and a lost opportunity in the North Texas market. Zultys provides a unified communications environment that ensures your agents are always reachable, your office is always professional, and your clients are always well-served. Whether you are a boutique agency in Fort Worth or a large, multi-location brokerage in Dallas, Zultys delivers the enterprise-grade tools you need to thrive in the DFW area.
                   </p>
                   <p>
-                    At DFW Business Communications, we have over 20 years of experience working with real estate professionals across North Texas. We understand the mobile nature of your work, the importance of lead management, and the need for a system that is both powerful and easy to use. We are dedicated to providing <strong>mobile VoIP solutions for realtors and property managers</strong> that allow you to focus on what you do best—closing deals and managing properties in the DFW metroplex.
+                    At DFW Business Communications, we have extensive experience working with real estate professionals across North Texas. We understand the mobile nature of your work, the importance of lead management, and the need for a system that is both powerful and easy to use. We are dedicated to providing <strong>mobile VoIP solutions for realtors and property managers</strong> that allow you to focus on what you do best—closing deals and managing properties in the DFW metroplex.
                   </p>
                   <p>
                     Our approach to real estate communications is tailored to the specific needs of the DFW market. We understand that agents are often in the field, showing properties in Arlington, meeting clients in Plano, or attending closings in downtown Fort Worth. Our solutions are designed to keep them connected to the office and their clients, no matter where their work takes them in North Texas.
@@ -556,7 +557,7 @@ export function RealEstate() {
             <h2 className="text-4xl font-bold mb-8">Your Local Zultys Real Estate Partner in Fort Worth and Dallas</h2>
             <div className="prose prose-xl prose-invert mx-auto max-w-4xl text-white">
               <p>
-                When you choose DFW Business Communications for your <strong>Zultys real estate solution</strong>, you are choosing a partner with a deep understanding of the North Texas business community. We've been serving the Dallas-Fort Worth area for over 20 years, and we pride ourselves on providing the highest level of local, personal service to our DFW real estate clients.
+                When you choose DFW Business Communications for your <strong>Zultys real estate solution</strong>, you are choosing a partner with a deep understanding of the North Texas business community. We serve the Dallas-Fort Worth area, and we pride ourselves on providing the highest level of local, personal service to our DFW real estate clients.
               </p>
               <p>
                 From the initial system design and agent training to the final software integration and ongoing support, we are with you every step of the way. We know that in real estate, every interaction matters, and we are dedicated to ensuring that your communication system supports your mission of providing exceptional value to your clients in the DFW metroplex.

@@ -311,7 +311,7 @@ export function Healthcare() {
               <div className="relative">
                 <div className="rounded-2xl overflow-hidden shadow-2xl bg-white p-4 border border-slate-200">
                   <ImageWithFallback
-                    src="https://picsum.photos/seed/healthcare/1200/800"
+                    src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1920&q=80"
                     alt="Telemedicine Video Consultation DFW"
                     className="w-full h-auto rounded-xl"
                   />
@@ -557,7 +557,7 @@ export function Healthcare() {
             <h2 className="text-4xl font-bold mb-8">Your Local Zultys Healthcare Partner in Fort Worth and Dallas</h2>
             <div className="prose prose-xl prose-invert mx-auto max-w-4xl text-white">
               <p>
-                When you choose DFW Business Communications for your <strong>Zultys healthcare solution</strong>, you are choosing a partner with a deep understanding of the North Texas medical community. We've been serving the Dallas-Fort Worth area for over 20 years, and we pride ourselves on providing the highest level of local, personal service to our DFW healthcare clients.
+                When you choose DFW Business Communications for your <strong>Zultys healthcare solution</strong>, you are choosing a partner with a deep understanding of the North Texas medical community. We serve the Dallas-Fort Worth area, and we pride ourselves on providing the highest level of local, personal service to our DFW healthcare clients.
               </p>
               <p>
                 From the initial system design and HIPAA-compliance review to the final staff training and ongoing support, we are with you every step of the way. We know that in healthcare, every detail matters, and we are dedicated to ensuring that your communication system supports your mission of providing excellent patient care in the DFW metroplex.

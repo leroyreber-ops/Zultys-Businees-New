@@ -138,7 +138,7 @@ export function Bridgeport() {
       <main className="flex-1">
         <Hero
           title={<>Bridgeport Zultys <br /><span className="text-zultys-green">Business Phone Systems.</span></>}
-          subtitle="Empower your Bridgeport organization with the most reliable Zultys business phone systems in North Texas. As your local authorized Zultys dealer, we provide expert sales, professional installation, and 24/7 support for businesses across Bridgeport."
+          subtitle="Empower your Bridgeport organization with Zultys business phone systems in North Texas. As your local authorized Zultys dealer, we provide expert sales, professional installation, and local support for businesses across Bridgeport."
           icon={Zap}
           iconLabel="Authorized Bridgeport Zultys Partner"
           buttonText="Get a Free Bridgeport Quote"

@@ -157,7 +157,7 @@ export function ProfessionalServices() {
                     The DFW area is home to a thriving professional services sector, with some of the most prestigious firms in the country calling North Texas home. These organizations require a communication solution that reflects their commitment to excellence and provides the flexibility to adapt to a rapidly changing business landscape. Zultys offers the perfect blend of advanced features, robust security, and ease of use, making it the ideal choice for DFW law and finance firms.
                   </p>
                   <p>
-                    At DFW Business Communications, we have over 20 years of experience working with professional service providers across North Texas. We understand the importance of confidentiality, the need for seamless integration with industry-specific software like Clio or Salesforce, and the critical requirement for 24/7 reliability. We are dedicated to providing <strong>secure VoIP solutions for attorneys and financial professionals in DFW</strong> that allow you to focus on delivering exceptional value to your clients while we handle your communication infrastructure.
+                    At DFW Business Communications, we have extensive experience working with professional service providers across North Texas. We understand the importance of confidentiality, the need for seamless integration with industry-specific software like Clio or Salesforce, and the critical requirement for 24/7 reliability. We are dedicated to providing <strong>secure VoIP solutions for attorneys and financial professionals in DFW</strong> that allow you to focus on delivering exceptional value to your clients while we handle your communication infrastructure.
                   </p>
                 </div>
               </div>
@@ -536,7 +536,7 @@ export function ProfessionalServices() {
             <h2 className="text-4xl font-bold mb-8">Your Local Zultys Professional Services Partner in Fort Worth and Dallas</h2>
             <div className="prose prose-xl prose-invert mx-auto max-w-4xl text-white">
               <p>
-                When you choose DFW Business Communications for your <strong>Zultys professional services solution</strong>, you are choosing a partner with a deep understanding of the North Texas business community and the specific needs of law and finance firms. We've been serving the Dallas-Fort Worth area for over 20 years, and we pride ourselves on providing the highest level of local, personal service to our DFW clients.
+                When you choose DFW Business Communications for your <strong>Zultys professional services solution</strong>, you are choosing a partner with a deep understanding of the North Texas business community and the specific needs of law and finance firms. We serve the Dallas-Fort Worth area, and we pride ourselves on providing the highest level of local, personal service to our DFW clients.
               </p>
               <p>
                 From the initial system design and software integration to the final staff training and ongoing support, we are with you every step of the way. We know that in professional services, every detail matters, and we are dedicated to ensuring that your communication system supports your mission of providing exceptional value and absolute confidentiality to your clients in the DFW metroplex.
