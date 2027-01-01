@@ -137,6 +137,130 @@ const ROUTE_H1_OVERRIDES: Record<string, string> = {
 };
 
 /**
+ * Content-depth batch (2027-01-01): Read more / Read less folding for the four
+ * long core pages (Leroy's standing rule, Dec 31, 2026 — all sites).
+ *
+ * Visual collapse ONLY: folded sections stay in the initial HTML byte-for-byte
+ * as served before this batch; nothing is removed from the DOM, truncated, or
+ * loaded on click, so Google/AI crawlers receive the complete text. The value
+ * is how many leading deep-content blocks (each starts with an <h2>) stay
+ * fully visible before the folded ones: hero, intro, key offer and CTAs are
+ * always outside the deep content and always visible; on /zultys-pricing the
+ * cost-factor block (block 2) also stays visible per the rule's
+ * meat-and-potatoes clause.
+ */
+const FOLD_TARGET_ROUTES: Record<string, number> = {
+  '/zultys-cloud-services': 1,
+  '/fort-worth-zultys-installation': 1,
+  '/zultys-pricing': 2,
+  '/fort-worth-zultys-support': 1,
+};
+
+/**
+ * Page-specific FAQs for the same four pages, rendered ahead of the shared
+ * generic FAQ set (which is unchanged). Every answer restates facts already
+ * published on that same page in the Dec 30 pass — no new claims, numbers,
+ * or promises were introduced.
+ */
+const PAGE_SPECIFIC_FAQS: Record<string, { q: string; a: string }[]> = {
+  '/zultys-cloud-services': [
+    {
+      q: 'What happens to our calls if our office internet goes down?',
+      a: 'A Zultys cloud system is designed with native survivability and automatic carrier failover. If local internet service is interrupted, calls automatically reroute to cellular endpoints, remote sites, or backup trunk lines, and staff stay reachable on the MXmobile app — which is why we check your bandwidth, router, switching, and voice prioritization (QoS) before any migration.',
+    },
+    {
+      q: 'Can our staff work from home on the same phone system?',
+      a: 'Yes. Your desk phones, the ZAC desktop application, and the MXmobile smartphone app all connect to the same cloud system over the internet, so an employee at a desk in Fort Worth, a second office, or a home office works from the same extension list, the same auto-attendant, and the same voicemail.',
+    },
+  ],
+  '/fort-worth-zultys-installation': [
+    {
+      q: 'Will our phones be down while you switch us to the new system?',
+      a: 'No. Your existing numbers are ported on a planned schedule coordinated with your current carrier, the cutover is scheduled around your business hours, and the new system is built and tested in parallel — your team is never left without working phones while we switch over.',
+    },
+    {
+      q: 'Is staff training included with installation?',
+      a: 'Yes. We train your staff on transferring, conferencing, voicemail, and the ZAC and MXmobile apps before we leave, and we stay available after go-live for the adjustments every office needs in the first weeks — a ring group changed, an auto-attendant greeting re-recorded, a new hire added.',
+    },
+  ],
+  '/zultys-pricing': [
+    {
+      q: 'Why is there no flat price listed for a Zultys phone system?',
+      a: 'Two businesses with the same headcount can need very different systems — one needs basic desk phones and a single auto-attendant, the other needs call recording, a contact center, and phones in three locations. Publishing a single price for both would mislead one of them, so this page explains exactly what a quote is built from instead.',
+    },
+    {
+      q: 'Is the quote itemized, and are one-time and monthly costs separated?',
+      a: 'Yes. Every quote lists your users and extensions, the deployment model, every phone and piece of hardware by model, licensing and features selected, installation and porting scope, training, and the support arrangement — each as its own line, with one-time and recurring amounts separated. If something is not included, the quote says so.',
+    },
+  ],
+  '/fort-worth-zultys-support': [
+    {
+      q: 'Can you support a Zultys system that another company installed?',
+      a: 'Yes. DFW Business Communications supports the Zultys systems we install — and Zultys systems installed by others — for businesses across Dallas-Fort Worth. If your system was installed by another provider and you are not getting answers, we can evaluate it, starting with a free VoIP site audit.',
+    },
+    {
+      q: 'How do we reach support outside office hours?',
+      a: 'Our office hours are Monday–Friday, 8 AM–5 PM, and existing clients have 24/7 emergency support for system-down problems. During office hours, call (817) 231-2962, email info@dallasfortworthzultys.com, or send the form on our contact page — telling us your system model, how many users are affected, and when the problem started helps us resolve most issues on the first contact.',
+    },
+  ],
+};
+
+/**
+ * Wraps each deep-content block after the first `visibleBlocks` blocks in a
+ * Read more / Read less fold: the block's <h2> title stays visible in a
+ * header row next to the toggle button; the block body goes into a `hidden`
+ * container (still fully present in the served HTML). Pure string surgery —
+ * the wrapped text is identical to the unfolded version.
+ */
+function foldDeepContent(html: string, route: string, visibleBlocks: number): string {
+  const slug = route.replace(/^\//, '').replace(/[^a-z0-9]+/g, '-');
+  const parts = html.split(/(?=<h2>)/).map((s) => s.trim()).filter(Boolean);
+  return parts
+    .map((part, i) => {
+      if (i < visibleBlocks) return part;
+      const m = part.match(/^<h2>([\s\S]*?)<\/h2>([\s\S]*)$/);
+      if (!m) return part;
+      const id = `${slug}-fold-${i}`;
+      return `<div class="rm-fold">
+          <div class="rm-fold-head">
+            <h2>${m[1]}</h2>
+            <button type="button" class="rm-toggle" aria-expanded="false" aria-controls="${id}">Read more</button>
+          </div>
+          <div class="rm-fold-body" id="${id}" hidden>
+            ${m[2].trim()}
+          </div>
+        </div>`;
+    })
+    .join('\n      ');
+}
+
+/** Toggle styles + behavior for the prerendered folds (fold-target pages only). */
+const FOLD_ASSETS = `<style>
+        .rm-fold { margin: 0 0 10px 0; }
+        .rm-fold-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+        .rm-fold-head h2 { margin: 0; flex: 1 1 260px; }
+        .rm-toggle { background: #00a82d; color: #ffffff; border: none; padding: 9px 20px; border-radius: 6px; font-weight: 700; font-size: 14px; cursor: pointer; white-space: nowrap; font-family: inherit; }
+        .rm-toggle:hover { background: #008724; }
+        .rm-toggle:focus-visible { outline: 3px solid #2563eb; outline-offset: 2px; }
+        .rm-toggle::after { content: "\\25BE"; margin-left: 8px; }
+        .rm-toggle[aria-expanded="true"]::after { content: "\\25B4"; }
+        .rm-fold-body { margin-top: 6px; }
+      </style>
+      <script>
+        document.addEventListener('click', function (e) {
+          var b = e.target && e.target.closest ? e.target.closest('.rm-toggle') : null;
+          if (!b) return;
+          var body = document.getElementById(b.getAttribute('aria-controls'));
+          if (!body) return;
+          var open = b.getAttribute('aria-expanded') === 'true';
+          b.setAttribute('aria-expanded', open ? 'false' : 'true');
+          b.firstChild.textContent = open ? 'Read more' : 'Read less';
+          if (open) { body.setAttribute('hidden', ''); } else { body.removeAttribute('hidden'); }
+        });
+      </script>
+`;
+
+/**
  * Generates rich, semantic, crawlable HTML inside <div id="root">
  * so every page has an accessible H1, main content, breadcrumbs, nav,
  * internal links, FAQs, and conversion CTAs.
@@ -421,7 +545,35 @@ function generatePrerenderBody(route: string, title: string, description: string
     }
   }
 
-  // 4. Build standard HTML string for inside #root
+  // 4. Content-depth batch (2027-01-01): apply Read more / Read less folding
+  // on the four long core pages and prepare their page-specific FAQ cards.
+  // Every other route renders exactly as before.
+  const foldVisibleBlocks = FOLD_TARGET_ROUTES[norm];
+  const isFoldTarget = foldVisibleBlocks !== undefined;
+  if (isFoldTarget) {
+    deepContent = foldDeepContent(deepContent, norm, foldVisibleBlocks);
+  }
+  const faqSlug = norm.replace(/^\//, '').replace(/[^a-z0-9]+/g, '-');
+  const faqBodyId = `${faqSlug}-faq`;
+  const pageSpecificFaqCards = (PAGE_SPECIFIC_FAQS[norm] || [])
+    .map(
+      (f) => `<div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 24px;">
+              <h3 style="font-size: 18px; font-weight: 700; color: #0f172a; margin-top: 0; margin-bottom: 8px;">${f.q}</h3>
+              <p style="color: #475569; font-size: 15px; margin: 0;">${f.a}</p>
+            </div>`
+    )
+    .join('\n            ');
+  const faqListOpenTag = isFoldTarget
+    ? `<div id="${faqBodyId}" hidden style="display: flex; flex-direction: column; gap: 16px; max-width: 900px; margin: 0 auto;">`
+    : `<div style="display: flex; flex-direction: column; gap: 16px; max-width: 900px; margin: 0 auto;">`;
+  const faqToggleHtml = isFoldTarget
+    ? `<div style="text-align: center; margin-bottom: 20px;">
+            <button type="button" class="rm-toggle" aria-expanded="false" aria-controls="${faqBodyId}">Read more</button>
+          </div>`
+    : '';
+  const foldAssets = isFoldTarget ? FOLD_ASSETS : '';
+
+  // 5. Build standard HTML string for inside #root
   return `
     <div class="prerender-wrapper" style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; color: #0f172a; line-height: 1.6; background-color: #f8fafc; margin: 0; padding: 0;">
       
@@ -524,7 +676,9 @@ function generatePrerenderBody(route: string, title: string, description: string
           <h2 style="font-size: 26px; font-weight: 800; color: #0f172a; margin-bottom: 24px; text-align: center;">
             Frequently Asked Questions
           </h2>
-          <div style="display: flex; flex-direction: column; gap: 16px; max-width: 900px; margin: 0 auto;">
+          ${faqToggleHtml}
+          ${faqListOpenTag}
+            ${pageSpecificFaqCards}
             <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 24px;">
               <h3 style="font-size: 18px; font-weight: 700; color: #0f172a; margin-top: 0; margin-bottom: 8px;">Can we port our existing phone numbers to the new Zultys system?</h3>
               <p style="color: #475569; font-size: 15px; margin: 0;">Yes. DFW Business Communications manages the entire telephone number porting process with your existing telecom carrier. We coordinate all main billing numbers, direct inward dial (DID) lines, and toll-free numbers for a seamless, planned cutover.</p>
@@ -623,7 +777,7 @@ function generatePrerenderBody(route: string, title: string, description: string
           &copy; ${new Date().getFullYear()} DFW Business Communications. All rights reserved. Authorized independent Zultys partner serving the Dallas-Fort Worth Metroplex.
         </div>
       </footer>
-
+${foldAssets}
     </div>
   `;
 }

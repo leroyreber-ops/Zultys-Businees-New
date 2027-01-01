@@ -22,6 +22,7 @@ import {
   HelpCircle
 } from 'lucide-react';
 import { ImageWithFallback } from '../components/figma/ImageWithFallback';
+import { FoldSection } from '../components/FoldSection';
 import { HERO_BACKGROUND, ZULTYS_IP_PHONES_BG } from '../constants/images';
 
 export function Pricing() {
@@ -161,7 +162,10 @@ export function Pricing() {
           </div>
         </section>
 
-        {/* Deep Dive Content */}
+        {/* Deep Dive Content — folded per the Dec 31, 2026 Read more / Read less
+            standing rule. Content stays fully in the DOM; pricing factors in the
+            section above stay visible. */}
+        <FoldSection title="Understanding Your Total Cost of Ownership">
         <section className="py-24 bg-slate-50">
           <div className="mx-auto max-w-7xl px-6 lg:px-8">
             <div className="grid lg:grid-cols-2 gap-20 items-center">
@@ -199,6 +203,7 @@ export function Pricing() {
             </div>
           </div>
         </section>
+        </FoldSection>
 
         {/* Internal Linking Section */}
         <section className="py-24 bg-white border-t border-slate-100">

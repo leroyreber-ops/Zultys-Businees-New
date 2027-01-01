@@ -21,6 +21,7 @@ import {
 } from 'lucide-react';
 import { ImageWithFallback } from '../components/figma/ImageWithFallback';
 import { Hero } from '../components/Hero';
+import { FoldSection } from '../components/FoldSection';
 import {
   ZULTYS_FORT_WORTH_BG,
   SUPPORT_TEAM,
@@ -183,6 +184,7 @@ export function CloudServices() {
         </section>
 
                   {/* Detailed Content Section 2: The Advantage - SaaS Style */}
+        <FoldSection title="The Advantage of a Hosted Platform">
         <section className="py-32 bg-gray-50/50 border-y border-gray-100">
           <div className="mx-auto max-w-7xl px-6 lg:px-8">
             <div className="max-w-4xl mx-auto text-center mb-20">
@@ -218,8 +220,10 @@ export function CloudServices() {
             </div>
           </div>
         </section>
+        </FoldSection>
 
         {/* Detailed Content Section 3: Enterprise Features - SaaS Style */}
+        <FoldSection title="Enterprise Features">
         <section className="py-32 bg-white">
           <div className="mx-auto max-w-7xl px-6 lg:px-8">
             <div className="grid lg:grid-cols-2 gap-20 items-center">
@@ -275,8 +279,10 @@ export function CloudServices() {
             </div>
           </div>
         </section>
+        </FoldSection>
 
         {/* Detailed Content Section 4: Security - HubSpot Style */}
+        <FoldSection title="Cloud Security and Compliance">
         <section className="py-24 bg-charcoal text-white overflow-hidden relative">
           <div className="absolute top-0 right-0 w-1/2 h-full bg-zultys-green/5 blur-3xl rounded-full -translate-y-1/2 translate-x-1/4"></div>
           <div className="mx-auto max-w-7xl px-6 lg:px-8 relative z-10">
@@ -321,8 +327,10 @@ export function CloudServices() {
             </div>
           </div>
         </section>
+        </FoldSection>
 
         {/* Detailed Content Section 5: Managed Services - HubSpot Style */}
+        <FoldSection title="Managed Services and Local Support">
         <section className="py-24 bg-white">
           <div className="mx-auto max-w-7xl px-6 lg:px-8">
             <div className="max-w-4xl mx-auto text-center mb-20">
@@ -358,8 +366,10 @@ export function CloudServices() {
             </div>
           </div>
         </section>
+        </FoldSection>
 
         {/* Detailed Content Section 6: Scalability - HubSpot Style */}
+        <FoldSection title="Scalability for Growing Businesses">
         <section className="py-24 bg-charcoal text-white">
           <div className="mx-auto max-w-7xl px-6 lg:px-8">
             <div className="grid lg:grid-cols-2 gap-20 items-center">
@@ -394,8 +404,10 @@ export function CloudServices() {
             </div>
           </div>
         </section>
+        </FoldSection>
 
         {/* Detailed Content Section 7: Business Continuity - HubSpot Style */}
+        <FoldSection title="Business Continuity for North Texas">
         <section className="py-24 bg-white">
           <div className="mx-auto max-w-7xl px-6 lg:px-8">
             <div className="grid lg:grid-cols-2 gap-20 items-center">
@@ -440,8 +452,10 @@ export function CloudServices() {
             </div>
           </div>
         </section>
+        </FoldSection>
 
         {/* Detailed Content Section 8: Predictable Costs - HubSpot Style */}
+        <FoldSection title="Predictable Costs and IT Overhead">
         <section className="py-24 bg-gray-50">
           <div className="mx-auto max-w-7xl px-6 lg:px-8">
             <div className="grid lg:grid-cols-2 gap-20 items-center">
@@ -487,8 +501,10 @@ export function CloudServices() {
             </div>
           </div>
         </section>
+        </FoldSection>
 
         {/* Detailed Content Section 9: Why Choose Us - HubSpot Style */}
+        <FoldSection title="Your Local Zultys Cloud Partner">
         <section className="py-24 bg-white">
           <div className="mx-auto max-w-7xl px-6 lg:px-8 text-center">
             <div className="inline-block bg-zultys-green/10 text-zultys-green px-4 py-1 rounded-full text-xs font-black uppercase tracking-widest mb-6">
@@ -521,6 +537,7 @@ export function CloudServices() {
             </div>
           </div>
         </section>
+        </FoldSection>
 
         
         <CTASection />
