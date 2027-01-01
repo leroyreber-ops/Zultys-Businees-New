@@ -22,7 +22,7 @@ export function Footer() {
                 About Zultys DFW
               </h3>
               <p className="text-sm text-slate-400 leading-relaxed">
-                We are the premier certified partner and authorized dealer for Zultys unified communications in North Texas. Serving Dallas, Fort Worth, and the entire DFW Metroplex with enterprise-grade VoIP phone systems, certified local engineering, and direct hands-on support.
+                We are an authorized dealer and certified partner for Zultys unified communications in North Texas. Serving Dallas, Fort Worth, and the entire DFW Metroplex with enterprise-grade VoIP phone systems, certified local engineering, and direct hands-on support.
               </p>
             </div>
 

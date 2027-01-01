@@ -138,7 +138,7 @@ export function Bowie() {
       <main className="flex-1">
         <Hero
           title={<>Bowie Zultys <br /><span className="text-zultys-green">Business Phone Systems.</span></>}
-          subtitle="Empower your Bowie organization with the most reliable Zultys business phone systems in North Texas. As your local authorized Zultys dealer, we provide expert sales, professional installation, and 24/7 support for businesses across Bowie."
+          subtitle="Empower your Bowie organization with Zultys business phone systems in North Texas. As your local authorized Zultys dealer, we provide expert sales, professional installation, and local support for businesses across Bowie."
           icon={Zap}
           iconLabel="Authorized Bowie Zultys Partner"
           buttonText="Get a Free Bowie Quote"

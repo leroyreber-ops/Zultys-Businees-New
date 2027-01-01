@@ -3,6 +3,7 @@ import path from "path";
 import { fileURLToPath } from "url";
 import { VALID_PATHS } from "../src/routes";
 import { generateEliteMetadata, canonicalMap, getCityNameFromPath } from "../src/utils/seoHelpers";
+import { heroForRoute } from "../src/constants/heroImages";
 
 console.log("\n==================================================");
 console.log("🚀 STARTING STATIC SEO PRE-RENDERING ENGINE (PHASE C)");
@@ -57,6 +58,13 @@ const serverCityCoordinates: Record<string, { lat: number; lng: number; zip: str
   'Cleburne': { lat: 32.3476, lng: -97.3867, zip: '76031' },
   'Waxahachie': { lat: 32.3865, lng: -96.8483, zip: '75165' }
 };
+
+// Sitemap routes (125 indexable URLs) — used to build the HTML-sitemap
+// prerender directory so every indexable page is reachable by internal links.
+let SITEMAP_ROUTES: string[] = [];
+try {
+  SITEMAP_ROUTES = JSON.parse(fs.readFileSync(path.join(process.cwd(), 'known-routes.json'), 'utf8'));
+} catch { SITEMAP_ROUTES = []; }
 
 function getServerCityName(pathStr: string): string {
   return getCityNameFromPath(pathStr);
@@ -151,9 +159,11 @@ const ROUTE_H1_OVERRIDES: Record<string, string> = {
  */
 const FOLD_TARGET_ROUTES: Record<string, number> = {
   '/zultys-cloud-services': 1,
+  '/fort-worth-zultys-cloud-services': 1,
   '/fort-worth-zultys-installation': 1,
   '/zultys-pricing': 2,
   '/fort-worth-zultys-support': 1,
+  '/zultys-support': 1,
 };
 
 /**
@@ -204,6 +214,10 @@ const PAGE_SPECIFIC_FAQS: Record<string, { q: string; a: string }[]> = {
     },
   ],
 };
+
+// Route twins that render the same React page get the same page FAQs.
+PAGE_SPECIFIC_FAQS['/fort-worth-zultys-cloud-services'] = PAGE_SPECIFIC_FAQS['/zultys-cloud-services'];
+PAGE_SPECIFIC_FAQS['/zultys-support'] = PAGE_SPECIFIC_FAQS['/fort-worth-zultys-support'];
 
 /**
  * Wraps each deep-content block after the first `visibleBlocks` blocks in a
@@ -341,7 +355,7 @@ function generatePrerenderBody(route: string, title: string, description: string
       </table>
       <p>DFW Business Communications is a local Zultys partner and telecom provider serving businesses across Dallas, Fort Worth, Arlington, Plano, Frisco, Irving, and the surrounding North Texas metroplex. We specialize in designing, deploying, and maintaining resilient all-in-one unified communications (UCaaS), hybrid IP-PBX systems, SIP trunking, and cloud-hosted telecommunications architectures tailored specifically for demanding business environments.</p>
       <p>Modern organizations need communications systems that combine high-fidelity HD voice, enterprise call routing, integrated video conferencing, contact center reporting, and robust mobility through Zultys Advanced Communicator (ZAC) and MXmobile smartphone applications. Whether you operate a single corporate headquarters or manage a decentralized workforce across multiple commercial facilities, our local engineers handle planned number porting, carrier coordination, custom dial plan programming, and on-site staff training.</p>
-      <p>Unlike national VoIP aggregators who route support calls to remote overseas call centers, DFW Business Communications delivers local, on-site technician dispatch within hours. Every installation is backed by comprehensive network readiness testing, QoS voice packet prioritization, carrier failover redundancy, and redundant, high-availability system design.</p>
+      <p>Unlike national VoIP aggregators who route support calls to remote call centers, DFW Business Communications delivers local, on-site technician support across Dallas-Fort Worth. Every installation is backed by comprehensive network readiness testing, QoS voice packet prioritization, carrier failover redundancy, and redundant, high-availability system design.</p>
     `;
     relatedLinks = [
       { label: 'Zultys Cloud Services', href: '/zultys-cloud-services' },
@@ -435,7 +449,7 @@ function generatePrerenderBody(route: string, title: string, description: string
       { label: 'Free VoIP Site Audit', href: '/free-voip-site-audit' },
       { label: 'Contact Us', href: '/contact' }
     ];
-  } else if (norm === '/fort-worth-zultys-support') {
+  } else if (norm === '/fort-worth-zultys-support' || norm === '/zultys-support') {
     deepContent = `
       <h2>Local Zultys support from the team that knows your system</h2>
       <p>DFW Business Communications supports the Zultys systems we install — and Zultys systems installed by others — for businesses across Dallas-Fort Worth. Support is handled from our Fort Worth office at 2203 8th Ave, Fort Worth, TX 76110. Office hours are Monday–Friday, 8 AM–5 PM, and existing clients have 24/7 emergency support for system-down problems.</p>
@@ -455,7 +469,7 @@ function generatePrerenderBody(route: string, title: string, description: string
     ];
   } else if (norm.includes('product') || norm.includes('zip-') || norm.includes('z-2') || norm.includes('mx-') || norm.includes('gateways') || norm.includes('zac')) {
     deepContent = `
-      <p>The ${h1} represents the pinnacle of enterprise communication hardware, built from the ground up for maximum voice clarity, reliable hardware longevity, and effortless day-to-day usability. Engineered specifically to interface natively with the Zultys MXvirtual, cloud-hosted, and on-premise IP-PBX platforms, this solution eliminates the interoperability issues and voice latency typical of generic third-party SIP hardware.</p>
+      <p>The ${h1} is enterprise communication hardware built for voice clarity, reliable hardware longevity, and straightforward day-to-day usability. Engineered specifically to interface natively with the Zultys MXvirtual, cloud-hosted, and on-premise IP-PBX platforms, this solution eliminates the interoperability issues and voice latency typical of generic third-party SIP hardware.</p>
       <p>Key architectural highlights include dual auto-sensing Gigabit Ethernet ports with integrated Power over Ethernet (PoE), dedicated hardware acoustic echo cancellation, wideband HD audio codecs (including G.722 and Opus), and full cryptographic support via TLS and SRTP. Users benefit from programmable multi-function keys for one-touch speed dialing, busy lamp fields (BLF), park slots, call recording triggers, and intercom paging.</p>
       <p>When you purchase or lease your Zultys communication hardware through DFW Business Communications, our local technical team provisions every phone with zero-touch automated configuration, executes rigorous on-site switch and cabling audits, and provides hands-on executive training for your entire team across Dallas and Fort Worth.</p>
     `;
@@ -475,7 +489,7 @@ function generatePrerenderBody(route: string, title: string, description: string
     deepContent = `
       <p>Selecting the right enterprise telecommunications platform for your North Texas business is a mission-critical decision. While national public-cloud providers rely heavily on standardized self-service portals, shared public cloud tenants, and remote offshore support desks, Zultys delivered by DFW Business Communications gives you a dedicated local partner, tailored hybrid architectures, and configured voice QoS.</p>
       <p>Unlike competitors that force organizations into rigid multi-year cloud contracts with recurring monthly per-seat licensing fees that escalate over time, Zultys provides unmatched deployment flexibility: deploy 100% in the cloud, on dedicated on-premise hardware appliances, or in a hybrid survivable configuration. If your external internet connection ever suffers an outage, your internal office intercom, paging, emergency 911 dispatch, and local line connectivity continue operating uninterrupted.</p>
-      <p>Furthermore, DFW Business Communications provides local on-site technicians dispatched from within the Dallas-Fort Worth Metroplex. We personally audit your cabling, configure your PoE switches and firewall voice VLANS, and support your team 24/7 with zero automated phone trees.</p>
+      <p>Furthermore, DFW Business Communications provides local on-site technicians dispatched from within the Dallas-Fort Worth Metroplex. We personally audit your cabling, configure your PoE switches and firewall voice VLANs, and existing clients have 24/7 emergency support.</p>
     `;
     relatedLinks = [
       { label: 'Zultys vs RingCentral', href: '/zultys-vs-ringcentral' },
@@ -491,7 +505,7 @@ function generatePrerenderBody(route: string, title: string, description: string
   } else if (norm.includes('healthcare') || norm.includes('education') || norm.includes('legal') || norm.includes('financial') || norm.includes('solution')) {
     deepContent = `
       <p>Specialized industries require communication platforms designed to meet strict regulatory compliance mandates, stringent client confidentiality rules, and demanding workflow efficiencies. DFW Business Communications engineers custom Zultys telecommunication solutions architected specifically to solve the unique voice, messaging, and data challenges of commercial enterprises in Dallas-Fort Worth.</p>
-      <p>For healthcare clinics, dental networks, and hospitals, Zultys ensures complete HIPAA compliance with 256-bit AES encryption for all voice calls, encrypted voicemail-to-email delivery, and secure multi-tier user authentication. For legal practices, accounting firms, and financial institutions, built-in cradle-to-grave call recording, automatic billing matter code entry, and CRM integration allow billable client calls to be logged and archived automatically.</p>
+      <p>For healthcare clinics, dental networks, and hospitals, Zultys supports HIPAA-focused deployments with encryption for voice calls, encrypted voicemail-to-email delivery, and secure multi-tier user authentication. For legal practices, accounting firms, and financial institutions, built-in cradle-to-grave call recording, automatic billing matter code entry, and CRM integration allow billable client calls to be logged and archived automatically.</p>
       <p>Every industry deployment is planned around your operations and schedule. Our local technical specialists coordinate number porting with existing carriers, program custom after-hours auto-attendants, configure hunt groups and ring groups, and provide staff training tailored to your exact operational requirements.</p>
     `;
     relatedLinks = [
@@ -510,7 +524,7 @@ function generatePrerenderBody(route: string, title: string, description: string
     deepContent = `
       <p>Businesses throughout ${activeCity}, Texas rely on dependable, crystal-clear business telephone systems to drive daily commerce, support customer inquiries, and coordinate multi-site operations. As an authorized Zultys dealer serving ${activeCity} and the broader North Texas commercial corridor, DFW Business Communications delivers enterprise-grade VoIP phone systems, hosted PBX cloud calling, and unified communications platforms tailored to your company’s exact size and budget.</p>
       <p>Whether your ${activeCity} facility requires modern desktop Gigabit IP phones (such as the Zultys ZIP 49G and ZIP 47G), smartphone mobility via MXmobile, automated multi-level interactive voice response (IVR) auto-attendants, or Microsoft Teams direct voice integration, our local telecom engineers build a unified ecosystem that optimizes your team's workflow. We manage the entire lifecycle of your telecommunications infrastructure—from carrier coordination and planned telephone number porting to structured voice cabling and switch QoS optimization.</p>
-      <p>Unlike national telecommunications resellers with distant call centers, DFW Business Communications is located right here in the DFW Metroplex. If your ${activeCity} office requires hands-on troubleshooting, hardware expansion, or personalized staff training, our certified engineers are on-site quickly to ensure your phones stay connected 24/7/365.</p>
+      <p>Unlike national telecommunications resellers with distant call centers, DFW Business Communications is located right here in the DFW Metroplex. If your ${activeCity} office requires hands-on troubleshooting, hardware expansion, or personalized staff training, our local engineers provide on-site support, and existing clients have 24/7 emergency support.</p>
     `;
     relatedLinks = [
       { label: 'Zultys Cloud VoIP Services', href: '/zultys-cloud-services' },
@@ -526,6 +540,32 @@ function generatePrerenderBody(route: string, title: string, description: string
       { label: 'Free VoIP Site Survey', href: '/free-voip-site-audit' },
       { label: 'Contact Local Support', href: '/contact' }
     ];
+  }
+
+  if (norm === '/sitemap.html' && SITEMAP_ROUTES.length) {
+    const dirLinks = SITEMAP_ROUTES.map((r) => {
+      const meta = generateEliteMetadata(r);
+      const label = meta.title.split('|')[0].trim();
+      return `<li><a href="${r}">${label}</a></li>`;
+    }).join('\n              ');
+    deepContent = `<h2>All Pages on DallasFortWorthZultys.com</h2><p>Every service, product, industry, city, and resource page published by DFW Business Communications, linked for easy navigation:</p><ul>\n              ${dirLinks}\n            </ul>` + deepContent;
+  }
+
+  // Sweep (2027-01-01): page-specific lead for the templated families.
+  // Built only from this page's own H1, meta description, and documented
+  // facts — no new claims. The five hand-written core routes keep their
+  // existing deep content untouched.
+  const RICH_ROUTES = new Set(['/', '/zultys-cloud-services', '/fort-worth-zultys-cloud-services', '/fort-worth-zultys-installation', '/zultys-pricing', '/fort-worth-zultys-support', '/zultys-support']);
+  if (!RICH_ROUTES.has(norm)) {
+    let leadExtra = '';
+    if (norm.includes('-vs-') || norm.includes('compare')) {
+      const compMatch = title.match(/^Zultys vs (.+?) \|/) || title.match(/^Zultys vs (.+)$/);
+      const compName = compMatch ? compMatch[1].trim() : 'National Competitors';
+      leadExtra = `<p>This comparison looks at Zultys and ${compName} through the questions Dallas-Fort Worth offices actually ask us: how each system is deployed (cloud, on-premise appliance, or hybrid), who installs and supports it locally, what happens to office calling during an internet outage, and which cost factors belong in an itemized quote. DFW Business Communications installs and supports Zultys systems from 2203 8th Ave, Fort Worth, TX 76110 — call (817) 231-2962 or see <a href="/zultys-pricing">how Zultys pricing works</a> for the cost side of the ${compName} comparison.</p>`;
+    } else if (norm.includes('zip-') || norm.includes('z-2') || norm.includes('mx-') || norm.includes('gateways') || norm.includes('zac') || norm === '/products' || norm === '/zultys-ip-phones') {
+      leadExtra = `<p>DFW Business Communications provisions, installs, and supports the ${h1} for Dallas-Fort Worth businesses: every unit is configured for your Zultys system before it reaches your office, programmed with your extensions and call handling, and covered by local training and support from our Fort Worth team. To confirm compatibility with your MX appliance or cloud service, call (817) 231-2962 or request an itemized quote through the <a href="/contact">contact page</a>.</p>`;
+    }
+    deepContent = `<h2>${h1}: What This Page Covers</h2><p>${description}</p>${leadExtra}` + deepContent;
   }
 
   // Batch 1: contact-center / hybrid / on-premise link back to installation + support
@@ -563,6 +603,34 @@ function generatePrerenderBody(route: string, title: string, description: string
             </div>`
     )
     .join('\n            ');
+  // Sweep (2027-01-01): the four generic FAQ cards were identical on all 125
+  // pages. They now render only on /zultys-faq (whose subject is FAQs);
+  // other pages show only their page-specific FAQ cards, and pages with no
+  // page-specific FAQs render no FAQ section in the prerendered body.
+  const genericFaqCards = norm === '/zultys-faq' ? `
+            <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 24px;">
+              <h3 style="font-size: 18px; font-weight: 700; color: #0f172a; margin-top: 0; margin-bottom: 8px;">Can we port our existing phone numbers to the new Zultys system?</h3>
+              <p style="color: #475569; font-size: 15px; margin: 0;">Yes. DFW Business Communications manages the entire telephone number porting process with your existing telecom carrier. We coordinate all main billing numbers, direct inward dial (DID) lines, and toll-free numbers for a seamless, planned cutover.</p>
+            </div>
+            <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 24px;">
+              <h3 style="font-size: 18px; font-weight: 700; color: #0f172a; margin-top: 0; margin-bottom: 8px;">How does Zultys support remote and hybrid employees?</h3>
+              <p style="color: #475569; font-size: 15px; margin: 0;">The Zultys Advanced Communicator (ZAC) desktop app and MXmobile iOS/Android applications allow team members to make and receive business calls using their office caller ID, access extension dialing, check corporate voicemails, and participate in video meetings from any location without requiring complex VPN setups.</p>
+            </div>
+            <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 24px;">
+              <h3 style="font-size: 18px; font-weight: 700; color: #0f172a; margin-top: 0; margin-bottom: 8px;">What is the difference between Zultys Cloud and an On-Premise appliance?</h3>
+              <p style="color: #475569; font-size: 15px; margin: 0;">Zultys Cloud is hosted in redundant, secure data centers with zero server maintenance and low upfront costs. The on-premise MX-SE and MXvirtual appliances reside within your physical data closet, giving organizations absolute local control, local survivability during internet outages, and long-term hardware ownership.</p>
+            </div>
+            <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 24px;">
+              <h3 style="font-size: 18px; font-weight: 700; color: #0f172a; margin-top: 0; margin-bottom: 8px;">How quickly can local technicians be dispatched in Dallas-Fort Worth?</h3>
+              <p style="color: #475569; font-size: 15px; margin: 0;">Our technicians are based in Fort Worth and serve the Dallas-Fort Worth Metroplex. Existing clients have 24/7 emergency support for system-down problems; call (817) 231-2962 for current availability.</p>
+            </div>` : '';
+  const allFaqCards = [pageSpecificFaqCards, genericFaqCards].filter(Boolean).join('\n            ');
+  const faqSectionOpen = allFaqCards
+    ? `<section style="margin-bottom: 56px;">
+          <h2 style="font-size: 26px; font-weight: 800; color: #0f172a; margin-bottom: 24px; text-align: center;">
+            Frequently Asked Questions
+          </h2>`
+    : '<section style="display:none;">';
   const faqListOpenTag = isFoldTarget
     ? `<div id="${faqBodyId}" hidden style="display: flex; flex-direction: column; gap: 16px; max-width: 900px; margin: 0 auto;">`
     : `<div style="display: flex; flex-direction: column; gap: 16px; max-width: 900px; margin: 0 auto;">`;
@@ -636,31 +704,6 @@ function generatePrerenderBody(route: string, title: string, description: string
       <!-- Main Content Container -->
       <main style="max-width: 1200px; margin: 48px auto; padding: 0 24px;">
         
-        <!-- Key Capabilities Grid -->
-        <section style="margin-bottom: 56px;">
-          <h2 style="font-size: 28px; font-weight: 800; color: #0f172a; margin-bottom: 24px; text-align: center;">
-            Enterprise Zultys Phone System Capabilities
-          </h2>
-          <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px;">
-            <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 24px; box-shadow: 0 1px 3px rgba(0,0,0,0.05);">
-              <h3 style="font-size: 20px; font-weight: 700; margin-top: 0; color: #0f172a;">All-In-One Unified Communications</h3>
-              <p style="color: #475569; font-size: 15px; margin-bottom: 0;">Integrate voice calling, secure corporate chat, presence status, multi-party video conferencing, and fax directly within the ZAC desktop application and MXmobile smartphone app.</p>
-            </div>
-            <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 24px; box-shadow: 0 1px 3px rgba(0,0,0,0.05);">
-              <h3 style="font-size: 20px; font-weight: 700; margin-top: 0; color: #0f172a;">Carrier-Grade High Availability</h3>
-              <p style="color: #475569; font-size: 15px; margin-bottom: 0;">Designed with native survivability and automatic carrier failover. If local internet service is interrupted, calls automatically reroute to cellular endpoints, remote sites, or backup trunk lines.</p>
-            </div>
-            <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 24px; box-shadow: 0 1px 3px rgba(0,0,0,0.05);">
-              <h3 style="font-size: 20px; font-weight: 700; margin-top: 0; color: #0f172a;">Local On-Site DFW Engineering</h3>
-              <p style="color: #475569; font-size: 15px; margin-bottom: 0;">Our technicians are based locally in the Dallas-Fort Worth Metroplex. We execute structured cabling, switch configuration, on-site deployment, and face-to-face staff training with 24/7 emergency dispatch.</p>
-            </div>
-            <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 24px; box-shadow: 0 1px 3px rgba(0,0,0,0.05);">
-              <h3 style="font-size: 20px; font-weight: 700; margin-top: 0; color: #0f172a;">Advanced Contact Center & Analytics</h3>
-              <p style="color: #475569; font-size: 15px; margin-bottom: 0;">Comprehensive supervisor dashboards, live agent call monitoring, whisper coaching, barge-in capabilities, automated call recording, and detailed queue analytics for customer support teams.</p>
-            </div>
-          </div>
-        </section>
-
         <!-- Deep Context Section -->
         <section style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 16px; padding: 40px; margin-bottom: 56px; box-shadow: 0 2px 4px rgba(0,0,0,0.04);">
           <h2 style="font-size: 26px; font-weight: 800; color: #0f172a; margin-top: 0; margin-bottom: 20px;">
@@ -672,29 +715,10 @@ function generatePrerenderBody(route: string, title: string, description: string
         </section>
 
         <!-- Frequently Asked Questions -->
-        <section style="margin-bottom: 56px;">
-          <h2 style="font-size: 26px; font-weight: 800; color: #0f172a; margin-bottom: 24px; text-align: center;">
-            Frequently Asked Questions
-          </h2>
+        ${faqSectionOpen}
           ${faqToggleHtml}
           ${faqListOpenTag}
-            ${pageSpecificFaqCards}
-            <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 24px;">
-              <h3 style="font-size: 18px; font-weight: 700; color: #0f172a; margin-top: 0; margin-bottom: 8px;">Can we port our existing phone numbers to the new Zultys system?</h3>
-              <p style="color: #475569; font-size: 15px; margin: 0;">Yes. DFW Business Communications manages the entire telephone number porting process with your existing telecom carrier. We coordinate all main billing numbers, direct inward dial (DID) lines, and toll-free numbers for a seamless, planned cutover.</p>
-            </div>
-            <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 24px;">
-              <h3 style="font-size: 18px; font-weight: 700; color: #0f172a; margin-top: 0; margin-bottom: 8px;">How does Zultys support remote and hybrid employees?</h3>
-              <p style="color: #475569; font-size: 15px; margin: 0;">The Zultys Advanced Communicator (ZAC) desktop app and MXmobile iOS/Android applications allow team members to make and receive business calls using their office caller ID, access extension dialing, check corporate voicemails, and participate in video meetings from any location without requiring complex VPN setups.</p>
-            </div>
-            <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 24px;">
-              <h3 style="font-size: 18px; font-weight: 700; color: #0f172a; margin-top: 0; margin-bottom: 8px;">What is the difference between Zultys Cloud and an On-Premise appliance?</h3>
-              <p style="color: #475569; font-size: 15px; margin: 0;">Zultys Cloud is hosted in redundant, secure data centers with zero server maintenance and low upfront costs. The on-premise MX-SE and MXvirtual appliances reside within your physical data closet, giving organizations absolute local control, local survivability during internet outages, and long-term hardware ownership.</p>
-            </div>
-            <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 24px;">
-              <h3 style="font-size: 18px; font-weight: 700; color: #0f172a; margin-top: 0; margin-bottom: 8px;">How quickly can local technicians be dispatched in Dallas-Fort Worth?</h3>
-              <p style="color: #475569; font-size: 15px; margin: 0;">Because our certified technicians are stationed directly across the DFW Metroplex, we provide same-day on-site response for urgent hardware or network disruptions, as well as 24/7 remote monitoring and proactive system health checks.</p>
-            </div>
+            ${allFaqCards}
           </div>
         </section>
 
@@ -834,7 +858,9 @@ function injectSEOMetadataAndBody(html: string, urlPath: string): string {
     ? "noindex, nofollow" 
     : "index, follow";
 
-  const ogImage = 'https://images.dallasfortworthzultys.com/fort-worth-zultys-ip-phones-bg.jpg';
+  // Page-specific OG image: the page's verified hero photo (sweep 2027-01-01),
+  // falling back to the brand IP-phones image for pages without a hero.
+  const ogImage = heroForRoute(normPath)?.src || 'https://images.dallasfortworthzultys.com/fort-worth-zultys-ip-phones-bg.jpg';
 
   // 4. Generate clean, unified @graph JSON-LD structured schema
   const isHome = normPath === '/' || normPath === '';
@@ -1006,7 +1032,7 @@ function injectSEOMetadataAndBody(html: string, urlPath: string): string {
     }
 
     graphNodes.push(productNode);
-  } else if (normPath.startsWith('/blog') || normPath.includes('blog-') || normPath.includes('-blog')) {
+  } else if ((normPath.startsWith('/blog/')) || normPath.includes('blog-') || normPath.includes('-blog')) {
     // Blog Posting Schema
     graphNodes.push({
       '@type': 'BlogPosting',
@@ -1035,7 +1061,6 @@ function injectSEOMetadataAndBody(html: string, urlPath: string): string {
       url: canonicalUrl,
       image: ogImage,
       telephone: '+1-817-231-2962',
-      priceRange: '$$',
       parentOrganization: {
         '@id': `${siteUrl}/#organization`
       },
@@ -1077,8 +1102,10 @@ function injectSEOMetadataAndBody(html: string, urlPath: string): string {
     });
   }
 
-  // FAQ Schema if relevant
-  graphNodes.push({
+  // FAQ Schema only on pages that visibly publish these FAQs (FAQ page + the
+  // cloud / installation / pricing / support pages given page FAQs in PR #9).
+  const FAQ_ROUTES = new Set(['/zultys-faq','/zultys-cloud-services','/fort-worth-zultys-cloud-services','/fort-worth-zultys-cloud-phone-system','/fort-worth-zultys-installation','/zultys-pricing','/zultys-support','/fort-worth-zultys-support']);
+  if (FAQ_ROUTES.has(normPath)) graphNodes.push({
     '@type': 'FAQPage',
     '@id': `${canonicalUrl}#faq`,
     mainEntity: [
@@ -1103,7 +1130,7 @@ function injectSEOMetadataAndBody(html: string, urlPath: string): string {
         name: `How quickly can local technicians respond in Dallas-Fort Worth?`,
         acceptedAnswer: {
           '@type': 'Answer',
-          text: `Because our certified engineers are stationed directly across the DFW Metroplex, we provide same-day on-site response and 24/7 emergency dispatch.`
+          text: `Our engineers are based in Fort Worth and serve the Dallas-Fort Worth Metroplex, with 24/7 emergency support for existing clients. Call 817-231-2962 for current availability.`
         }
       }
     ]
@@ -1131,7 +1158,7 @@ ${JSON.stringify({
     `<meta name="geo.position" content="32.7555;-97.3308" />`,
     `<meta name="ICBM" content="32.7555, -97.3308" />`,
     `<!-- Open Graph -->`,
-    `<meta property="og:type" content="website" />`,
+    `<meta property="og:type" content="${normPath.startsWith('/blog/') ? 'article' : 'website'}" />`,
     `<meta property="og:title" content="${title}" />`,
     `<meta property="og:description" content="${description}" />`,
     `<meta property="og:url" content="${canonicalUrl}" />`,
@@ -1143,6 +1170,7 @@ ${JSON.stringify({
     `<meta name="twitter:title" content="${title}" />`,
     `<meta name="twitter:description" content="${description}" />`,
     `<meta name="twitter:image" content="${ogImage}" />`,
+    `<meta name="twitter:url" content="${canonicalUrl}" />`,
     `<!-- Unified Schema.org Graph -->`,
     singleJsonLdScript,
     `<!-- End Dynamic SEO Injection -->`

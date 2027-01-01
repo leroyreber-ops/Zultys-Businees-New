@@ -72,7 +72,7 @@ export function BlogCloudVsOnPremise() {
       date="March 28, 2026"
       author="Leroy Reber"
       category="Technical Guide"
-      image="https://picsum.photos/seed/tech/1200/800"
+      image="https://images.pexels.com/photos/1148820/pexels-photo-1148820.jpeg?auto=compress&cs=tinysrgb&w=1920"
       content={content}
     />
   );

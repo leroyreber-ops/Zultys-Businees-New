@@ -81,7 +81,7 @@ export function BlogNetworkOptimization() {
       date="March 15, 2026"
       author="Leroy Reber"
       category="Best Practices"
-      image="https://picsum.photos/seed/network/1200/800"
+      image="https://images.pexels.com/photos/4682187/pexels-photo-4682187.jpeg?auto=compress&cs=tinysrgb&w=1920"
       content={content}
     />
   );

@@ -31,17 +31,17 @@ export function BlogPost({ title, date, author, category, content, image }: Blog
       <Header />
       
       <main>
-        <div className="relative h-[40vh] lg:h-[50vh] overflow-hidden">
-          <img 
-            src={image} 
+        <div className="w-full h-[40vh] lg:h-[50vh] overflow-hidden">
+          <img
+            src={image}
             alt={title}
             className="w-full h-full object-cover"
             referrerPolicy="no-referrer"
           />
-          <div className="absolute inset-0 bg-black/50 backdrop-blur-[2px]"></div>
-          <div className="absolute inset-0 flex items-center">
-            <div className="mx-auto max-w-7xl px-6 lg:px-8 w-full">
-              <Link to="/blog" className="inline-flex items-center text-zultys-green font-bold mb-8 hover:text-white transition-colors">
+        </div>
+        <div className="bg-white">
+            <div className="mx-auto max-w-7xl px-6 lg:px-8 w-full py-12">
+              <Link to="/blog" className="inline-flex items-center text-zultys-green font-bold mb-8 hover:text-emerald-700 transition-colors">
                 <ArrowLeft className="mr-2 h-5 w-5" />
                 Back to Blog
               </Link>
@@ -49,10 +49,10 @@ export function BlogPost({ title, date, author, category, content, image }: Blog
                 <span className="bg-zultys-green text-white text-xs font-black px-4 py-2 rounded-full uppercase tracking-widest mb-6 inline-block">
                   {category}
                 </span>
-                <h1 className="text-4xl lg:text-6xl font-black text-white mb-8 leading-tight tracking-tight">
+                <h1 className="text-4xl lg:text-6xl font-black text-slate-900 mb-8 leading-tight tracking-tight">
                   {title}
                 </h1>
-                <div className="flex items-center gap-6 text-white/80 font-medium">
+                <div className="flex items-center gap-6 text-slate-600 font-medium">
                   <div className="flex items-center gap-2">
                     <Calendar className="h-5 w-5 text-zultys-green" />
                     {date}
@@ -64,7 +64,6 @@ export function BlogPost({ title, date, author, category, content, image }: Blog
                 </div>
               </div>
             </div>
-          </div>
         </div>
 
         <article className="py-24">

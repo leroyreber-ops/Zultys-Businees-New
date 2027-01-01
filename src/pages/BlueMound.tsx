@@ -138,7 +138,7 @@ export function BlueMound() {
       <main className="flex-1">
         <Hero
           title={<>Blue Mound Zultys <br /><span className="text-zultys-green">Business Phone Systems.</span></>}
-          subtitle="Empower your Blue Mound organization with the most reliable Zultys business phone systems in North Texas. As your local authorized Zultys dealer, we provide expert sales, professional installation, and 24/7 support for businesses across Blue Mound."
+          subtitle="Empower your Blue Mound organization with Zultys business phone systems in North Texas. As your local authorized Zultys dealer, we provide expert sales, professional installation, and local support for businesses across Blue Mound."
           icon={Zap}
           iconLabel="Authorized Blue Mound Zultys Partner"
           buttonText="Get a Free Blue Mound Quote"

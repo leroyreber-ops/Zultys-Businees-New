@@ -76,15 +76,12 @@ export function Header() {
         { name: 'Cloud Services', href: '/fort-worth-zultys-cloud-services' },
         { name: 'On-Premise VoIP Systems', href: '/fort-worth-zultys-on-premise' },
         { name: 'Hybrid VoIP Systems', href: '/fort-worth-zultys-hybrid' },
-        { name: 'MXmobile', href: '/fort-worth-zultys-mxmobile' },
       ],
     },
     {
       title: 'Collaboration & Meeting Tools',
       items: [
         { name: 'MXconference - Video Conferencing', href: '/fort-worth-zultys-mxconference' },
-        { name: 'MXmeeting - Team Collaboration', href: '/fort-worth-zultys-mxconference' },
-        { name: 'MXie - Desktop Softphone', href: '/fort-worth-zultys-mx-series' },
       ],
     },
     {
@@ -113,6 +110,11 @@ export function Header() {
         { name: 'Professional Services', href: '/fort-worth-zultys-professional-services' },
         { name: 'Real Estate', href: '/fort-worth-zultys-real-estate' },
         { name: 'Retail & Automotive', href: '/fort-worth-zultys-retail-automotive' },
+        { name: 'Legal Firms', href: '/zultys-for-legal-firms' },
+        { name: 'Financial Services', href: '/zultys-for-financial-services' },
+        { name: 'Manufacturing & Logistics', href: '/zultys-for-manufacturing-logistics' },
+        { name: 'Hospitality', href: '/zultys-for-hospitality' },
+        { name: 'Non-Profits', href: '/zultys-for-non-profits' },
       ],
     },
     {
@@ -131,6 +133,10 @@ export function Header() {
         { name: 'Technical Support', href: '/zultys-support' },
         { name: 'Compare Competitors', href: '/zultys-vs-competitors' },
         { name: 'VoIP Security', href: '/voip-security-encryption' },
+        { name: 'Microsoft Teams Integration', href: '/zultys-vs-microsoft-teams' },
+        { name: 'VoIP Gateways', href: '/fort-worth-zultys-gateways' },
+        { name: 'Remote Work Solutions', href: '/remote-work-solutions' },
+        { name: 'Zultys Pricing', href: '/zultys-pricing' },
       ],
     },
   ];
@@ -150,7 +156,7 @@ export function Header() {
                 <Phone className="h-4 w-4 animate-pulse" />
                 <span>817-231-2962</span>
               </a>
-              <span className="hidden md:inline text-white/90">Fort Worth's Premier Zultys Dealer</span>
+              <span className="hidden md:inline text-white/90">Fort Worth's Authorized Zultys Dealer</span>
             </div>
             <div className="text-xs text-white/80">
               Serving Dallas-Fort Worth & Beyond
@@ -405,6 +411,15 @@ export function Header() {
                           key={itemIdx}
                           onClick={() => handleNavigation(item.href)}
                           className="block w-full text-left rounded-lg px-3 py-2 text-sm text-white/70 hover:bg-white/5 hover:text-zultys-green"
+                        >
+                          {item.name}
+                        </button>
+                      ))}
+                      {'submenu' in category && category.submenu?.map((item, subIdx) => (
+                        <button
+                          key={`sub-${subIdx}`}
+                          onClick={() => handleNavigation(item.href)}
+                          className="block w-full text-left rounded-lg px-3 py-2 pl-6 text-sm text-white/70 hover:bg-white/5 hover:text-zultys-green"
                         >
                           {item.name}
                         </button>

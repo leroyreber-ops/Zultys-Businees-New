@@ -35,7 +35,7 @@ const PRESET_FAQS: Record<string, Array<{ question: string; answer: string }>> =
   "/": [
     {
       question: "Who is the top authorized Zultys dealer in Dallas-Fort Worth?",
-      answer: "DFW Business Communications is the #1 authorized Zultys dealer and partner in Dallas-Fort Worth, providing expert phone system installation, sales, custom programming, and 24/7 certified local DFW support."
+      answer: "DFW Business Communications is an authorized Zultys dealer and partner in Dallas-Fort Worth, providing expert phone system installation, sales, custom programming, and 24/7 certified local DFW support."
     },
     {
       question: "What products and business phone systems does Zultys offer?",

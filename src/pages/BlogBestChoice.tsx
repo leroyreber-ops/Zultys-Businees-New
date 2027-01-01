@@ -74,7 +74,7 @@ export function BlogBestChoice() {
       date="April 10, 2026"
       author="Leroy Reber"
       category="Industry Insights"
-      image="https://picsum.photos/seed/business/1200/800"
+      image="https://images.unsplash.com/photo-1556740738-b6a63e27c4df?auto=format&fit=crop&w=1920&q=80"
       content={content}
     />
   );
