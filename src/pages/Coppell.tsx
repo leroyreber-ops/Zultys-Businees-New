@@ -138,7 +138,7 @@ export function Coppell() {
       <main className="flex-1">
         <Hero
           title={<>Coppell Zultys <br /><span className="text-zultys-green">Business Phone Systems.</span></>}
-          subtitle="Empower your Coppell organization with the most reliable Zultys business phone systems in North Texas. As your local authorized Zultys dealer, we provide expert sales, professional installation, and 24/7 support for businesses across Coppell."
+          subtitle="Empower your Coppell organization with Zultys business phone systems in North Texas. As your local authorized Zultys dealer, we provide expert sales, professional installation, and local support for businesses across Coppell."
           icon={Zap}
           iconLabel="Authorized Coppell Zultys Partner"
           buttonText="Get a Free Coppell Quote"

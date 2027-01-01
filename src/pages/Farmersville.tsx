@@ -138,7 +138,7 @@ export function Farmersville() {
       <main className="flex-1">
         <Hero
           title={<>Farmersville Zultys <br /><span className="text-zultys-green">Business Phone Systems.</span></>}
-          subtitle="Empower your Farmersville organization with the most reliable Zultys business phone systems in North Texas. As your local authorized Zultys dealer, we provide expert sales, professional installation, and 24/7 support for businesses across Farmersville."
+          subtitle="Empower your Farmersville organization with Zultys business phone systems in North Texas. As your local authorized Zultys dealer, we provide expert sales, professional installation, and local support for businesses across Farmersville."
           icon={Zap}
           iconLabel="Authorized Farmersville Zultys Partner"
           buttonText="Get a Free Farmersville Quote"

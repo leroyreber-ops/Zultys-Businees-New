@@ -138,7 +138,7 @@ export function DalworthingtonGardens() {
       <main className="flex-1">
         <Hero
           title={<>Dalworthington Gardens Zultys <br /><span className="text-zultys-green">Business Phone Systems.</span></>}
-          subtitle="Empower your Dalworthington Gardens organization with the most reliable Zultys business phone systems in North Texas. As your local authorized Zultys dealer, we provide expert sales, professional installation, and 24/7 support for businesses across Dalworthington Gardens."
+          subtitle="Empower your Dalworthington Gardens organization with Zultys business phone systems in North Texas. As your local authorized Zultys dealer, we provide expert sales, professional installation, and local support for businesses across Dalworthington Gardens."
           icon={Zap}
           iconLabel="Authorized Dalworthington Gardens Zultys Partner"
           buttonText="Get a Free Dalworthington Gardens Quote"

@@ -25,6 +25,7 @@ import {
   ZULTYS_MX250,
   OFFICE_COMMUNICATION,
 } from '../constants/images';
+import { HERO_IMAGES } from '../constants/heroImages';
 
 export function Enterprise() {
   const { openQuote } = useQuote();
@@ -90,16 +91,16 @@ export function Enterprise() {
       
       <main className="flex-1">
         {/* Hero Section */}
-        <section className="relative bg-slate-900 text-white py-24 lg:py-32 overflow-hidden">
-          <div className="absolute inset-0 z-0">
+        <section className="relative bg-slate-900 text-white pt-0 pb-24 lg:pt-0 lg:pb-32 overflow-hidden">
+          <div className="relative w-full h-52 sm:h-64 lg:h-80">
             <ImageWithFallback
-              src={ZULTYS_FORT_WORTH_BG}
+              src={HERO_IMAGES.towers.src}
               alt="Zultys Enterprise Solutions Fort Worth"
-              className="w-full h-full object-cover opacity-30"
+              className="w-full h-full object-cover"
             />
           </div>
           
-          <div className="relative mx-auto max-w-7xl px-6 lg:px-8 z-10">
+          <div className="relative mx-auto max-w-7xl px-6 lg:px-8 z-10 pt-12">
             <div className="max-w-3xl">
               <div className="inline-flex items-center gap-2 bg-blue-600/20 backdrop-blur-sm px-4 py-2 rounded-full mb-6 border border-blue-500/30">
                 <Building2 className="h-5 w-5 text-blue-400" />
@@ -579,7 +580,7 @@ export function Enterprise() {
             <h2 className="text-4xl font-bold mb-8">Your Local Zultys Enterprise Partner in Fort Worth and Dallas</h2>
             <div className="prose prose-xl prose-invert mx-auto max-w-4xl text-slate-300">
               <p>
-                When you choose DFW Business Communications for your <strong>Zultys enterprise solution</strong>, you are choosing a partner with a deep understanding of the North Texas corporate landscape. We've been serving the Dallas-Fort Worth area for over 20 years, and we pride ourselves on providing the highest level of local, personal service to our DFW clients.
+                When you choose DFW Business Communications for your <strong>Zultys enterprise solution</strong>, you are choosing a partner with a deep understanding of the North Texas corporate landscape. We serve the Dallas-Fort Worth area, and we pride ourselves on providing the highest level of local, personal service to our DFW clients.
               </p>
               <p>
                 From the initial system design and multi-site planning to the final implementation and ongoing support, we are with you every step of the way. We know that in an enterprise environment, every detail matters, and we are dedicated to ensuring that your communication system supports your mission of providing exceptional value to your stakeholders in the DFW metroplex.

@@ -138,7 +138,7 @@ export function Godley() {
       <main className="flex-1">
         <Hero
           title={<>Godley Zultys <br /><span className="text-zultys-green">Business Phone Systems.</span></>}
-          subtitle="Empower your Godley organization with the most reliable Zultys business phone systems in North Texas. As your local authorized Zultys dealer, we provide expert sales, professional installation, and 24/7 support for businesses across Godley."
+          subtitle="Empower your Godley organization with Zultys business phone systems in North Texas. As your local authorized Zultys dealer, we provide expert sales, professional installation, and local support for businesses across Godley."
           icon={Zap}
           iconLabel="Authorized Godley Zultys Partner"
           buttonText="Get a Free Godley Quote"

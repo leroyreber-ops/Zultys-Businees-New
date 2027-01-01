@@ -10,6 +10,7 @@ import { MapPin, Phone, Shield, Zap, Users, ArrowRight, CheckCircle, Globe } fro
 import { HashLink as Link } from '../components/HashLink';
 import { ImageWithFallback } from '../components/figma/ImageWithFallback';
 import { HERO_BACKGROUND, OFFICE_COMMUNICATION } from '../constants/images';
+import { HERO_IMAGES } from '../constants/heroImages';
 
 export function CollinCountyVoip() {
   const { openQuote } = useQuote();
@@ -121,11 +122,11 @@ export function CollinCountyVoip() {
       
       <main className="flex-1">
         {/* Hero Banner */}
-        <section className="relative pt-32 pb-24 bg-slate-950 text-white overflow-hidden">
-          <div className="absolute inset-0 opacity-15">
-            <img src={HERO_BACKGROUND} alt="Collin County Texas Business VoIP Systems Background" className="w-full h-full object-cover" />
+        <section className="relative pt-0 pb-24 bg-slate-950 text-white overflow-hidden">
+          <div className="relative w-full h-52 sm:h-64 lg:h-80">
+            <img src={HERO_IMAGES.consulting.src} alt="Collin County Texas Business VoIP Systems Background" className="w-full h-full object-cover" />
           </div>
-          <div className="relative mx-auto max-w-7xl px-6 lg:px-8 z-10 text-center">
+          <div className="relative mx-auto max-w-7xl px-6 lg:px-8 z-10 text-center pt-12">
             <div className="inline-flex items-center gap-2 bg-zultys-green/25 backdrop-blur-md px-4 py-2 rounded-full mb-6 border border-zultys-green/35">
               <MapPin className="h-5 w-5 text-zultys-green" />
               <span className="text-xs font-black uppercase tracking-widest text-white">Collin County regional Hub</span>

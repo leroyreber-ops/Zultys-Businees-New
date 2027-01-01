@@ -138,7 +138,7 @@ export function DoddCity() {
       <main className="flex-1">
         <Hero
           title={<>Dodd City Zultys <br /><span className="text-zultys-green">Business Phone Systems.</span></>}
-          subtitle="Empower your Dodd City organization with the most reliable Zultys business phone systems in North Texas. As your local authorized Zultys dealer, we provide expert sales, professional installation, and 24/7 support for businesses across Dodd City."
+          subtitle="Empower your Dodd City organization with Zultys business phone systems in North Texas. As your local authorized Zultys dealer, we provide expert sales, professional installation, and local support for businesses across Dodd City."
           icon={Zap}
           iconLabel="Authorized Dodd City Zultys Partner"
           buttonText="Get a Free Dodd City Quote"
