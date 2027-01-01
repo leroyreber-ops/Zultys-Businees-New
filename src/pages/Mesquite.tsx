@@ -138,7 +138,7 @@ export function Mesquite() {
       <main className="flex-1">
         <Hero
           title={<>Mesquite Zultys <br /><span className="text-zultys-green">Business Phone Systems.</span></>}
-          subtitle="Empower your Mesquite organization with the most reliable Zultys business phone systems in North Texas. As your local authorized Zultys dealer, we provide expert sales, professional installation, and 24/7 support for businesses across Mesquite."
+          subtitle="Empower your Mesquite organization with Zultys business phone systems in North Texas. As your local authorized Zultys dealer, we provide expert sales, professional installation, and local support for businesses across Mesquite."
           icon={Zap}
           iconLabel="Authorized Mesquite Zultys Partner"
           buttonText="Get a Free Mesquite Quote"

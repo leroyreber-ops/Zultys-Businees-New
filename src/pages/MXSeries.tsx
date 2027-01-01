@@ -520,7 +520,7 @@ export function MXSeries() {
             <h2 className="text-4xl font-bold mb-8">Your Local Zultys MX Series Experts in Fort Worth</h2>
             <div className="prose prose-xl prose-invert mx-auto max-w-4xl text-white">
               <p>
-                Choosing the right communication system is a major decision, but choosing the right partner to implement it is just as important. At DFW Business Communications, we have over two decades of experience helping businesses in the Dallas-Fort Worth area navigate the complex world of business technology.
+                Choosing the right communication system is a major decision, but choosing the right partner to implement it is just as important. At DFW Business Communications, we have extensive experience helping businesses in the Dallas-Fort Worth area navigate the complex world of business technology.
               </p>
               <p>
                 We are not just a vendor; we are your local partner. When you choose us for your <strong>Zultys MX series business communications solution</strong>, you get:
